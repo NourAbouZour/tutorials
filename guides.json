@@ -27,13 +27,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "REPO",
       "title": "Graphify: make your Claude Code plan last much longer",
       "description": "Graphify builds a knowledge graph of your project once, so Claude Code reads the map instead of re-reading every file each session. Install, setup, daily commands and more ways to save tokens.",
       "pdf": "repo.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgdQMv3BH0E/",
+      "date": "2026-12-02"
     },
     {
       "active": false,
