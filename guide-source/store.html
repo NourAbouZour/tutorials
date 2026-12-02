@@ -14,46 +14,46 @@
   <div class="cover-main">
     <span class="kicker">Comment word <b>STORE</b></span>
     <h1>Your Meta ads,<br><span class="grad">your AI-built store</span></h1>
-    <p class="subtitle">Connect your Meta ads to an e-commerce agent running on Claude Fable 5.2. It finds the hooks, visuals and customers that bring you profit, then builds store versions for each audience, from one product photo, in minutes.</p>
+    <p class="subtitle">Connect your Meta ads to an e-commerce agent running on Claude Fable 5.2. It finds the hooks, visuals and customers that bring you profit, then builds your store, and a version of it for each audience, from one product photo. No monthly app fees.</p>
   </div>
   <div>
     <div class="cover-meta">
       <div><span>Level</span><strong>Beginner founder</strong></div>
-      <div><span>First store</span><strong>Under 1 hour</strong></div>
+      <div><span>First store</span><strong>About 1 hour</strong></div>
       <div><span>You need</span><strong>Meta ads + a product</strong></div>
     </div>
-    <p class="cover-foot">This guide shows the full workflow: analyze your ads, build the store, add bundles and upsells, run the backend, and keep improving.</p>
+    <p class="cover-foot">The workflow: Claude Fable 5.2 as the brain, Meta's official Ads AI Connector for your ad data, and Claude Code to build and run your store.</p>
   </div>
 </section>
 
 <section>
   <h2>What this guide will help you do</h2>
   <div class="summary">
-    <p>Most stores show every visitor the same page, even though the ads that brought them were completely different. Here, an AI agent reads your Meta ads, learns which hooks, visuals and customer types actually make you money, and builds a version of your store for each one. Then it handles the boring parts too: product images, bundles, upsells, a reviews page and the orders backend.</p>
+    <p>Most stores show every visitor the same page, even though the ads that brought them were completely different. Here, your AI agent reads your Meta ads, learns which hooks, visuals and customer types actually make you money, and builds a store version for each one. Then it handles the rest: product images, bundles, upsells, a reviews page, the orders backend and any integration you need.</p>
   </div>
 
   <h3>What's inside</h3>
   <ol class="toc">
     <li>How the workflow works</li>
     <li>What you need</li>
+    <li>Switch Claude to Fable 5.2</li>
     <li>Connect your Meta ads</li>
     <li>Find what's making you profit</li>
     <li>Build your store from one photo</li>
     <li>Make a version for each audience</li>
-    <li>Add bundles, upsells and product images</li>
-    <li>Reviews, orders and integrations</li>
-    <li>Rules for selling honestly</li>
-    <li>Fixes, checklist and glossary</li>
+    <li>Bundles, upsells and product images</li>
+    <li>Reviews, orders, integrations and launch</li>
+    <li>Rules, fixes, checklist and glossary</li>
   </ol>
 
   <div class="keep">
     <h2>How the workflow works</h2>
     <table>
-      <tr><th style="width:8%">#</th><th style="width:30%">Stage</th><th>What the agent does</th></tr>
-      <tr><td>1</td><td>Analyze</td><td>Reads your Meta ad results and creatives, and finds the hooks, visuals and ideal customers (ICP) that bring profit, not just clicks.</td></tr>
-      <tr><td>2</td><td>Build</td><td>Turns one product photo into a full store: pages, copy, images and checkout.</td></tr>
-      <tr><td>3</td><td>Match</td><td>Makes store versions for each audience you target on Meta, so the page matches the ad they clicked.</td></tr>
-      <tr><td>4</td><td>Grow</td><td>Adds bundles and upsells, runs the orders backend, connects your tools, and keeps testing.</td></tr>
+      <tr><th style="width:24%">Piece</th><th>What it does</th></tr>
+      <tr><td><strong>Claude Fable 5.2</strong></td><td>The brain. Anthropic's model that analyzes your ads, writes your store and makes the decisions.</td></tr>
+      <tr><td><strong>Meta Ads AI Connector</strong></td><td>Meta's official connection (an MCP server) that lets Claude read your ad results and, if you allow it, manage campaigns.</td></tr>
+      <tr><td><strong>Claude Code</strong></td><td>Builds your store as your own website: pages, checkout, orders backend and integrations. You own it, so there are no monthly app fees.</td></tr>
+      <tr><td><strong>Stripe</strong></td><td>Takes the payments at checkout. You pay a small fee per sale, no subscription.</td></tr>
     </table>
   </div>
 </section>
@@ -63,11 +63,12 @@
     <h2>What you need</h2>
     <table>
       <tr><th style="width:30%">You need</th><th>Details</th></tr>
-      <tr><td>The e-com agent platform</td><td>The platform I use in the reel, running on Claude Fable 5.2: <span class="fill">PLATFORM LINK FROM MY DM</span></td></tr>
-      <tr><td>A Meta ads account</td><td>With some ads that have already run, so there's data to learn from. You need admin access to the ad account.</td></tr>
+      <tr><td>A paid Claude plan</td><td>With the Claude desktop app and its <strong>Code</strong> tab, from <a href="https://claude.ai/download">claude.ai/download</a>.</td></tr>
+      <tr><td>A Meta ads account</td><td>With ads that have already run, so there's data to learn from, and full control of your business portfolio in Meta Business Suite.</td></tr>
+      <tr><td>A Stripe account</td><td>Free to open at <a href="https://stripe.com">stripe.com</a>. It starts in test mode, so you can try everything before taking real money.</td></tr>
       <tr><td>A good product photo</td><td>Sharp, well lit, plain background.</td></tr>
-      <tr><td>Your product details</td><td>Price, cost, what it does, sizes or variants, shipping times, and your return policy.</td></tr>
-      <tr><td>Payments</td><td>A payment provider for the store's checkout. The platform shows you which ones it supports.</td></tr>
+      <tr><td>Your product details</td><td>Price, your cost, what it does, variants, shipping times and your return policy.</td></tr>
+      <tr><td>A domain (optional)</td><td>Like yourbrand.com. Claude can also put the store online for free first.</td></tr>
     </table>
   </div>
 </section>
@@ -76,20 +77,33 @@
   <h2>Part 1: learn from your ads</h2>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">1</span><div><h3>Connect your Meta ads</h3><small>5 minutes</small></div></div>
+    <div class="step-head"><span class="step-num">1</span><div><h3>Switch Claude to Fable 5.2</h3><small>30 seconds</small></div></div>
+    <p>In the Claude app (both in chats and in the Code tab), open the <strong>model menu</strong> next to the message box and choose <strong>Fable 5.2</strong>. It's the model that does the deep analysis and building in this workflow. In Claude Code you can also type <code>/model</code> to switch.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>Connect your Meta ads</h3><small>10 minutes</small></div></div>
+    <p>Meta has official <strong>Ads AI Connectors</strong> (in open beta): an MCP server that connects AI apps like Claude to your ad account, with no coding or developer setup. It can do reporting, campaign management, catalog management and signal diagnostics.</p>
     <ol>
-      <li>Open the platform and create your account.</li>
-      <li>Find the <strong>Meta</strong> (or Facebook Ads) integration and click connect.</li>
-      <li>Sign in with Facebook and choose your <strong>ad account</strong>. Read the permissions. For analysis, the agent only needs to <strong>read</strong> your ad data.</li>
+      <li>Read Meta's announcement: <a href="https://www.facebook.com/business/news/meta-ads-ai-connectors">facebook.com/business/news/meta-ads-ai-connectors</a>, and follow the setup steps on Meta's help page it links to.</li>
+      <li>Create a folder called <code>My Store</code>, open it in the Claude app's <strong>Code</strong> tab (Local session), and ask Claude to help:</li>
     </ol>
-    <div class="box tip">
-      <div class="box-title">Read-only first</div>
-      <p>Let the agent read your ads before you let it create or change anything in Meta. You stay in control of your ad budget.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Connect Meta ads</span></div>
+<pre>Help me connect Meta's official Ads AI Connector (Meta's ads MCP
+server) to Claude, step by step. Use only Meta's official pages.
+I'll do every Meta login and approval myself.
+When it's connected, list my ad accounts to prove it works.
+Don't create, change or pause anything in my ads.</pre>
+    </div>
+    <div class="box warn">
+      <div class="box-title">Protect your ad budget</div>
+      <p>Meta's connector can create and edit ads, not just read them. Meta lets the owner of a business portfolio set <strong>rules</strong> for what AI agents may do, like changing budgets. Start by allowing reporting only, and keep budget changes for you.</p>
     </div>
   </div>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">2</span><div><h3>Find what's making you profit</h3><small>5–10 minutes · the agent works</small></div></div>
+    <div class="step-head"><span class="step-num">3</span><div><h3>Find what's making you profit</h3><small>5–10 minutes · the agent works</small></div></div>
     <div class="prompt">
       <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Analyze my ads</span></div>
 <pre>Analyze my Meta ads from the last <span class="fill">90</span> days.
@@ -100,7 +114,8 @@ My product costs me <span class="fill">$X</span> and sells for <span class="fill
 3. Describe my 2–3 best customer types (ICP): who they are,
    what they care about, and which ads they respond to.
 4. Tell me what the losing ads have in common.
-Show it in tables, then give me 5 lessons in plain English.</pre>
+Save it as ads-insights.md in this folder, then give me
+5 lessons in plain English.</pre>
     </div>
     <p>Check the numbers against your Ads Manager. If something looks off, ask the agent to explain how it calculated it.</p>
   </div>
@@ -110,61 +125,66 @@ Show it in tables, then give me 5 lessons in plain English.</pre>
   <h2>Part 2: build the store</h2>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">3</span><div><h3>Build your store from one photo</h3><small>Minutes</small></div></div>
-    <p>Upload your product photo, paste your product details, and send:</p>
+    <div class="step-head"><span class="step-num">4</span><div><h3>Build your store from one photo</h3><small>15–30 minutes · Claude Code builds it</small></div></div>
+    <p>Put your product photo in the <code>My Store</code> folder, then paste:</p>
     <div class="prompt">
       <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Build my store</span></div>
-<pre>Build a complete store for this product, using what you learned
-from my ads: the winning hooks, visuals and customer types.
+<pre>I'm a beginner. Build me a complete online store for this product
+(photo: product.jpg), using what you learned in ads-insights.md:
+the winning hooks, visuals and customer types.
 
 Product details: <span class="fill">PASTE: name, price, what it does, variants, shipping, returns</span>
 Brand feel: <span class="fill">e.g. clean and premium / bold and fun</span>
 
-Include: home page, product page, cart, checkout, FAQ, shipping and
-returns page, contact page, and all the product images.
-Use only true claims about the product.</pre>
+Include: home page, product page, cart, Stripe checkout, FAQ,
+shipping and returns page, contact page, and a private admin
+page where I see my orders. Use Stripe in TEST mode first.
+Tell me where to paste my Stripe keys (never in this chat).
+Use only true claims about the product. Then put it online and
+give me the link.</pre>
+    </div>
+    <div class="box tip">
+      <div class="box-title">Test mode first</div>
+      <p>Stripe gives you test card numbers. Buy your own product with one, check the order appears in your admin page, and only then ask Claude to switch to live payments.</p>
     </div>
   </div>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">4</span><div><h3>Make a version for each audience</h3><small>10 minutes</small></div></div>
+    <div class="step-head"><span class="step-num">5</span><div><h3>Make a version for each audience</h3><small>10 minutes</small></div></div>
     <p>This is the big idea: someone who clicked a "save time" ad should land on a page about saving time. Someone who clicked a "gift" ad should see a gift page.</p>
     <div class="prompt">
       <div class="prompt-label"><span>COPY THIS PROMPT</span><span>One version per audience</span></div>
-<pre>Make a version of the product page for each customer type you found.
-Change the headline, hero image, benefits order and offer to match
-the ads that audience responds to. Keep the price and product facts
-the same. Give each version its own link, and tell me which Meta ad
-set should send traffic to which version.</pre>
+<pre>Make a version of the product page for each customer type in
+ads-insights.md. Change the headline, hero image, benefits order
+and offer to match the ads that audience responds to. Keep the
+price and product facts the same. Give each version its own link,
+and tell me which Meta ad set should send traffic to which version.</pre>
     </div>
     <p>In Meta Ads Manager, set each ad's website link to the matching version. Now the ad and the page tell the same story.</p>
   </div>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">5</span><div><h3>Add bundles, upsells and product images</h3><small>10 minutes</small></div></div>
+    <div class="step-head"><span class="step-num">6</span><div><h3>Bundles, upsells and product images</h3><small>10–20 minutes</small></div></div>
     <div class="prompt">
       <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Raise my order value</span></div>
 <pre>Increase my average order value:
 1. Create 2–3 bundles (e.g. buy 2, family pack) with prices that
-   still give me at least <span class="fill">X%</span> margin.
+   still give me at least <span class="fill">X%</span> margin after product, shipping and fees.
 2. Add one upsell after "add to cart" and one after checkout.
-3. Make the product images I'm missing: lifestyle shots, size or
-   scale shots, and a "what's in the box" image. Keep the product
-   looking exactly like the real one.</pre>
+3. List the product images I'm missing (lifestyle, size or scale,
+   "what's in the box"), with a ready prompt for each one.</pre>
     </div>
+    <p>To make the images, use an AI image tool with your real product photo. My <strong>DREAMINA</strong> guide shows how to connect Dreamina to Claude so it makes them for you. Always keep the product looking exactly like the real one.</p>
   </div>
 
   <div class="step">
-    <div class="step-head"><span class="step-num">6</span><div><h3>Reviews, orders and integrations</h3><small>15 minutes</small></div></div>
+    <div class="step-head"><span class="step-num">7</span><div><h3>Reviews, orders, integrations and launch</h3><small>15–30 minutes</small></div></div>
     <ul>
-      <li><strong>Reviews page:</strong> ask the agent to build a reviews page and a way for customers to leave reviews after delivery. Fill it only with <strong>real reviews</strong>. You can import real ones from where you already sell.</li>
-      <li><strong>Orders backend:</strong> ask the agent to show you where orders, customers and payments appear, and how to mark an order as shipped or refunded.</li>
-      <li><strong>Integrations:</strong> ask for what you need, for example <em>"Connect my shipping company / email marketing / WhatsApp / accounting tool."</em> Approve each connection yourself.</li>
+      <li><strong>Reviews page:</strong> ask Claude to build a reviews page and send customers a "leave a review" email after delivery. Fill it only with <strong>real reviews</strong>.</li>
+      <li><strong>Orders backend:</strong> your admin page shows orders, customers and payments. Ask Claude to add "mark as shipped", tracking numbers and refunds.</li>
+      <li><strong>Integrations:</strong> just ask, for example <em>"Connect my shipping company / email marketing / WhatsApp / Google Sheets."</em> Claude builds it. Approve each account connection yourself.</li>
+      <li><strong>Launch:</strong> ask Claude to connect your domain, switch Stripe to live mode, and add the Meta pixel so Meta can track purchases.</li>
     </ul>
-    <div class="box tip">
-      <div class="box-title">Test before you launch</div>
-      <p>Place one test order yourself, from your phone, on every store version. Check the email confirmation, the payment and the order in the backend.</p>
-    </div>
   </div>
 </section>
 
@@ -187,7 +207,8 @@ set should send traffic to which version.</pre>
 <pre>Weekly review: compare my Meta ads and store results this week.
 Which store version converts best for each audience? Which bundle
 and upsell sell? Suggest 3 tests for next week, and new ad hooks
-based on what's working on the store.</pre>
+based on what's working on the store. Don't change my ads; give
+me the list and I'll approve.</pre>
     </div>
   </div>
 
@@ -195,24 +216,26 @@ based on what's working on the store.</pre>
     <h2>Fixes</h2>
     <table>
       <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
-      <tr><td>The agent can't see my ads</td><td>Reconnect Meta and pick the right ad account. You need admin access to it.</td></tr>
-      <tr><td>Not enough data to analyze</td><td>Run a few ads first. The agent learns from results, so more spend means better insights.</td></tr>
-      <tr><td>The product looks different in images</td><td>Upload sharper photos and say: "Keep the product exactly the same. Change only the background."</td></tr>
-      <tr><td>Visitors don't buy</td><td>Ask the agent to check that each ad and its store version tell the same story, and to test a new headline.</td></tr>
-      <tr><td>A bundle loses money</td><td>Give the agent your real costs (product, shipping, fees) and ask it to reprice.</td></tr>
+      <tr><td>Claude can't see my ads</td><td>Reconnect Meta's connector and pick the right ad account. You need full control of the business portfolio.</td></tr>
+      <tr><td>I don't see Fable 5.2</td><td>Update the Claude app and check your plan includes it. Open the model menu again.</td></tr>
+      <tr><td>Not enough data to analyze</td><td>Run a few ads first. The agent learns from results, so more data means better insights.</td></tr>
+      <tr><td>Checkout doesn't work</td><td>Check your Stripe keys are in the right file, and that you're using test cards in test mode.</td></tr>
+      <tr><td>Visitors don't buy</td><td>Ask Claude to check that each ad and its store version tell the same story, and to test a new headline.</td></tr>
+      <tr><td>A bundle loses money</td><td>Give Claude your real costs (product, shipping, Stripe fees) and ask it to reprice.</td></tr>
     </table>
   </div>
 
   <div class="section keep">
     <h2>Your checklist</h2>
     <ul class="checklist">
-      <li>I connected my Meta ad account (read-only to start)</li>
-      <li>The agent ranked my ads by profit and found my best customer types</li>
+      <li>Claude is set to Fable 5.2</li>
+      <li>Meta's Ads AI Connector is connected, with strict rules</li>
+      <li>Claude ranked my ads by profit and found my best customer types</li>
       <li>My store is built from my product photo, with true claims only</li>
       <li>Each audience has its own store version, linked to its ads</li>
       <li>Bundles and upsells keep my margin</li>
+      <li>I placed a test order with Stripe test mode</li>
       <li>My reviews page shows only real reviews</li>
-      <li>I placed a test order on every version</li>
       <li>I review results every week</li>
     </ul>
   </div>
@@ -220,13 +243,13 @@ based on what's working on the store.</pre>
   <div class="section keep">
     <h2>Mini glossary</h2>
     <table>
-      <tr><td style="width:30%">ICP</td><td>Ideal customer profile: the type of customer who buys the most from you.</td></tr>
+      <tr><td style="width:30%">Fable 5.2</td><td>One of Anthropic's Claude AI models, the brain of the agent.</td></tr>
+      <tr><td>MCP</td><td>A standard way to connect Claude to other tools, like your Meta ad account.</td></tr>
+      <tr><td>ICP</td><td>Ideal customer profile: the type of customer who buys the most from you.</td></tr>
       <tr><td>Hook</td><td>The first line or image of an ad that makes people stop scrolling.</td></tr>
-      <tr><td>Creative</td><td>The ad itself: the image or video and its text.</td></tr>
-      <tr><td>Bundle</td><td>Several products sold together for one price.</td></tr>
-      <tr><td>Upsell</td><td>An extra offer shown when someone is already buying.</td></tr>
-      <tr><td>AOV</td><td>Average order value: how much a customer spends per order.</td></tr>
-      <tr><td>Fable 5.2</td><td>One of Anthropic's Claude AI models, which powers the agent.</td></tr>
+      <tr><td>Bundle / upsell</td><td>Several products for one price / an extra offer when someone is already buying.</td></tr>
+      <tr><td>Stripe test mode</td><td>A practice mode where you can "buy" with fake cards to test your checkout.</td></tr>
+      <tr><td>Meta pixel</td><td>A small code that tells Meta when someone buys, so your ads get smarter.</td></tr>
     </table>
   </div>
 

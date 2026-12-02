@@ -49,7 +49,7 @@
     <table>
       <tr><th style="width:24%">Repo</th><th style="width:46%">What it makes</th><th>Cost</th></tr>
       <tr><td><strong>Vox Explainer</strong></td><td>A full explainer video in the style of Vox from one topic: script, voiceover, illustrated keyframes, animation, music and subtitles, as an MP4.</td><td>Free skill. Voice and visuals use paid AI models through one API key (the README estimates a few dollars per 60-second video).</td></tr>
-      <tr><td><strong>Claude Drawing skill</strong></td><td>Drawings and animations made entirely with code (SVG and CSS), so no image generation at all.</td><td>Free. No image credits.</td></tr>
+      <tr><td><strong>Claude Drawing skill</strong></td><td>Drawings and animations made entirely with code (SVG and CSS), so no image generation at all.</td><td>Free (draw-better-svg). No image credits.</td></tr>
       <tr><td><strong>Bang Motion</strong></td><td>Openers, promos and kinetic text where the camera moves through the scene like a real video.</td><td>Free.</td></tr>
     </table>
   </div>
@@ -122,16 +122,13 @@ and tell me the cost before the expensive steps.</pre>
 
   <div class="step">
     <div class="step-head"><span class="step-num">4</span><div><h3>Install it</h3><small>5 minutes</small></div></div>
+    <p>The drawing skill is <strong>draw-better-svg</strong> (free, MIT license): <a href="https://github.com/arlinamid/draw-better-svg">github.com/arlinamid/draw-better-svg</a>. It plans, draws, animates, checks and repairs SVG graphics: icons, logos, illustrations, diagrams, charts and logo animations. In Claude Code, type these two commands one at a time:</p>
     <div class="prompt">
-      <div class="prompt-label"><span>THE REPO</span><span>GitHub link</span></div>
-<pre><span class="fill">CLAUDE DRAWING SKILL LINK FROM MY DM</span></pre>
+      <div class="prompt-label"><span>TYPE IN CLAUDE CODE</span><span>Install draw-better-svg</span></div>
+<pre>/plugin marketplace add arlinamid/draw-better-svg
+/plugin install draw-better-svg@draw-better-svg</pre>
     </div>
-    <div class="prompt">
-      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Install the drawing skill</span></div>
-<pre>Install this skill for Claude Code: <span class="fill">PASTE THE LINK</span>
-Read its README, install it the recommended way, and show me
-one small example so I know it works.</pre>
-    </div>
+    <p>It starts automatically when you ask for a drawing, or you can call it with <code>/draw-better-svg:draw-better-svg</code>. Before it hands you the result, it opens a <strong>review page</strong> in your browser: click on the drawing to pin a comment ("make this line thicker"), press <strong>Send to agent</strong>, and Claude fixes it.</p>
   </div>
 
   <div class="step">
@@ -215,7 +212,7 @@ through the scene, my colours <span class="fill">#6a4cf5</span> and white. Mood:
       <li>ffmpeg, Python and Node.js are installed</li>
       <li>Vox Explainer is installed and my Atlas Cloud key is saved safely</li>
       <li>I made my first Vox-style explainer</li>
-      <li>The Claude Drawing skill is installed and drew my first animation</li>
+      <li>draw-better-svg is installed and drew my first animation</li>
       <li>Bang Motion is installed and made my opener</li>
       <li>I exported my videos as MP4</li>
     </ul>
