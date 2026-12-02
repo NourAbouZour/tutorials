@@ -27,13 +27,13 @@
       "date": "2026-11-30"
     },
     {
-      "active": false,
+      "active": true,
       "word": "PLUGINS",
       "title": "3 free plugins that turn Claude Code into an SEO expert",
       "description": "Connect Claude Code to Google Search Console, add OpenSEO (an open-source Semrush alternative) and the GEO Optimizer skill for AI search. Step-by-step setup, ready prompts and a weekly SEO routine.",
       "pdf": "plugins.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgaDixyzhnT/",
+      "date": "2026-12-01"
     },
     {
       "active": true,
