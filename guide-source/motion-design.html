@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>3 Free Repos That Turn Claude into a Motion Designer</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>MOTION</b></span>
+    <h1>Turn Claude into<br><span class="grad">a motion designer</span></h1>
+    <p class="subtitle">Three free, open-source repos that make Claude Code create videos like a real motion designer: Vox-style explainers with voiceover, drawings and animations made entirely with code, and cinematic openers where the camera actually moves.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Beginner</strong></div>
+      <div><span>Setup time</span><strong>About 30 min</strong></div>
+      <div><span>Repos</span><strong>Free, open source</strong></div>
+    </div>
+    <p class="cover-foot">You need the Claude desktop app with the Code tab. Only the Vox Explainer needs a paid API key, for the voice and visuals.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>You'll install three <strong>skills</strong> into Claude Code. A skill is a set of expert instructions Claude follows for one kind of job. Once they're installed, you just describe the video you want, and Claude makes it in that style. Each one gives your videos a different look, so they don't all come out the same.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>The 3 repos at a glance</li>
+    <li>Before you start</li>
+    <li>Repo 1: Vox Explainer</li>
+    <li>Repo 2: Claude Drawing skill</li>
+    <li>Repo 3: Bang Motion</li>
+    <li>Turn the results into MP4 videos</li>
+    <li>Which one to use when</li>
+    <li>Fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>The 3 repos at a glance</h2>
+    <table>
+      <tr><th style="width:24%">Repo</th><th style="width:46%">What it makes</th><th>Cost</th></tr>
+      <tr><td><strong>Vox Explainer</strong></td><td>A full explainer video in the style of Vox from one topic: script, voiceover, illustrated keyframes, animation, music and subtitles, as an MP4.</td><td>Free skill. Voice and visuals use paid AI models through one API key (the README estimates a few dollars per 60-second video).</td></tr>
+      <tr><td><strong>Claude Drawing skill</strong></td><td>Drawings and animations made entirely with code (SVG and CSS), so no image generation at all.</td><td>Free. No image credits.</td></tr>
+      <tr><td><strong>Bang Motion</strong></td><td>Openers, promos and kinetic text where the camera moves through the scene like a real video.</td><td>Free.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>Before you start</h2>
+    <ol>
+      <li>Install the <strong>Claude desktop app</strong> from <a href="https://claude.ai/download">claude.ai/download</a>. The <strong>Code</strong> tab (Claude Code) comes with paid Claude plans.</li>
+      <li>Create a folder called <code>Motion</code> on your computer.</li>
+      <li>Open the Claude app, click <strong>Code</strong>, start a <strong>Local</strong> session and choose that folder.</li>
+      <li>Ask Claude: <em>"Check if ffmpeg, Python and Node.js are installed on this computer. Install whatever is missing and explain each step."</em> These free tools let Claude put videos together.</li>
+    </ol>
+    <div class="box tip">
+      <div class="box-title">Install one copy of each skill</div>
+      <p>If a skill ends up installed twice (once as a plugin and once in your skills folder), they can conflict. If Claude seems confused, ask: <em>"List my installed skills and remove any duplicates."</em></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Repo 1: Vox Explainer</h2>
+  <p>If you've seen Vox videos, you know the look: collage-style illustrations, calm voiceover, clever motion, and subtitles. This skill makes Claude produce that whole pipeline for you.</p>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><div><h3>Get your API key</h3><small>5 minutes</small></div></div>
+    <p>The skill uses several AI models for the voice, images, animation and music, all through one service called <strong>Atlas Cloud</strong>.</p>
+    <ol>
+      <li>Go to <a href="https://atlascloud.ai">atlascloud.ai</a> and create an account (the README says new accounts get free credits).</li>
+      <li>Create an <strong>API key</strong> in your account.</li>
+      <li>Don't paste it in the chat. Claude will tell you where to save it in the next step.</li>
+    </ol>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>Install the skill</h3><small>5 minutes</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Install Vox Explainer</span></div>
+<pre>Install the Vox Explainer skill from
+https://github.com/CK42BB/vox-explainer-skill
+into my Claude Code skills folder (~/.claude/skills/vox-explainer).
+
+Read the README, install everything it needs (ffmpeg with libass,
+Python with requests), and tell me exactly where to save my
+ATLASCLOUD_API_KEY. I'll paste the key there myself.
+Then confirm the skill is ready.</pre>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Make your first explainer</h3><small>15–30 minutes · Claude works</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Vox-style video</span></div>
+<pre>Make me a 60-second Vox-style explainer about <span class="fill">YOUR TOPIC</span>.
+Audience: <span class="fill">e.g. small business owners</span>.
+Start with a cheap draft so I can check the script and look,
+and tell me the cost before the expensive steps.</pre>
+    </div>
+    <div class="box note">
+      <div class="box-title">Watch the cost</div>
+      <p>The skill quotes a budget before the expensive stages. The animation step costs the most. Approve the script and the draft first, so you don't pay twice for changes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Repo 2: Claude Drawing skill</h2>
+  <p>This one draws and animates everything with <strong>code</strong>: shapes, lines, icons, characters and diagrams built from SVG and CSS. Nothing is generated by an image model, so you don't spend a single image credit, and every detail can be edited.</p>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Install it</h3><small>5 minutes</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>THE REPO</span><span>GitHub link</span></div>
+<pre><span class="fill">CLAUDE DRAWING SKILL LINK FROM MY DM</span></pre>
+    </div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Install the drawing skill</span></div>
+<pre>Install this skill for Claude Code: <span class="fill">PASTE THE LINK</span>
+Read its README, install it the recommended way, and show me
+one small example so I know it works.</pre>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><div><h3>Draw and animate</h3><small>Minutes</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Animated drawing</span></div>
+<pre>Draw a simple animated scene with code: <span class="fill">e.g. a rocket launching from a laptop screen</span>.
+Hand-drawn line style, my brand colours <span class="fill">#6a4cf5</span> and white,
+8 seconds, loops. Lines draw themselves in, then things start moving.</pre>
+    </div>
+    <p>Great for logo reveals, animated icons, diagrams that build step by step, and backgrounds for your reels.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Repo 3: Bang Motion</h2>
+  <p>Bang Motion makes <strong>openers, promos and kinetic typography</strong> where a camera moves through the scene and the text lives inside it, so it feels like a real video, not a slideshow. Every video comes out with a different look.</p>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">6</span><div><h3>Install it</h3><small>2 minutes</small></div></div>
+    <p>In Claude Code, type these two commands, one at a time:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>TYPE IN CLAUDE CODE</span><span>Install Bang Motion</span></div>
+<pre>/plugin marketplace add bangtutorial/bang-motion
+/plugin install bang-motion@bang-motion</pre>
+    </div>
+    <p>To update it later: <code>/plugin marketplace update bang-motion</code>.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">7</span><div><h3>Make your opener</h3><small>10 minutes</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Video opener</span></div>
+<pre>Make an opener for my <span class="fill">YouTube channel / reel / product launch</span> called "<span class="fill">NAME</span>".
+The text: "<span class="fill">YOUR LINE</span>". 6 seconds, 9:16 vertical, the camera moves
+through the scene, my colours <span class="fill">#6a4cf5</span> and white. Mood: <span class="fill">bold / calm / techy</span>.</pre>
+    </div>
+    <p>Bang Motion delivers one <code>index.html</code> file. Double-click it to watch it in your browser.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">8</span><div><h3>Turn the results into MP4 videos</h3><small>5 minutes</small></div></div>
+    <ul>
+      <li><strong>Vox Explainer</strong> already gives you an MP4.</li>
+      <li><strong>Bang Motion</strong> includes an export script that records the animation frame by frame into an MP4 (it needs Node.js and ffmpeg). Ask: <em>"Export this opener to MP4 at 1080 × 1920."</em></li>
+      <li><strong>Drawing skill</strong> animations: ask <em>"Record this animation to an MP4 I can post."</em></li>
+    </ul>
+    <p>Then drop the MP4 into CapCut or any editor to add your voice, music and captions.</p>
+  </div>
+
+  <div class="section keep">
+    <h2>Which one to use when</h2>
+    <table>
+      <tr><th style="width:40%">You want</th><th>Use</th></tr>
+      <tr><td>Explain a topic in 60 seconds, with voice</td><td>Vox Explainer</td></tr>
+      <tr><td>An intro for your reels or channel</td><td>Bang Motion</td></tr>
+      <tr><td>A product promo with big moving text</td><td>Bang Motion</td></tr>
+      <tr><td>Animated diagrams, icons or a logo reveal, for free</td><td>Claude Drawing skill</td></tr>
+      <tr><td>Something you'll edit and reuse every week</td><td>Drawing skill or Bang Motion (it's all code)</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>Claude doesn't use the skill</td><td>Name it in your request: "Use the Bang Motion skill to…". If that fails, ask Claude to list your installed skills.</td></tr>
+      <tr><td>"ffmpeg not found"</td><td>Ask Claude to install ffmpeg and add it to your PATH, then restart the Claude app.</td></tr>
+      <tr><td>Vox Explainer stops with a key error</td><td>Check your ATLASCLOUD_API_KEY is saved where Claude said, and that you still have credits.</td></tr>
+      <tr><td>The Bang Motion file shows a blank page</td><td>It loads fonts and animation code from the internet. Check your connection and open it again.</td></tr>
+      <tr><td>All my videos look the same</td><td>Change the mood, colours and style words each time, or switch repos.</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>Claude Code is open in my Motion folder</li>
+      <li>ffmpeg, Python and Node.js are installed</li>
+      <li>Vox Explainer is installed and my Atlas Cloud key is saved safely</li>
+      <li>I made my first Vox-style explainer</li>
+      <li>The Claude Drawing skill is installed and drew my first animation</li>
+      <li>Bang Motion is installed and made my opener</li>
+      <li>I exported my videos as MP4</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">Repo</td><td>Short for repository: a project folder shared on GitHub.</td></tr>
+      <tr><td>Skill</td><td>Expert instructions Claude Code follows for one kind of job.</td></tr>
+      <tr><td>Plugin</td><td>A package that installs skills and tools into Claude Code.</td></tr>
+      <tr><td>API key</td><td>A secret key that lets an app use a paid service. Treat it like a password.</td></tr>
+      <tr><td>SVG</td><td>Images made of code (shapes and lines), so they stay sharp and can be animated.</td></tr>
+      <tr><td>Kinetic typography</td><td>Text that moves and animates to tell the story.</td></tr>
+      <tr><td>ffmpeg</td><td>A free tool that joins, converts and exports video and audio.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>Your own motion designer, for free.</h2>
+    <p>Pick one repo, make one video today, and give every video its own look.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Claude Apps: Turn Anything Claude Builds into a Real Desktop App</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>APPS</b></span>
+    <h1>Turn Claude chats into<br><span class="grad">real desktop apps</span></h1>
+    <p class="subtitle">Anything Claude builds for you in a chat, you can now install as a real app on your computer, with its own window, its own icon, and a place in your dock or Start menu. Plus 10 apps you can build today.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Complete beginner</strong></div>
+      <div><span>First app</span><strong>About 10 min</strong></div>
+      <div><span>Works on</span><strong>Mac and Windows</strong></div>
+    </div>
+    <p class="cover-foot">"Install as app" is in beta on all Claude plans, including Free, in the Claude desktop app.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>Until now, the tools Claude built for you stayed stuck inside a chat window. Now you can install them as real apps. In this guide you'll build your first app (a teleprompter that floats above every window while you record), install it, give it the right permissions safely, and pick from 10 ready prompts for useful apps you can build today.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>What Claude apps are</li>
+    <li>What you need</li>
+    <li>Build your first app: a teleprompter</li>
+    <li>Install it as an app</li>
+    <li>Permissions: what apps can do</li>
+    <li>Edit and update your app</li>
+    <li>10 apps you can build today</li>
+    <li>Stay safe</li>
+    <li>Fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>What Claude apps are</h2>
+    <p>When Claude builds something interactive for you, like a calculator, a tracker or a dashboard, it's called an <strong>artifact</strong>. With <strong>Install as app</strong>, that artifact becomes a real desktop app:</p>
+    <div class="cards">
+      <div class="card"><h3>A real app</h3><p>Its own window and icon. On Mac it's in a <strong>Claude Apps</strong> folder in Applications. On Windows it's in the Start menu.</p></div>
+      <div class="card"><h3>Not just a widget</h3><p>With your permission, it can send notifications, use keyboard shortcuts, stay on top of other windows, and even run programs and change files.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>What you need</h2>
+    <table>
+      <tr><th style="width:30%">You need</th><th>Details</th></tr>
+      <tr><td>The Claude desktop app</td><td>On <strong>Mac or Windows</strong>, updated to the latest version. Download it from <a href="https://claude.ai/download">claude.ai/download</a>. Apps don't work on the web, on phones or on Linux.</td></tr>
+      <tr><td>Any Claude plan</td><td>It's rolling out in beta on all plans, including Free. On Team and Enterprise, an admin may need to switch it on.</td></tr>
+      <tr><td>An internet connection</td><td>Apps run through your signed-in Claude app, so you need to be online to open them.</td></tr>
+    </table>
+    <p>Building an app, and anything it asks Claude to do, counts toward your plan's usage limits.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Build and install your first app</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><div><h3>Build a teleprompter</h3><small>5 minutes</small></div></div>
+    <p>This is the one from the reel. Open the Claude desktop app, start a new chat and paste:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Teleprompter app</span></div>
+<pre>Build me a teleprompter app I can install on my computer.
+- A big text box where I paste my script.
+- Smooth scrolling text, with speed and font size controls.
+- Space bar to start and pause, arrow keys to change the speed.
+- Mirror mode, and a dark background with large white text.
+- It should stay on top of all my other windows while I record.
+Keep it simple and clean.</pre>
+    </div>
+    <p>Claude builds it and shows it next to the chat. Try it, and ask for changes: <em>"Make the text bigger by default"</em> or <em>"Add a countdown before it starts."</em></p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>Install it as an app</h3><small>30 seconds</small></div></div>
+    <ol>
+      <li><strong>Right-click</strong> the app Claude made, or open its <strong>title menu</strong> or the <strong>Share</strong> menu.</li>
+      <li>Choose <strong>Install as app</strong>, and confirm.</li>
+      <li>That's it. Open it from your <strong>Dock</strong> or <strong>Applications → Claude Apps</strong> on Mac, or from the <strong>Start menu</strong> on Windows, like any other app.</li>
+    </ol>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Give it the permissions it needs</h3><small>1 minute</small></div></div>
+    <p>By default, an installed app can only do what it could do in a browser. It asks before doing more. You can allow:</p>
+    <table class="keep">
+      <tr><th style="width:34%">Permission</th><th>What it allows</th></tr>
+      <tr><td>Always on top</td><td>The window floats above everything, perfect for the teleprompter.</td></tr>
+      <tr><td>Notifications</td><td>Reminders and alerts, even when the app is in the background.</td></tr>
+      <tr><td>Global shortcuts</td><td>Keyboard shortcuts that work from any app.</td></tr>
+      <tr><td>Menu bar / system tray</td><td>A small icon in your Mac menu bar or Windows tray.</td></tr>
+      <tr><td>Full computer access</td><td>Run programs and read, change or delete files without asking each time. Only for apps you built yourself (or, on Team and Enterprise, built by your organization).</td></tr>
+    </table>
+    <p>For the teleprompter, allow <strong>Always on top</strong>. Nothing else is needed.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Edit and update your app</h3><small>Anytime</small></div></div>
+    <p>Go back to the chat where you built it and ask for changes. The installed app <strong>updates automatically</strong>. After each update, Claude asks again for any permissions, even after your own edits, so you always know what the new version can do.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>10 apps you can build today</h2>
+  <p>Copy a prompt, build it, then install it. Each one shows the permission it needs.</p>
+
+  <div class="prompt">
+    <div class="prompt-label"><span>1 · FOCUS TIMER</span><span>Notifications</span></div>
+<pre>Build a Pomodoro focus timer: 25 minutes work, 5 minutes break,
+a notification when each ends, and today's count of sessions.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>2 · WATER AND STRETCH REMINDER</span><span>Notifications</span></div>
+<pre>Build a reminder app that notifies me to drink water every hour
+and stretch every 2 hours, between 9:00 and 19:00, with a pause button.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>3 · QUICK NOTES</span><span>Global shortcut</span></div>
+<pre>Build a quick-notes app that opens with a keyboard shortcut from
+anywhere, saves notes automatically, and lets me search them.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>4 · CLIPBOARD OF SNIPPETS</span><span>Global shortcut</span></div>
+<pre>Build a snippets app where I save replies I type often (prices,
+addresses, links) and copy any of them with one click.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>5 · CONTENT PLANNER</span><span>None</span></div>
+<pre>Build a content planner: a weekly board of reel ideas with status
+(idea, scripted, filmed, posted), hooks, and posting dates.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>6 · INVOICE MAKER</span><span>None</span></div>
+<pre>Build an invoice maker: my business details, client, items, tax,
+and a button to save it as a clean PDF.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>7 · HABIT TRACKER</span><span>Notifications</span></div>
+<pre>Build a habit tracker with streaks, a daily check-in reminder,
+and a monthly view.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>8 · MEETING TIMER</span><span>Always on top</span></div>
+<pre>Build a small meeting timer that floats on top of my call window,
+shows time left per agenda item, and turns red when we run over.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>9 · FILE ORGANIZER</span><span>Full computer access</span></div>
+<pre>Build an app that sorts my Downloads folder into Images, Documents,
+Videos and Other, shows me the plan, and only moves files after I click OK.</pre>
+  </div>
+  <div class="prompt">
+    <div class="prompt-label"><span>10 · DAILY DASHBOARD</span><span>Menu bar</span></div>
+<pre>Build a menu bar app that shows today's date, my top 3 tasks,
+and a countdown to my next deadline.</pre>
+  </div>
+</section>
+
+<section class="section">
+  <div class="box warn keep">
+    <div class="box-title">Stay safe</div>
+    <ul>
+      <li><strong>Anthropic does not review apps before you install them.</strong> Only install apps you built yourself or that someone you trust made.</li>
+      <li><strong>Give the fewest permissions.</strong> Only allow what the app really needs. Most apps need none.</li>
+      <li><strong>Be careful with full computer access.</strong> An app with it can change or delete files. Make sure it asks before moving or deleting anything (like app 9 above).</li>
+      <li><strong>Re-check after updates.</strong> When Claude asks for permissions again, read what changed.</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>I don't see "Install as app"</td><td>Update the Claude desktop app and restart it. It's not available on the web, on phones or on Linux. On Team or Enterprise, ask your admin.</td></tr>
+      <tr><td>The option is greyed out</td><td>Docs, Slides and Sheets artifacts, and some older artifacts, can't be installed. Ask Claude to rebuild it as an interactive app.</td></tr>
+      <tr><td>The app won't open</td><td>Check you're online and signed in to the Claude desktop app.</td></tr>
+      <tr><td>Notifications don't show</td><td>Allow notifications for the app, and check your computer's notification settings.</td></tr>
+      <tr><td>The app lost a feature after an update</td><td>Go back to its chat and say: "Bring back <span class="fill">X</span>. Keep everything else the same."</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>My Claude desktop app is up to date (Mac or Windows)</li>
+      <li>I built my teleprompter</li>
+      <li>I installed it with "Install as app"</li>
+      <li>It opens from my dock or Start menu</li>
+      <li>I allowed only "Always on top"</li>
+      <li>I built at least one more app from the list</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">Artifact</td><td>Something Claude builds that you can use and share, like an app, a page or a document.</td></tr>
+      <tr><td>Install as app</td><td>The option that turns an artifact into a desktop app.</td></tr>
+      <tr><td>Permission</td><td>Something an app must ask you before doing, like sending notifications.</td></tr>
+      <tr><td>Always on top</td><td>A window that stays above all other windows.</td></tr>
+      <tr><td>Global shortcut</td><td>A keyboard shortcut that works from any app.</td></tr>
+      <tr><td>Beta</td><td>A new feature that's still being tested and improved.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>Stop building toys. Build tools.</h2>
+    <p>What you build with AI doesn't have to stay in a chat window anymore.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>

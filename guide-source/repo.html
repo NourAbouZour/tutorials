@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Graphify: Make Your Claude Code Plan Last Much Longer</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>REPO</b></span>
+    <h1>Stop burning tokens<br><span class="grad">with Graphify</span></h1>
+    <p class="subtitle">Every new Claude Code session, Claude reads your project again: every file, every function, thousands of tokens gone before you even ask your question. Graphify builds a knowledge graph of your project once, so Claude reads the map instead of the whole codebase.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Beginner</strong></div>
+      <div><span>Setup time</span><strong>10–15 min</strong></div>
+      <div><span>Cost</span><strong>Free, open source</strong></div>
+    </div>
+    <p class="cover-foot">You need Claude Code (the Code tab in the Claude desktop app) and a project folder you work on with it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>You'll install Graphify, build a graph of your project, and connect it to Claude Code so every new session starts from the graph instead of re-reading your files. That means fewer tokens per session, and your plan lasts a lot longer before you hit your limit.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>Why your plan runs out so fast</li>
+    <li>What Graphify does</li>
+    <li>Install Graphify</li>
+    <li>Build your first graph</li>
+    <li>Connect it to Claude Code</li>
+    <li>Ask the graph questions</li>
+    <li>Keep the graph up to date</li>
+    <li>More ways to save tokens</li>
+    <li>Fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>Why your plan runs out so fast</h2>
+    <p>Claude doesn't remember your project between sessions. So when you start a new session and ask, <em>"Where is the login handled?"</em>, Claude searches and opens file after file to find out. Every file it reads costs <strong>tokens</strong>, the units your plan is measured in. On a big project, that exploring can use a big part of your budget before Claude even starts on your actual task. That's how a lot of people use up their plan in two days.</p>
+  </div>
+
+  <div class="keep">
+    <h2>What Graphify does</h2>
+    <div class="cards">
+      <div class="card"><h3>Without Graphify</h3><p>Every session: search, open, read file after file, rebuild an understanding of your project, then answer. Repeat tomorrow.</p></div>
+      <div class="card"><h3>With Graphify</h3><p>Run it once: it reads your whole project and builds a <strong>knowledge graph</strong> of every file, function and connection. Next session, Claude reads the graph and goes straight to the right place.</p></div>
+    </div>
+    <p>The code part runs <strong>locally on your computer</strong> (no AI, nothing leaves your machine), so building the graph of your code doesn't cost tokens. Graphify can also read docs, PDFs and images, but that part uses an AI model, so it does cost some tokens.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Set it up</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><div><h3>Install Graphify</h3><small>5 minutes</small></div></div>
+    <p>Graphify's official home is <a href="https://github.com/Graphify-Labs/graphify">github.com/Graphify-Labs/graphify</a>. The package name has <strong>two y's</strong>: <code>graphifyy</code>. Other packages with similar names aren't official.</p>
+    <p>Open your project in Claude Code and paste:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Install Graphify</span></div>
+<pre>Install Graphify from https://github.com/Graphify-Labs/graphify
+(the package is "graphifyy", with two y's).
+
+It needs Python 3.11 or newer and uv. Check what I have, install
+what's missing, then run:
+  uv tool install graphifyy
+  graphify install
+Explain each step in one simple sentence.</pre>
+    </div>
+    <p>Prefer to type it yourself? In a terminal: <code>uv tool install graphifyy</code>, then <code>graphify install</code>. The second command sets Graphify up for Claude Code.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>Build your first graph</h3><small>A few minutes, once</small></div></div>
+    <p>In Claude Code, inside your project, type:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>TYPE IN CLAUDE CODE</span><span>Build the graph</span></div>
+<pre>/graphify .</pre>
+    </div>
+    <p>The dot means "this whole project". Graphify creates a <code>graphify-out</code> folder with:</p>
+    <table class="keep">
+      <tr><th style="width:30%">File</th><th>What it is</th></tr>
+      <tr><td><code>graph.html</code></td><td>An interactive map of your project. Open it in your browser and explore.</td></tr>
+      <tr><td><code>GRAPH_REPORT.md</code></td><td>The highlights: key concepts, surprising connections, and suggested questions.</td></tr>
+      <tr><td><code>graph.json</code></td><td>The full graph that Claude reads instead of your files.</td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Connect it to Claude Code</h3><small>1 minute</small></div></div>
+    <p>Run this once in your project, so Claude checks the graph before searching through files:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>TYPE IN YOUR TERMINAL</span><span>Make Claude use the graph</span></div>
+<pre>graphify claude install</pre>
+    </div>
+    <p>Or just tell Claude Code: <em>"Run graphify claude install in this project."</em> From now on, new sessions start from the map.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Use it every day</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Ask the graph questions</h3><small>Seconds</small></div></div>
+    <table class="keep">
+      <tr><th style="width:44%">Type</th><th>What you get</th></tr>
+      <tr><td><code>/graphify query "how does checkout work?"</code></td><td>An answer from the graph, without reading every file.</td></tr>
+      <tr><td><code>/graphify path "LoginPage" "Database"</code></td><td>How two parts of your project connect.</td></tr>
+      <tr><td><code>/graphify explain "PaymentService"</code></td><td>What one part does and what depends on it.</td></tr>
+    </table>
+    <p>Or just work normally. Claude now uses the graph to find its way around.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><div><h3>Keep the graph up to date</h3><small>Automatic, once set up</small></div></div>
+    <p>When your code changes, the graph needs a refresh. Pick one:</p>
+    <ul>
+      <li><strong>Automatic (recommended):</strong> run <code>graphify hook install</code>. It rebuilds the graph every time you commit or switch branch.</li>
+      <li><strong>After pulling changes:</strong> run <code>graphify update .</code></li>
+      <li><strong>Only what changed:</strong> <code>/graphify . --update</code> re-reads just the changed files.</li>
+    </ul>
+    <p>To remove it: <code>graphify uninstall</code> (add <code>--purge</code> to also delete the <code>graphify-out</code> folder).</p>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">6</span><div><h3>More ways to save tokens</h3><small>Good habits</small></div></div>
+    <ul>
+      <li><strong>One task per session.</strong> Start a new session for a new task instead of one endless chat.</li>
+      <li><strong>Point Claude to the right place:</strong> "The bug is in the checkout page" beats "find the bug".</li>
+      <li><strong>Use /compact</strong> when a long session gets heavy, so Claude summarizes and keeps going.</li>
+      <li><strong>Keep a short CLAUDE.md</strong> with your project's key facts, so Claude doesn't rediscover them.</li>
+      <li><strong>Pick the right model:</strong> a smaller, faster model for simple jobs uses less of your limit.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>"graphify: command not found"</td><td>Close and reopen your terminal or the Claude app. If it still fails, ask Claude to check that uv's tools folder is on your PATH.</td></tr>
+      <tr><td>Python version error</td><td>Graphify needs Python 3.11 or newer. Ask Claude to install a newer Python with uv.</td></tr>
+      <tr><td>/graphify isn't recognized</td><td>Run <code>graphify install</code> again, then restart Claude Code.</td></tr>
+      <tr><td>Claude still reads lots of files</td><td>Run <code>graphify claude install</code> in the project, and make sure the graph is up to date.</td></tr>
+      <tr><td>Building used tokens</td><td>Code is free to graph. Docs, PDFs and images use an AI model. Graph just your code folder if you want zero cost.</td></tr>
+      <tr><td>I installed the wrong package</td><td>Remove it, and install <code>graphifyy</code> (two y's) from Graphify-Labs.</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>I installed graphifyy (two y's) from the official repo</li>
+      <li>I ran graphify install</li>
+      <li>I built my graph with /graphify .</li>
+      <li>I opened graph.html and read GRAPH_REPORT.md</li>
+      <li>I ran graphify claude install in my project</li>
+      <li>The graph updates automatically with graphify hook install</li>
+      <li>I start a new session for each new task</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">Token</td><td>A small piece of text. AI usage and plan limits are counted in tokens.</td></tr>
+      <tr><td>Codebase</td><td>All the code files of a project.</td></tr>
+      <tr><td>Knowledge graph</td><td>A map of things and how they connect, like files, functions and who calls whom.</td></tr>
+      <tr><td>Session</td><td>One conversation with Claude Code. Each new one starts with a fresh memory.</td></tr>
+      <tr><td>uv</td><td>A fast, free tool that installs Python programs.</td></tr>
+      <tr><td>Hook</td><td>A small automatic action that runs at a set moment, like after a commit.</td></tr>
+      <tr><td>CLAUDE.md</td><td>A file of project notes that Claude Code reads at the start of each session.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>Same plan, way more work done.</h2>
+    <p>Build the map once, and stop paying for Claude to rediscover your project every morning.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>
