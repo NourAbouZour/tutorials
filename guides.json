@@ -9,13 +9,13 @@
   },
   "guides": [
     {
-      "active": false,
+      "active": true,
       "word": "MOTION DESIGN",
       "title": "3 free repos that turn Claude into a motion designer",
       "description": "Install Vox Explainer for Vox-style explainers with voiceover, a Claude Drawing skill that draws and animates with code (no image credits), and Bang Motion for openers where the camera really moves.",
       "pdf": "motion-design.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgfNHfjzAlc/",
+      "date": "2026-12-03"
     },
     {
       "active": false,
