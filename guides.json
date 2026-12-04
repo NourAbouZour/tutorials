@@ -18,13 +18,13 @@
       "date": "2026-12-03"
     },
     {
-      "active": false,
+      "active": true,
       "word": "STORE",
       "title": "Your Meta ads, your AI-built store with a Fable 5.2 agent",
       "description": "Connect your Meta ads to an e-com agent on Claude Fable 5.2: find the hooks, visuals and customers that bring profit, build a store from one product photo, make a version per audience, and add bundles, upsells and a backend.",
       "pdf": "store.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/Dghx-kFTmhS/",
+      "date": "2026-12-04"
     },
     {
       "active": true,
