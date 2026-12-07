@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>10 Website Effects Nobody Is Using Yet</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>EFFECTS</b></span>
+    <h1>10 website effects<br><span class="grad">nobody is using yet</span></h1>
+    <p class="subtitle">Liquid cursors, 3D fly-throughs, particles that fall apart, a hyperspace tunnel. These effects stop the scroll. For each one: what it does, how it works, and the exact prompt to make Claude build it on your site.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Beginner friendly</strong></div>
+      <div><span>Per effect</span><strong>15–60 min</strong></div>
+      <div><span>Cost</span><strong>Free libraries</strong></div>
+    </div>
+    <p class="cover-foot">You need Claude Code (the Code tab in the Claude desktop app). Every effect is built with free tools like Three.js, GSAP and WebGL.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>You'll learn the 10 effects from the reel, see how each one works in simple words, and build any of them with one prompt. You'll also learn the rules that keep these effects fast, usable on phones and comfortable for everyone, so your site stops the scroll without driving people away.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>Before you start</li>
+    <li>The 10 effects at a glance</li>
+    <li>Effects 1–5, with prompts</li>
+    <li>Effects 6–10, with prompts</li>
+    <li>Rules for using effects well</li>
+    <li>Where to see more live examples</li>
+    <li>Fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>Before you start</h2>
+    <ol>
+      <li>Open the Claude desktop app, click <strong>Code</strong>, start a <strong>Local</strong> session, and choose your website's folder (or a new folder called <code>Effects</code> to experiment).</li>
+      <li>Collect what the effect needs: images, your product's 3D model (a <code>.glb</code> file, if you have one), logo and colours.</li>
+      <li>Paste one prompt from this guide at a time. Test each effect before adding the next.</li>
+    </ol>
+    <div class="box tip">
+      <div class="box-title">One wow effect per page</div>
+      <p>Pick one hero effect for your homepage, not all ten. One great effect feels premium. Ten feels like a theme park.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>The 10 effects at a glance</h2>
+    <table>
+      <tr><th style="width:6%">#</th><th style="width:30%">Effect</th><th style="width:34%">Best for</th><th>Built with</th></tr>
+      <tr><td>1</td><td>Liquid cursor reveal</td><td>Portfolios, personal brands</td><td>WebGL fluid sim, Three.js</td></tr>
+      <tr><td>2</td><td>3D page fly-through</td><td>Launches, storytelling</td><td>CSS 3D or Three.js + GSAP</td></tr>
+      <tr><td>3</td><td>Object click momentum</td><td>Playful brands, agencies</td><td>A 2D physics engine</td></tr>
+      <tr><td>4</td><td>Particle disintegration</td><td>Tech products, hero sections</td><td>Three.js particles, shaders</td></tr>
+      <tr><td>5</td><td>Genie scroll</td><td>Card lists, features</td><td>GSAP ScrollTrigger, SVG/CSS</td></tr>
+      <tr><td>6</td><td>3D product flip</td><td>E-commerce, product pages</td><td>Three.js + your 3D model</td></tr>
+      <tr><td>7</td><td>Hyperspace tunnel</td><td>Galleries, media brands</td><td>Three.js, motion blur</td></tr>
+      <tr><td>8</td><td>Clip-path reveal</td><td>Homepages, intros</td><td>CSS clip-path + GSAP</td></tr>
+      <tr><td>9</td><td>Cylinder carousel</td><td>Portfolios, collections</td><td>CSS 3D transforms</td></tr>
+      <tr><td>10</td><td>Agentic build</td><td>AI products, dev tools</td><td>GSAP, scroll-driven animation</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Effects 1–5</h2>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">1</span><div><h3>Liquid cursor reveal</h3><small>The cursor becomes liquid and shows a second image</small></div></div>
+    <p>Your cursor drives a real fluid simulation. Wherever it flows, the top image tears open like liquid and reveals a second image underneath, then slowly closes again. A famous example is the hero on Lando Norris's website. A clear open-source recreation: <a href="https://github.com/philipnisevich/liquid-cursor-reveal">github.com/philipnisevich/liquid-cursor-reveal</a>.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Liquid cursor reveal</span></div>
+<pre>Build a liquid cursor reveal hero: a WebGL fluid simulation (Three.js)
+follows the cursor, and its density is used as a mask that reveals
+<span class="fill">image-2.jpg</span> under <span class="fill">image-1.jpg</span>. The liquid fades back over ~1.5s.
+On phones, reveal where the finger drags. Keep it at 60fps.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">2</span><div><h3>3D page fly-through</h3><small>The whole page tilts back into a 3D world</small></div></div>
+    <p>As you scroll, the page tilts away from you and you fly into a 3D space where the next sections are waiting.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>3D fly-through</span></div>
+<pre>When the user scrolls past the hero, tilt the whole page back in 3D
+(perspective) and fly the camera forward into a 3D space where the
+next sections float at different depths. Use GSAP ScrollTrigger so
+it's tied to scroll and reverses when scrolling up.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Object click momentum</h3><small>Every object has physics</small></div></div>
+    <p>Logos, icons or words on the page behave like real objects: the cursor pushes them, they bounce off each other, and they change colour when clicked.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Physics objects</span></div>
+<pre>Add a section where <span class="fill">my service names / logos / icons</span> are physical objects
+using a 2D physics engine (like Matter.js). They fall into place,
+the cursor pushes them with momentum, they collide, and each click
+changes the object's colour to the next one in <span class="fill">MY BRAND COLOURS</span>.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Particle disintegration</h3><small>150,000 particles make a 3D model</small></div></div>
+    <p>A 3D model is made of thousands of tiny particles. When the cursor passes over it, the particles scatter like dust, then pull back together.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Particle model</span></div>
+<pre>Turn <span class="fill">my-model.glb / a 3D shape of my logo</span> into about 150,000 particles with
+Three.js (GPU shaders, so it stays smooth). When the cursor moves
+over it, nearby particles scatter away, then drift back into shape.
+Use fewer particles on phones.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">5</span><div><h3>Genie scroll</h3><small>Cards shrink like the Mac genie effect</small></div></div>
+    <p>As you scroll, cards squeeze and pour into a point, like a window minimizing to the Mac's dock. When you stop, they come back out.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Genie scroll</span></div>
+<pre>Make the feature cards do a genie effect on scroll, like macOS
+minimizing a window: each card warps and pours down into a point as
+you scroll, and springs back out when scrolling stops or reverses.
+Use GSAP ScrollTrigger.</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Effects 6–10</h2>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">6</span><div><h3>3D product flip</h3><small>Scroll spins your product</small></div></div>
+    <p>Your real product, in 3D, turns as you scroll. Halfway through the turn, its label changes to show a different flavour, colour or version.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Product flip</span></div>
+<pre>Show <span class="fill">product.glb</span> in 3D (Three.js) in the hero. As the user scrolls, rotate
+it 180°. At the halfway point, swap its label texture from <span class="fill">label-1.png</span>
+to <span class="fill">label-2.png</span>, and change the background colour to match.</pre>
+    </div>
+    <p>No 3D model? Ask Claude to build a simple one from code (a bottle, a box, a can), or have one made from photos with a 3D scanning app.</p>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">7</span><div><h3>Hyperspace tunnel</h3><small>Scroll flies you through a tunnel of media</small></div></div>
+    <p>Your images and videos line the walls of a tunnel. Scrolling flies you through it, and the walls stretch like jumping to warp speed.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Hyperspace tunnel</span></div>
+<pre>Build a scroll-driven tunnel in Three.js lined with the images in
+<span class="fill">/media</span>. Scrolling moves the camera through it; faster scrolling stretches
+the walls (motion blur, warp-speed feel). End the tunnel on my
+<span class="fill">contact / shop</span> section.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">8</span><div><h3>Clip-path reveal</h3><small>A thin line opens into the full homepage</small></div></div>
+    <p>The homepage is hidden behind a mask. It starts as a thin line of image, which grows until it fills the whole screen.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Clip-path reveal</span></div>
+<pre>On page load, hide the hero behind a CSS clip-path that starts as a thin
+horizontal line in the centre, then grows to full screen over ~1.6s
+with a smooth ease (GSAP). Then fade in the headline word by word.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">9</span><div><h3>Cylinder carousel</h3><small>Cards wrapped around a giant tilted cylinder</small></div></div>
+    <p>Your project cards are wrapped around a big 3D cylinder, tilted at an angle. Dragging or scrolling spins it.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Cylinder carousel</span></div>
+<pre>Build a 3D cylinder carousel with CSS 3D transforms: <span class="fill">12</span> project cards
+wrapped around a large cylinder tilted about 15°. It spins with scroll
+and drag (with momentum), and the front card is sharp while the back
+cards fade. Clicking a card opens the project.</pre>
+    </div>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">10</span><div><h3>Agentic build</h3><small>A swarm of cursors builds the site as you scroll</small></div></div>
+    <p>As you scroll, a swarm of little cursors flies in and "builds" each section from scratch: drawing boxes, typing text, dropping in images. Perfect for AI products.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Agentic build</span></div>
+<pre>Make each section build itself on scroll: a swarm of 8–12 animated
+cursors flies in, draws the layout boxes, types the headings letter by
+letter and drops in the images, then flies off. Tie it to scroll with
+GSAP ScrollTrigger so scrolling back un-builds it.</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="box warn keep">
+    <div class="box-title">Rules for using effects well</div>
+    <ul>
+      <li><strong>Fast first.</strong> Ask Claude: "Make sure this effect keeps 60fps and doesn't slow the page load." Test on a normal phone, not only your laptop.</li>
+      <li><strong>Phones are different.</strong> There's no cursor on a phone. Every effect needs a touch or scroll version, or a simpler fallback.</li>
+      <li><strong>Respect "reduce motion".</strong> Some people get dizzy from motion. Ask Claude to turn effects off for visitors whose device is set to reduce motion.</li>
+      <li><strong>Content still matters.</strong> The effect gets attention. Your message and offer get the sale.</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Where to see more live examples</h2>
+    <ul>
+      <li><a href="https://www.awwwards.com">Awwwards</a>: award-winning websites, updated every day. Search the effect's name.</li>
+      <li><a href="https://tympanus.net/codrops">Codrops</a>: free tutorials and demos of creative web effects, with code.</li>
+      <li><a href="https://threejs.org">threejs.org</a>: the examples page of the 3D library most of these effects use.</li>
+    </ul>
+    <p>Found an effect you love? Screenshot it or record your screen, give it to Claude, and say: <em>"Rebuild this effect for my site, with my content."</em></p>
+  </div>
+
+  <div class="section keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>The page is laggy</td><td>"Reduce the particle count, lower the resolution on phones, and pause the effect when it's off screen."</td></tr>
+      <tr><td>Nothing shows on my phone</td><td>"Add a touch version and a simple fallback for phones that don't support WebGL."</td></tr>
+      <tr><td>My 3D model doesn't load</td><td>Use a .glb file under about 5 MB. Ask Claude to compress it.</td></tr>
+      <tr><td>The effect breaks my layout</td><td>Build it in a test folder first, then ask Claude to add it to your real site.</td></tr>
+      <tr><td>It doesn't feel smooth</td><td>"Tune the easing and timing to feel smoother and more premium."</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>I picked ONE hero effect for my homepage</li>
+      <li>Claude built it from the prompt, with my content</li>
+      <li>It runs smoothly on my phone</li>
+      <li>It turns off for "reduce motion" visitors</li>
+      <li>The page still loads fast</li>
+      <li>My message and button are clear, even with the effect</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">WebGL</td><td>The browser technology that draws fast 2D and 3D graphics.</td></tr>
+      <tr><td>Three.js</td><td>A free library that makes 3D on the web much easier.</td></tr>
+      <tr><td>GSAP / ScrollTrigger</td><td>A free animation library, and its tool for tying animations to scrolling.</td></tr>
+      <tr><td>Shader</td><td>A small program that runs on the graphics card to draw effects fast.</td></tr>
+      <tr><td>Clip-path</td><td>A CSS mask that shows only part of an element.</td></tr>
+      <tr><td>.glb file</td><td>A common file format for 3D models on the web.</td></tr>
+      <tr><td>60fps</td><td>60 frames per second: the smoothness target for animation.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>Make them stop scrolling.</h2>
+    <p>Pick one effect, build it today, and give your site something nobody else has.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Story Loop: Reel Scripts Nobody Swipes Away From</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>SCRIPT</b></span>
+    <h1>Why they swipe<br><span class="grad">after 2 seconds</span></h1>
+    <p class="subtitle">People don't swipe because your video is boring. They swipe the moment there's nothing left they're waiting to find out. This guide gives you the Story Loop skill for Claude, the 3-step method to rewrite any script, and the testing step almost everyone skips.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Complete beginner</strong></div>
+      <div><span>Setup time</span><strong>15 min</strong></div>
+      <div><span>Includes</span><strong>Skill + guide + plugin</strong></div>
+    </div>
+    <p class="cover-foot">You need Claude (any plan for Steps 1–2; the Claude desktop app's Code tab for the skill and the posting plugin).</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>You'll understand the <strong>curiosity gap</strong>, install the <strong>Story Loop</strong> skill in Claude (the full skill is inside this guide, ready to copy), rewrite your script so every sentence closes one question while opening the next, then test 3 different openings as Instagram trial reels and keep the one the numbers pick.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>The curiosity gap, explained</li>
+    <li>Install the Story Loop skill</li>
+    <li>Step 1: give Claude the skill and your draft</li>
+    <li>Step 2: close a question, open a new one</li>
+    <li>Step 3: test the opening (the step everyone skips)</li>
+    <li>Post your tests as trial reels with a plugin</li>
+    <li>Read the results and pick the winner</li>
+    <li>Fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>The curiosity gap, explained</h2>
+    <p>A <strong>curiosity gap</strong> is the space between what someone knows and what they want to know. While that gap is open, they keep watching. The moment it closes with nothing new opened, they swipe.</p>
+    <div class="cards">
+      <div class="card"><h3>The science</h3><p>Researchers at <strong>Caltech</strong> scanned people's brains while they read trivia questions (Kang and colleagues, 2009). The more curious people were about an answer, the more active the brain areas linked to <strong>reward</strong> became, and they remembered the answers better.</p></div>
+      <div class="card"><h3>The algorithm</h3><p>Instagram has said that <strong>watch time</strong> is one of the most important signals for Reels. If people watch to the end, your reel gets shown to more people.</p></div>
+    </div>
+    <p>So a great script isn't a list of facts. It's a <strong>loop</strong>: every line answers the last question and plants a new one, until the very end.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Install the Story Loop skill</h2>
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><div><h3>Save the skill</h3><small>5 minutes</small></div></div>
+    <p>A <strong>skill</strong> is a set of instructions Claude follows for one kind of job. Here's the full Story Loop skill. Use it either way:</p>
+    <ul>
+      <li><strong>In Claude Code:</strong> say <em>"Create a skill called story-loop with this content"</em> and paste the text below. Claude saves it as <code>~/.claude/skills/story-loop/SKILL.md</code>, and you can call it any time with <code>/story-loop</code>.</li>
+      <li><strong>In the Claude app (no code):</strong> create a Project called <code>Reel Scripts</code> and paste the text below into its instructions.</li>
+    </ul>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS SKILL</span><span>story-loop / SKILL.md</span></div>
+<pre>---
+name: story-loop
+description: Rewrite short-form video scripts (Reels, TikTok,
+  Shorts) so every sentence closes a curiosity gap while opening
+  a new one. Use when the user shares a reel script or draft.
+---
+
+# Story Loop
+
+Goal: viewers always have one open question until the last line.
+
+1. Read the draft. Find the ONE payoff the viewer gets at the end.
+2. Mark every sentence:
+   OPEN  = creates a question the viewer wants answered
+   CLOSE = answers a question
+   DEAD  = closes a question and opens nothing new
+3. Rewrite every DEAD sentence so it closes the old question AND
+   opens a new one (a "but", a surprise, a number, a "here's the
+   part nobody does", a promise of what comes next).
+4. Never answer the main question before the last 15% of the video.
+5. Line 1 must open a gap in under 2 seconds (under 12 words).
+6. Keep the creator's voice, language and facts. Never invent facts.
+7. Output: the new script, then a table: sentence | open question
+   it closes | new question it opens.
+8. Then write 3 different opening lines (hook A, B, C) using
+   different angles: a surprising fact, a mistake, a question.</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 3-step method</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>Step 1: give Claude the skill and your draft</h3><small>1 minute</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Run the Story Loop</span></div>
+<pre>Use the story-loop skill on this reel script.
+Length: about <span class="fill">40</span> seconds. Language: <span class="fill">e.g. Lebanese Arabic, written in Arabizi</span>.
+Audience: <span class="fill">who watches you</span>. The ending CTA: "<span class="fill">Comment WORD and I'll send you…</span>"
+
+<span class="fill">PASTE YOUR DRAFT HERE</span></pre>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Step 2: close a question, open a new one</h3><small>5 minutes</small></div></div>
+    <p>Claude finds every sentence that answers a question without opening a new one, and rewrites it. Here's the difference:</p>
+    <table class="keep">
+      <tr><th style="width:50%">Dead sentence (closes, opens nothing)</th><th>Loop sentence (closes and opens)</th></tr>
+      <tr><td>"This tool saves you time."</td><td>"This tool saves you 3 hours a week, but only if you do the third step."</td></tr>
+      <tr><td>"Then you upload the file."</td><td>"Then you upload the file, and this is where most people break everything."</td></tr>
+      <tr><td>"It's free."</td><td>"It's free, and that's actually the problem."</td></tr>
+    </table>
+    <p>Read the new script out loud. If any line makes you think <em>"OK, got it"</em> with nothing to wait for, ask Claude to fix that line again.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Step 3: test the opening</h3><small>The step everyone skips</small></div></div>
+    <p>The first sentence decides whether anyone sees the rest. Claude wrote 3 openings. You don't have to guess which is best: <strong>film one version with each opening</strong> (the rest of the video stays the same), and let real viewers decide.</p>
+    <p>Instagram's <strong>trial reels</strong> let you do this safely: a trial reel is shown to people who don't follow you first, not to your followers, so you can test versions without spamming your audience.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Let a plugin post and measure your tests</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><div><h3>Connect a posting plugin to Claude</h3><small>15 minutes</small></div></div>
+    <p>A social media scheduler connected to Claude Code can post each version as a trial reel and read back the results. I use <strong>Postiz</strong>, an open-source social media scheduler that works with Claude Code and has its own guide on running Instagram trial reels with Claude Code at <a href="https://postiz.com">postiz.com</a>.</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Connect Postiz</span></div>
+<pre>Help me connect Postiz (postiz.com) to Claude Code so you can post
+to my Instagram and read post stats. Use Postiz's official docs.
+Tell me which plan I need, and where to put my API key (never in
+this chat). I'll connect my Instagram account myself.</pre>
+    </div>
+    <div class="box note">
+      <div class="box-title">Instagram account type</div>
+      <p>Posting tools need an Instagram <strong>Professional</strong> account (Creator or Business). Switch it in Instagram's settings if you haven't.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">6</span><div><h3>Post the 3 versions as trial reels</h3><small>5 minutes</small></div></div>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Run the test</span></div>
+<pre>Here are 3 versions of my reel (A, B, C), same video, different
+openings: <span class="fill">FILE NAMES</span>.
+Post each one as an Instagram trial reel, a few hours apart, with
+the same caption. Wait 48 hours, then compare views, average
+watch time, shares and saves, and tell me which opening won and why.</pre>
+    </div>
+    <p>If your tool can't post trial reels or read the stats, post them yourself in the Instagram app (switch on <strong>Trial</strong> when sharing), then paste each reel's numbers from <strong>Insights</strong> into Claude.</p>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">7</span><div><h3>Read the results and pick the winner</h3><small>5 minutes</small></div></div>
+    <table>
+      <tr><th style="width:30%">Number</th><th>What it tells you</th></tr>
+      <tr><td>Views</td><td>How many people saw it. Compare only versions posted in the same way.</td></tr>
+      <tr><td>Watch time</td><td>How long people stayed. This is what the Story Loop improves.</td></tr>
+      <tr><td>Shares</td><td>People sent it to someone: one of the strongest signals for reach.</td></tr>
+      <tr><td>Saves</td><td>People want to come back to it: great for guides and tips.</td></tr>
+    </table>
+    <p>Share the winner with your followers. Then tell Claude what won: <em>"Opening B won. Remember this pattern for my next scripts."</em></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>Claude changed my voice</td><td>Give it 2–3 scripts you wrote yourself and say: "Keep my exact style and dialect."</td></tr>
+      <tr><td>The script feels like clickbait</td><td>Every open question must get a real answer. Ask: "Make sure every promise in the script is paid off."</td></tr>
+      <tr><td>/story-loop isn't found</td><td>Check the file is at ~/.claude/skills/story-loop/SKILL.md, then start a new Claude Code session.</td></tr>
+      <tr><td>I don't see the Trial option</td><td>Trial reels need a Professional account. Update the Instagram app.</td></tr>
+      <tr><td>All 3 versions got the same results</td><td>The openings were too similar. Test very different angles: a fact, a mistake, a question.</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>I understand the curiosity gap</li>
+      <li>I saved the Story Loop skill (or Project instructions)</li>
+      <li>Claude rewrote my script with no dead sentences</li>
+      <li>I have 3 different openings</li>
+      <li>I filmed one version per opening</li>
+      <li>I posted them as trial reels</li>
+      <li>I compared watch time, shares and saves, and shared the winner</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">Curiosity gap</td><td>The space between what viewers know and what they want to know.</td></tr>
+      <tr><td>Open loop</td><td>A question you plant that the viewer waits to see answered.</td></tr>
+      <tr><td>Hook</td><td>The first line, which decides whether people keep watching.</td></tr>
+      <tr><td>Skill</td><td>A set of instructions Claude follows for one kind of job.</td></tr>
+      <tr><td>Trial reel</td><td>An Instagram reel shown first to non-followers, to test it.</td></tr>
+      <tr><td>Watch time</td><td>How long people watch your reel. A key ranking signal.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>Never let the question close too early.</h2>
+    <p>Loop every line, test every opening, and let the numbers choose. Save this guide for your next script.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>

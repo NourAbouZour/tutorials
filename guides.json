@@ -9,6 +9,51 @@
   },
   "guides": [
     {
+      "active": false,
+      "word": "LLMS",
+      "title": "Is ChatGPT sending your customers to your competitor?",
+      "description": "Test whether ChatGPT, Claude and Gemini recommend your business, have Claude write your llms.txt from your website, upload it in 5 minutes, and do the 5 other things that get AI to name you.",
+      "pdf": "llms.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "SCRIPT",
+      "title": "The Story Loop: reel scripts nobody swipes away from",
+      "description": "The curiosity gap explained, the full Story Loop skill for Claude, the 3-step method to rewrite any script, and how to test 3 openings as Instagram trial reels with a posting plugin.",
+      "pdf": "script.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "SITES",
+      "title": "Motion Sites: stop building websites that look AI-made",
+      "description": "Install the free Motion Sites skill: Claude picks one of 16 hand-picked designs, adds your words, colours and photos, then screenshots its own work and fixes what looks bad.",
+      "pdf": "sites.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "EFFECTS",
+      "title": "10 website effects nobody is using yet",
+      "description": "Liquid cursor reveal, 3D fly-through, particle disintegration, genie scroll, hyperspace tunnel and more: what each effect does and the exact prompt to make Claude build it on your site.",
+      "pdf": "effects.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "CUTAWAY",
+      "title": "One image, a 3D model that takes itself apart",
+      "description": "Install the free cutaway skill, give Claude one picture of a robot or machine, approve the 3D still, and get a 60fps film of it coming apart and snapping back together, with sound effects.",
+      "pdf": "cutaway.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
       "active": true,
       "word": "MOTION DESIGN",
       "title": "3 free repos that turn Claude into a motion designer",
