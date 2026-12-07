@@ -18,13 +18,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "SCRIPT",
       "title": "The Story Loop: reel scripts nobody swipes away from",
       "description": "The curiosity gap explained, the full Story Loop skill for Claude, the 3-step method to rewrite any script, and how to test 3 openings as Instagram trial reels with a posting plugin.",
       "pdf": "script.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgqBVmphdrU/",
+      "date": "2026-12-09"
     },
     {
       "active": true,
