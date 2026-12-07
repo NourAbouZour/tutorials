@@ -45,13 +45,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "CUTAWAY",
       "title": "One image, a 3D model that takes itself apart",
       "description": "Install the free cutaway skill, give Claude one picture of a robot or machine, approve the 3D still, and get a 60fps film of it coming apart and snapping back together, with sound effects.",
       "pdf": "cutaway.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgqBIIEhS5u/",
+      "date": "2026-12-08"
     },
     {
       "active": true,
