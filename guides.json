@@ -81,13 +81,13 @@
       "date": "2026-12-02"
     },
     {
-      "active": false,
+      "active": true,
       "word": "APPS",
       "title": "Turn anything Claude builds into a real desktop app",
       "description": "Build an app in a Claude chat, click Install as app, and it opens from your dock or Start menu with its own window. Covers permissions, safety, and 10 apps you can build today, starting with a floating teleprompter.",
       "pdf": "apps.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/DgpyCH2opQN/",
+      "date": "2026-12-07"
     },
     {
       "active": true,
