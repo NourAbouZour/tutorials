@@ -27,13 +27,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "SITES",
       "title": "Motion Sites: stop building websites that look AI-made",
       "description": "Install the free Motion Sites skill: Claude picks one of 16 hand-picked designs, adds your words, colours and photos, then screenshots its own work and fixes what looks bad.",
       "pdf": "sites.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/Dgpx7UaI6Fv/",
+      "date": "2026-12-07"
     },
     {
       "active": false,
