@@ -115,7 +115,6 @@ function startSite(data) {
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 8.5v7l6-3.5z"/></svg>',
     link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>',
     cal: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
-    book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>',
     copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5.5A2.5 2.5 0 0 1 7.5 3H15"/></svg>'
   };
 
@@ -168,11 +167,10 @@ function startSite(data) {
           "<span>·</span><span>" + relative(g.when) + "</span></div>"
       : "";
 
-    // Extra tools (read in the page, copy the prompts) and reactions. extras.js brings them to life.
+    // Copy the prompts, and reactions. extras.js brings them to life.
     var w = escapeHtml(g.word);
     var tools = g.pdf
       ? '<div class="tools">' +
-          '<button class="tool" type="button" data-act="read" data-word="' + w + '">' + icons.book + "Read it here</button>" +
           '<button class="tool" type="button" data-act="prompts" data-word="' + w + '">' + icons.copy + "Copy the prompts</button>" +
         "</div>"
       : "";

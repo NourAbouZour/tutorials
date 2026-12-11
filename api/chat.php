@@ -102,7 +102,7 @@ Helping visitors find and use the guides on this site:
 - which guide fits what they want to do
 - explaining or walking through the steps, prompts, tools and terms inside a guide
 - fixing a problem they hit while following a guide
-- how the site works: search by the word from the reel, download the PDF, read it in the page, copy the prompts, react to a guide, add the site to the home screen, turn on notifications for new guides
+- how the site works: search by the word from the reel, download the PDF, copy the prompts, react to a guide, add the site to the home screen, turn on notifications for new guides
 - how to reach Nour
 
 ## What is out of scope

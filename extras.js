@@ -1,6 +1,5 @@
 /* Extras for the guides page:
    - copy a guide's prompts without opening the PDF
-   - read the PDF inside the page (swipe between pages)
    - reactions and a download counter
    - install the site as an app, and notifications for new guides
    Everything here is optional: if the small backend (api/) isn't there, the page still works. */
@@ -30,7 +29,7 @@
 
   function slugOf(g) { return String(g.pdf || "").replace(/\.pdf$/i, ""); }
 
-  /* ---------- One dialog, reused for the reader, the prompts and the app help ---------- */
+  /* ---------- One dialog, reused for the prompts and the app help ---------- */
   var sheet = document.createElement("dialog");
   sheet.className = "sheet";
   sheet.innerHTML =
@@ -109,186 +108,6 @@
         delete promptCache[slug];
         sheetBody.innerHTML = '<p class="sheet-note">Couldn\'t load the prompts. Check your connection and try again.</p>';
       });
-  }
-
-  /* ---------- Read the PDF in the page ---------- */
-  var PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
-  var pdfjsReady = null;
-
-  function loadPdfJs() {
-    return pdfjsReady || (pdfjsReady = new Promise(function (resolve, reject) {
-      var s = document.createElement("script");
-      s.src = PDFJS + "pdf.min.js";
-      s.onload = function () {
-        window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + "pdf.worker.min.js";
-        resolve(window.pdfjsLib);
-      };
-      s.onerror = function () { pdfjsReady = null; reject(new Error("pdfjs")); };
-      document.head.appendChild(s);
-    }));
-  }
-
-  /* Page images made when the guide is built (pages/<name>/1.webp ...). They show at once.
-     If a guide has none, the reader falls back to opening the PDF itself with pdf.js. */
-  var pageIndex = null;
-  function loadPageIndex() {
-    return pageIndex || (pageIndex = fetch("pages/index.json", { cache: "no-cache" })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .catch(function () { pageIndex = null; return {}; }));
-  }
-
-  function pageImage(slug, info, n) {
-    return "pages/" + encodeURIComponent(slug) + "/" + n + ".webp?v=" + info.v;
-  }
-
-  /* Start fetching page 1 as soon as a finger or the mouse reaches "Read it here". */
-  function warmReader(g) {
-    loadPageIndex().then(function (index) {
-      var info = index[slugOf(g)];
-      if (info) new Image().src = pageImage(slugOf(g), info, 1);
-    });
-  }
-
-  function openReader(g) {
-    var url = "pdfs/" + encodeURI(g.pdf);
-    var slug = slugOf(g);
-    var closed = false;
-    var task = null;
-
-    openSheet({
-      kind: "is-reader",
-      word: g.word,
-      title: g.title,
-      actions: '<a class="sheet-dl" href="' + url + '" download target="_blank" rel="noopener" data-download="' + esc(g.word) + '">Download</a>',
-      body: '<div class="pages" id="pages" tabindex="0" aria-label="Guide pages. Swipe or use the arrow keys."><p class="sheet-note">Opening the guide…</p></div>',
-      foot:
-        '<button class="pg-btn" type="button" id="pg-prev" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>' +
-        '<span class="pg-count" id="pg-count" aria-live="polite">…</span>' +
-        '<button class="pg-btn" type="button" id="pg-next" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>'
-    });
-    onSheetClose = function () { closed = true; if (task) task.destroy(); };
-
-    var pages = sheet.querySelector("#pages");
-    var counter = sheet.querySelector("#pg-count");
-
-    /* Lays out one slot per page and fills each as it comes near. fill(slot, n) puts page n in its slot. */
-    function pager(total, fill) {
-      var current = 1;
-      var filled = {};
-      var slots = [];
-      pages.innerHTML = "";
-      for (var n = 1; n <= total; n++) {
-        var slot = document.createElement("div");
-        slot.className = "page";
-        slot.setAttribute("data-n", n);
-        slot.innerHTML = '<span class="page-wait">Page ' + n + "</span>";
-        pages.appendChild(slot);
-        slots.push(slot);
-      }
-
-      function need(n) {
-        if (n < 1 || n > total || filled[n] || closed) return;
-        filled[n] = true;
-        fill(slots[n - 1], n, function failed() { filled[n] = false; });
-      }
-
-      function show(n) {
-        current = Math.max(1, Math.min(total, n));
-        counter.textContent = current + " / " + total;
-        sheet.querySelector("#pg-prev").disabled = current === 1;
-        sheet.querySelector("#pg-next").disabled = current === total;
-        need(current); need(current + 1); need(current - 1);
-      }
-
-      function go(n) {
-        n = Math.max(1, Math.min(total, n));
-        pages.scrollTo({ left: slots[n - 1].offsetLeft, behavior: "smooth" });
-      }
-
-      var watcher = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) show(+en.target.getAttribute("data-n"));
-        });
-      }, { root: pages, threshold: 0.6 });
-      slots.forEach(function (s) { watcher.observe(s); });
-
-      sheet.querySelector("#pg-prev").onclick = function () { go(current - 1); };
-      sheet.querySelector("#pg-next").onclick = function () { go(current + 1); };
-      pages.onkeydown = function (e) {
-        if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
-        if (e.key === "ArrowLeft") { e.preventDefault(); go(current - 1); }
-      };
-      show(1);
-      pages.focus({ preventScroll: true });
-    }
-
-    function failedToOpen() {
-      if (closed) return;
-      pages.innerHTML = '<p class="sheet-note">Couldn\'t open the guide here. <a href="' + url + '" target="_blank" rel="noopener">Open the PDF</a> instead.</p>';
-      sheetFoot.hidden = true;
-    }
-
-    function openWithPdfJs() {
-      loadPdfJs().then(function (pdfjs) {
-        if (closed) return;
-        task = pdfjs.getDocument(url);
-        return task.promise.then(function (pdf) {
-          if (closed) return;
-          pager(pdf.numPages, function (slot, n, failed) {
-            pdf.getPage(n).then(function (page) {
-              if (closed) return;
-              var base = page.getViewport({ scale: 1 });
-              var fit = Math.min((slot.clientWidth - 8) / base.width, (slot.clientHeight - 8) / base.height);
-              var ratio = Math.min(window.devicePixelRatio || 1, 2);
-              var viewport = page.getViewport({ scale: Math.max(fit, 0.2) * ratio });
-              var canvas = document.createElement("canvas");
-              canvas.width = Math.floor(viewport.width);
-              canvas.height = Math.floor(viewport.height);
-              canvas.style.width = Math.floor(viewport.width / ratio) + "px";
-              canvas.style.height = Math.floor(viewport.height / ratio) + "px";
-              canvas.setAttribute("role", "img");
-              canvas.setAttribute("aria-label", "Page " + n + " of " + pdf.numPages);
-              return page.render({ canvasContext: canvas.getContext("2d"), viewport: viewport }).promise.then(function () {
-                if (closed) return;
-                slot.innerHTML = "";
-                slot.appendChild(canvas);
-              });
-            }).catch(failed);
-          });
-        });
-      }).catch(failedToOpen);
-    }
-
-    loadPageIndex().then(function (index) {
-      if (closed) return;
-      var info = index[slug];
-      if (!info || !info.n) { openWithPdfJs(); return; }
-      // Size each page to fit its slot, whatever the screen shape.
-      function fit(img) {
-        var slot = img.parentNode || pages;
-        var w = Math.min(slot.clientWidth - 8, (slot.clientHeight - 8) * info.w / info.h);
-        img.style.width = Math.max(120, Math.floor(w)) + "px";
-        img.style.height = "auto";
-      }
-      function fitAll() { pages.querySelectorAll("img").forEach(fit); }
-      window.addEventListener("resize", fitAll);
-      var closeReader = onSheetClose;
-      onSheetClose = function () { window.removeEventListener("resize", fitAll); closeReader(); };
-
-      pager(info.n, function (slot, n, failed) {
-        var img = new Image();
-        img.alt = "Page " + n + " of " + info.n;
-        img.decoding = "async";
-        img.onload = function () {
-          if (closed) return;
-          slot.innerHTML = "";
-          slot.appendChild(img);
-          fit(img);
-        };
-        img.onerror = failed;
-        img.src = pageImage(slug, info, n);
-      });
-    });
   }
 
   /* ---------- Reactions and download counts ---------- */
@@ -474,8 +293,7 @@
     if (tool) {
       var g = site.findGuide(tool.getAttribute("data-word"));
       if (!g) return;
-      if (tool.getAttribute("data-act") === "read") openReader(g);
-      else openPrompts(g);
+      openPrompts(g);
       return;
     }
     var reactBtn = e.target.closest(".react");
@@ -484,21 +302,9 @@
     if (dl) countDownload(dl.getAttribute("data-download"));
   }
 
-  function warm(e) {
-    var tool = e.target.closest && e.target.closest('.tool[data-act="read"]');
-    var g = tool && site.findGuide(tool.getAttribute("data-word"));
-    if (g) warmReader(g);
-  }
-
   function start() {
     site = window.NourSite;
     list.addEventListener("click", clicks);
-    list.addEventListener("pointerover", warm);
-    list.addEventListener("touchstart", warm, { passive: true });
-    sheet.addEventListener("click", function (e) {
-      var dl = e.target.closest("[data-download]");
-      if (dl) countDownload(dl.getAttribute("data-download"));
-    });
     document.addEventListener("guides:render", paintStats);
 
     fetch("api/stats.php", { cache: "no-store" })

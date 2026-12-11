@@ -4,14 +4,10 @@ Turns every guide-source/*.html into the data the site uses:
   prompts/<name>.json   the copy boxes of the guide (for the "Copy prompts" button)
   kb/<name>.txt         the guide as plain text (what the "Ask AI" chat reads)
   kb/index.json         the section headings of every guide (the chat's table of contents)
-  pages/<name>/N.webp   every PDF page as a light image (the "Read it here" reader shows these,
-                        so the first page appears at once instead of waiting for the whole PDF)
-  pages/index.json      how many pages each guide has
 
 Run on its own:   python guide-source/build_data.py
 It also runs automatically at the end of  python guide-source/build.py
 """
-import hashlib
 import html
 import json
 import re
@@ -22,9 +18,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 PROMPTS = ROOT / "prompts"
 KB = ROOT / "kb"
-PAGES = ROOT / "pages"
-PDFS = ROOT / "pdfs"
-PAGE_WIDTH = 1100   # pixels: sharp on phones, about 70 KB a page
 
 PROMPT_RE = re.compile(
     r'<div class="prompt">\s*<div class="prompt-label">\s*<span>(.*?)</span>\s*<span>(.*?)</span>\s*</div>\s*<pre>(.*?)</pre>',
@@ -141,44 +134,6 @@ def extract_text(source: str):
     return text, headings
 
 
-def render_pages():
-    """Turns each PDF into page images. A PDF that hasn't changed is skipped."""
-    try:
-        import pypdfium2
-    except ImportError:
-        print("pages/ not updated: run  pip install pypdfium2 pillow  to enable the fast reader")
-        return
-    PAGES.mkdir(exist_ok=True)
-    index_file = PAGES / "index.json"
-    index = json.loads(index_file.read_text(encoding="utf-8")) if index_file.exists() else {}
-    made = 0
-    for pdf_file in sorted(PDFS.glob("*.pdf")):
-        name = pdf_file.stem
-        version = hashlib.sha1(pdf_file.read_bytes()).hexdigest()[:10]
-        folder = PAGES / name
-        known = index.get(name)
-        if known and known.get("v") == version and all((folder / f"{i}.webp").exists() for i in range(1, known["n"] + 1)):
-            continue
-        folder.mkdir(exist_ok=True)
-        for old in folder.glob("*.webp"):
-            old.unlink()
-        doc = pypdfium2.PdfDocument(str(pdf_file))
-        width = height = 0
-        for i in range(len(doc)):
-            page = doc[i]
-            image = page.render(scale=PAGE_WIDTH / page.get_width()).to_pil().convert("RGB")
-            image.save(folder / f"{i + 1}.webp", "WEBP", quality=72, method=6)
-            width, height = image.size
-        index[name] = {"n": len(doc), "w": width, "h": height, "v": version}
-        doc.close()
-        made += 1
-    for name in list(index):
-        if not (PDFS / f"{name}.pdf").exists():
-            del index[name]
-    index_file.write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
-    print(f"page images: {made} guide(s) rendered, {len(index)} in total  (pages/)")
-
-
 def main():
     PROMPTS.mkdir(exist_ok=True)
     KB.mkdir(exist_ok=True)
@@ -201,7 +156,6 @@ def main():
         json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n"
     )
     print(f"data built for {len(index)} guides  (prompts/, kb/)")
-    render_pages()
 
 
 if __name__ == "__main__":
