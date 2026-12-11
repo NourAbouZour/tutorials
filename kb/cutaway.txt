@@ -1,0 +1,187 @@
+@nour_abou_zour
+
+Comment word CUTAWAY
+
+# One image. A 3D model
+that takes itself apart.
+
+Give Claude one picture of a robot, a machine or a device. The free cutaway skill rebuilds it in 3D, every shell and every gear written in code, checks its own work against your picture, then films it coming apart piece by piece and snapping back together, with sound effects.
+
+Level Beginner
+
+Setup time 15 min
+
+Cost Free, MIT license
+
+You need Claude Code (the Code tab in the Claude desktop app). Claude installs the rest for you: Node.js, a browser for rendering, ffmpeg and Python.
+
+## What this guide will help you do
+
+You'll install cutaway , a free Claude Code skill by Nyxera (github.com/Nyxera0x/cutaway), give it one picture, approve a 3D still, and get a 60fps video of your object exploding into parts and rebuilding itself, ready to post as a reel.
+
+### What's inside
+
+- How it works
+- Install the skill
+- Pick a good picture
+- Build the 3D model
+- Check and approve the still
+- Film it, with sound
+- Ideas for your content
+- Fixes, checklist and glossary
+
+## How it works
+
+| # | Stage | What Claude does
+| 1 | One picture | Your image sets the look. Claude studies it and rebuilds it in 3D (Three.js). It never imports the image into the model.
+| 2 | A checklist | Claude writes 10–12 numbered checks for that picture, and grades each one yes, partial or no every round.
+| 3 | Measured, not guessed | It measures proportions and how much dark mechanism shows, against your picture, and fixes the differences.
+| 4 | A still first | It stops and shows you a still image. Nothing is filmed until you say yes.
+| 5 | The film | A cursor presses a button for each part, which comes apart under its own camera. Then the whole object explodes and snaps back together.
+
+## Set it up
+
+1
+
+### Install the skill
+
+10–15 minutes
+
+Create a folder called Cutaway, open it in the Claude desktop app's Code  tab (Local session), and paste:
+
+COPY THIS PROMPT Install cutaway
+
+```
+Install the cutaway skill from https://github.com/Nyxera0x/cutaway
+for Claude Code. Its README says to run:
+npx skills add Nyxera0x/cutaway -g -a claude-code
+and then, once, in the installed skill folder:
+npm install && npx playwright install chromium
+
+It needs Node.js 20 or newer, ffmpeg for the video and Python 3 for
+the sound. Check what I have, install what's missing, and explain
+each step in one simple sentence.
+```
+
+When it's done, start a new Claude Code session so the skill loads.
+
+2
+
+### Pick a good picture
+
+5 minutes
+
+The skill works best with robotic animals, machines and devices : things that have shells, gears and parts. A good picture:
+
+- Shows the whole object , clearly, from a side or three-quarter angle.
+- Has a plain background  and good light.
+- Has visible parts : panels, joints, mechanisms.
+
+No picture? Make one with any AI image tool. The skill's docs/PROMPTS.md file has the prompt its authors used, for example for a robotic tarantula, piranha or wasp.
+
+3
+
+### Build the 3D model
+
+15–40 minutes · Claude works
+
+Drop your picture into the Cutaway folder. Then type /cutaway or just ask in plain words:
+
+COPY THIS PROMPT Build it
+
+```
+Here is a robotic octopus / robot crab / drone: picture.png.
+Build it as a 3D object I can take apart, and stop at the still
+so I can check it.
+```
+
+Claude builds every shell and gear in code, then compares its model to your picture using its checklist, and fixes what doesn't match before showing you anything.
+
+4
+
+### Check and approve the still
+
+5 minutes
+
+Claude shows you a still image and its checklist grades. Compare it with your picture, and give clear feedback:
+
+- "The legs are too thin. Make them as thick as in the picture."
+- "Add the glowing eye on the front panel."
+- "The body is too dark. Show more of the metal shell."
+
+When it looks right, say "I approve the still."  Your corrections are saved into the skill's job description, so it gets better every time.
+
+5
+
+### Film it, with sound
+
+10–30 minutes
+
+COPY THIS PROMPT Film it
+
+```
+I approved the still. Film it the way the piranha example is filmed:
+each part comes apart under its own camera, then the whole object
+explodes and snaps back together. Make a 20-second film and a
+10-second version, both 9:16 for Reels, with the sound effects.
+```
+
+The skill renders the film frame by frame into a smooth 60fps MP4 , and adds procedural sound effects timed to the film. You can also open it as one HTML file in your browser.
+
+See the examples first
+
+Want to see what you'll get before you start? Ask Claude: "Build the tarantula film example from the cutaway skill and open it."
+
+## Ideas for your content
+
+### Product launch
+
+A stylized robot version of your product, taking itself apart to show "what's inside".
+
+### Explainers
+
+Show how a machine works, part by part, with a voiceover in CapCut.
+
+### Viral reels
+
+Robotic animals coming apart are hypnotic. Post them with a "which one next?" question.
+
+### Brand mascot
+
+Turn your mascot into a mechanical version for a memorable intro.
+
+## Fixes
+
+| Problem | What to do
+| /cutaway isn't found | Start a new Claude Code session. If it's still missing, ask Claude to check the skill installed correctly.
+| "Node version too old" | Ask Claude to install Node.js 20 or newer.
+| The film won't render | Ask Claude to check ffmpeg and the Chromium browser for Playwright are installed.
+| No sound | The sound needs Python 3. Ask Claude to install it and run the sound step again.
+| The model doesn't look like my picture | Use a clearer picture, and give specific feedback on the still, one part at a time.
+
+## Your checklist
+
+- I installed cutaway and its tools (Node.js, Chromium, ffmpeg, Python)
+- I picked a clear picture of a machine or robot
+- Claude built the 3D model and stopped at the still
+- I gave feedback and approved the still
+- I got a 60fps MP4 with sound effects
+- I posted it as a reel
+
+## Mini glossary
+
+| Cutaway / exploded view | A view that shows an object's parts pulled apart, to see how it's built.
+| Three.js | A free library for 3D graphics in the browser.
+| Skill | Expert instructions Claude Code follows for one kind of job.
+| Still | A single image of the 3D model, before filming.
+| 60fps | 60 frames per second: very smooth video.
+| ffmpeg | A free tool that turns frames and audio into a video file.
+
+Credits: cutaway is MIT licensed and built on whaleyxbt/claude-motion. Its recorded sound samples are free (CC0) from Freesound.
+
+## One picture. One command. A film.
+
+Try it with one robot picture today, and watch it take itself apart.
+
+More free guides every week:
+Instagram · @nour_abou_zour

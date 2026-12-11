@@ -10,12 +10,21 @@ RewriteRule ^(.*)$ https://nourabz.com/$1 [R=301,L]
 RewriteRule ^tutorials/?(.*)$ /$1 [R=301,L]
 
 # Don't serve the guide sources or repo files
-RewriteRule ^(guide-source|\.github)(/|$) - [F,L]
+RewriteRule ^(guide-source|kb|\.github|\.private)(/|$) - [F,L]
+# Backend helper files (api/_lib.php, api/_push.php) are only ever included, never opened
+RewriteRule ^api/_ - [F,L]
 <FilesMatch "^(README\.md|\.gitignore|\.gitattributes)$">
   Require all denied
 </FilesMatch>
 
 # Always fetch fresh content, so guides switched on in the admin show up quickly
 <FilesMatch "\.json$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+
+AddType application/manifest+json .webmanifest
+
+# The service worker must always be the latest version
+<FilesMatch "^sw\.js$">
   Header set Cache-Control "no-cache"
 </FilesMatch>

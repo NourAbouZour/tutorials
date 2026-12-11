@@ -1,3 +1,6 @@
 # local tools, not part of the site
 .claude/
 .impeccable/
+
+# local test data for the backend (never deployed, never committed)
+.private/

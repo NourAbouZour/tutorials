@@ -314,6 +314,20 @@
     });
   }
 
+  /* After a guide goes live, ask the site to notify people who turned on notifications.
+     The live list takes about a minute to update, so this tries a few times. */
+  function announce(triesLeft) {
+    setTimeout(function () {
+      fetch("api/notify.php", { method: "POST" })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (j.new && j.new.length) toast("Notification sent to " + j.sent + " subscriber" + (j.sent === 1 ? "" : "s") + ".", 5000);
+          else if (triesLeft > 1) announce(triesLeft - 1);
+        })
+        .catch(function () {});
+    }, 45000);
+  }
+
   $("items").addEventListener("click", function (e) {
     var btn = e.target.closest("button[data-act]");
     if (!btn) return;
@@ -349,7 +363,8 @@
       }
       if (!changes.date) changes.date = today();
       changes.active = true;
-      save(i, changes, "Activate " + g.word, g.word + " is going live. It'll show on the site in about a minute.");
+      save(i, changes, "Activate " + g.word, g.word + " is going live. It'll show on the site in about a minute.")
+        .then(function () { announce(8); });
     } else if (act === "off") {
       if (!confirm("Take " + g.word + " off the live site? You can switch it back on any time.")) return;
       changes.active = false;

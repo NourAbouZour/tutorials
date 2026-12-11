@@ -1,0 +1,198 @@
+@nour_abou_zour
+
+Comment word SITES
+
+# Stop building websites
+that look AI-made
+
+AI websites look the same because they start from a vague idea. The free Motion Sites skill starts from 16 hand-picked, finished designs. Claude picks the one that fits you best, puts in your words, colours and images, then screenshots its own work and fixes what looks bad.
+
+Level Complete beginner
+
+First site About 30 min
+
+Cost Free skill
+
+Works in Claude Code (the Code tab in the Claude desktop app), and as an uploaded skill in Claude.ai and the Claude desktop app.
+
+## What this guide will help you do
+
+You'll install the MotionSites Web Builder skill, give Claude a clear brief with your own content, and get a cinematic, animated landing page that looks designed, not generated. From a fashion lookbook to a 3D bookshop to a software landing page.
+
+### What's inside
+
+- Why AI websites all look the same
+- What's inside the skill
+- Install it
+- Get your content ready
+- Build your site
+- The look-and-fix step
+- Put it online
+- Fixes, checklist and glossary
+
+## Why AI websites all look the same
+
+Ask any AI for "a modern landing page" and you get the same thing: a purple gradient, three feature cards, a generic stock photo. That's what people call AI slop . It happens because the AI starts from nothing and no real media.
+
+Motion Sites fixes that by starting from a real, finished design  that people already love, and real media like hero background videos, then adapting it to you.
+
+## What's inside the skill
+
+| Part | What it gives Claude
+| 16 hand-picked designs | Full build prompts for designs like a VHS-shelf portfolio, a runway fashion lookbook, a floating-island software hero and a 3D bookshop.
+| A media shelf | 76 free hero background videos, plus the videos, cut-outs and images the designs use.
+| 55+ technique recipes | Working code for video loops, liquid glass, blur-in headlines, scroll stories, depth carousels and real 3D (Three.js).
+| Taste rules | Real numbers for type sizes, spacing, colour and animation timing.
+| Look-and-fix step | A screenshot check and a short checklist, so Claude fixes what looks off.
+
+The skill is free (its code is MIT licensed, and you can use its example designs and media in sites you build with it). MotionSites also sells a bigger paid library, but you don't need it for this guide.
+
+## Set it up
+
+1
+
+### Install it
+
+2 minutes
+
+In Claude Code  (recommended), type these two commands one at a time:
+
+TYPE IN CLAUDE CODE Install Motion Sites
+
+```
+/plugin marketplace add Motionsites-AI/claude-skill
+/plugin install motionsites-web-builder@motionsites
+```
+
+If the first command fails, use /plugin marketplace add https://github.com/Motionsites-AI/claude-skill.git instead.
+
+In Claude.ai or the Claude desktop app:  download motionsites-web-builder.zip from the latest release on github.com/Motionsites-AI/claude-skill, then go to Customize → Skills → + → Create skill → Upload a skill , choose the zip and switch it on. Code execution must be on in Settings → Capabilities .
+
+Let Claude see its own work
+
+The look-and-fix step works best with a tool called Playwright. In Claude Code, just say: "Install Playwright with Chromium so you can screenshot the sites you build."
+
+2
+
+### Get your content ready
+
+10 minutes
+
+The secret to a site that looks like yours is your real content. Create a folder called My Site and put in it:
+
+- Your logo  and 3–6 real photos  (product, team, work, place).
+- A short text file : what you do, for whom, your offer, 3 benefits, prices if public, and your contact details.
+- Your brand colours  (hex codes like #6a4cf5) and fonts, if you have them.
+- 1–2 websites you love the feel of.
+
+3
+
+### Build your site
+
+10–20 minutes · Claude builds it
+
+Open the My Site folder in Claude Code and paste:
+
+COPY THIS PROMPT Build my site
+
+```
+Build a landing page for my business using the Motion Sites skill.
+Everything about me is in this folder: text, logo, photos and colours.
+
+Business: e.g. a bookshop in Beirut / a fitness coach / a SaaS app
+Feel: e.g. editorial and quiet / bold and cinematic / playful
+Goal of the page: e.g. book a call / buy / join the waitlist
+
+Pick the design that fits me best and tell me which one and why
+before you build. Use only my real text and photos (or the skill's
+free media), and nothing invented about my business.
+Make it work perfectly on phones.
+```
+
+Want a specific look? Ask directly, for example: "Use the runway lookbook design" or "Make it a 3D bookshop like the one in the skill."
+
+4
+
+### The look-and-fix step
+
+5 minutes
+
+After building, the skill takes screenshots of the page and checks them against its checklist, then fixes what looks off: spacing, text that's too small, colours that clash. Then it's your turn. Open the page and say what you see:
+
+COPY THIS PROMPT Polish round
+
+```
+Screenshot the page on desktop and on a phone. Then fix:
+e.g. the headline is too long, the second section feels empty, the button is hard to see.
+Check it again after fixing, and show me the before and after.
+```
+
+Check the links
+
+Before you publish, click every button and link. Remove anything you didn't ask for, such as credits or links to other sites, and make sure every button goes where you want.
+
+5
+
+### Put it online
+
+10 minutes
+
+The skill can build inside an existing React, Next.js or Vite project, or as a single index.html file that opens anywhere. To publish:
+
+- Your own hosting  (Hostinger, cPanel): upload the files to public_html with the File Manager.
+- Free hosting:  ask Claude, "Put this site online for free and connect my domain YOURDOMAIN.COM . Walk me through any account I need to create."
+
+## Ideas to try
+
+### Fashion lookbook
+
+"A runway-style lookbook for my clothing brand's new collection."
+
+### Bookshop in 3D
+
+"A 3D bookshop homepage where visitors browse books on a shelf."
+
+### Software landing page
+
+"A floating-island hero for my app, with a waitlist form."
+
+### Make my site better
+
+"Here's my current site: make it look award-winning, keep my content."
+
+Building in another tool like Lovable, Bolt or v0? Ask: "Write a Lovable prompt for my site using the Motion Sites skill."
+
+## Fixes
+
+| Problem | What to do
+| The plugin won't install | Use the .git link version of the first command, or update the Claude app.
+| The skill isn't used | Say it directly: "Use the Motion Sites skill to build this."
+| It still looks generic | Give it your real photos and text, and name the design you want.
+| The page is slow on phones | "Make the background video smaller and lighter on mobile, and load images lazily."
+| The look-and-fix step doesn't screenshot | Ask Claude to install Playwright with Chromium, then try again.
+
+## Your checklist
+
+- I installed the Motion Sites skill
+- My folder has my logo, photos, text and colours
+- Claude picked a design and told me why
+- The page uses only my real content
+- Claude screenshotted and fixed it on desktop and phone
+- I clicked every button and removed anything I didn't ask for
+- My site is online
+
+## Mini glossary
+
+| AI slop | Generic, same-looking content made by AI with no real direction.
+| Landing page | A one-page website made for one goal, like buying or booking.
+| Hero | The first big section people see at the top of a page.
+| Skill | Expert instructions Claude follows for one kind of job.
+| Playwright | A free tool that lets Claude open and screenshot web pages.
+| Hex code | A colour written as code, like #6a4cf5.
+
+## Start from a design people already love.
+
+Your content, a proven design, and a Claude that checks its own work.
+
+More free guides every week:
+Instagram · @nour_abou_zour

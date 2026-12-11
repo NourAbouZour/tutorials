@@ -61,3 +61,7 @@ if __name__ == "__main__":
     pages = [HERE / f"{n}.html" for n in names] if names else sorted(HERE.glob("*.html"))
     for p in pages:
         build(p, browser)
+
+    # Also refresh the data the site uses (copy-prompts boxes and the Ask AI text).
+    import build_data
+    build_data.main()

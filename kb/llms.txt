@@ -1,0 +1,208 @@
+@nour_abou_zour
+
+Comment word LLMS
+
+# Is ChatGPT sending your customers
+to your competitor?
+
+People don't only search Google anymore. They ask ChatGPT, Claude and Gemini "who's the best mechanic in Jounieh?" If your name doesn't come up, they go somewhere else, and you never find out. One small text file on your website, llms.txt, helps AI understand who you are and why it should pick you.
+
+Level Complete beginner
+
+Time 5–20 min
+
+Cost Free
+
+You need a website you can upload a file to, and a Claude account. Works for any business: mechanics, clinics, restaurants, shops, agencies.
+
+## What this guide will help you do
+
+You'll test whether AI assistants recommend you today, have Claude write your llms.txt  file from your own website, upload it in a few minutes, and then do the 5 other things that make AI assistants much more likely to name your business when people ask.
+
+### What's inside
+
+- What llms.txt is
+- Test it now: does AI recommend you?
+- Let Claude write your llms.txt
+- Check it and fix it
+- Upload it to your website
+- 5 more things AI looks at
+- Test again every month
+- Fixes, checklist and glossary
+
+## What llms.txt is
+
+llms.txt  is a simple text file you put at the root of your website, at yourwebsite.com/llms.txt. It's written in plain text (Markdown) and tells AI assistants, in a clean, short format: what your business is, what you do, where you are, and which pages on your site matter most. It was proposed in 2024 as an open standard (see llmstxt.org), and many websites now use it.
+
+### Why it helps
+
+Websites are full of menus, pop-ups and code. llms.txt gives AI the clean facts in one place, so it understands you correctly.
+
+### Be realistic
+
+It's not a magic switch. AI companies don't promise to read it, and it works best together with the 5 steps in this guide. But it takes 5 minutes and costs nothing.
+
+## Set it up
+
+1
+
+### Test it now: does AI recommend you?
+
+3 minutes
+
+Open ChatGPT , Claude  and Gemini , and ask each one the question your customers ask:
+
+ASK EACH AI The test
+
+```
+Who is the best mechanic / dentist / bakery / web designer in Jounieh / your area?
+```
+
+Write down who they name, and whether you're there. Then ask a follow-up: "What do you know about YOUR BUSINESS NAME ?" If the answer is wrong or empty, AI doesn't know you well yet. That's what we fix.
+
+2
+
+### Let Claude write your llms.txt
+
+2 minutes
+
+Open claude.ai and paste:
+
+COPY THIS PROMPT Write my llms.txt
+
+```
+Read my website YOURWEBSITE.COM and write my llms.txt file,
+following the llmstxt.org format:
+
+- Start with "# " and my business name.
+- Then a one-paragraph summary in a "> " quote: what I do,
+for whom, and where.
+- Then short sections with plain facts: services and prices
+(if public), area I serve, opening hours, phone, WhatsApp,
+address, languages, years in business, what makes me different.
+- Then a "## Key pages" list of my most important pages as
+links, each with a one-line description.
+- Only use facts from my website or from me. If something
+is missing, ask me instead of guessing.
+- Keep it short and factual, no marketing hype.
+Give me the final file in a code block.
+```
+
+In the reel I say it short: "Read my website and write me the llms.txt." That works too. The longer prompt gives a cleaner file.
+
+3
+
+### Check it and fix it
+
+5 minutes
+
+Read every line. It should look something like this example:
+
+EXAMPLE llms.txt
+
+```
+# Karam Auto Service
+
+> Family-run car repair garage in Jounieh, Lebanon, since 2009.
+> We fix all car brands: engine, brakes, AC, diagnostics and
+> electrical work. Most repairs are done the same day.
+
+## Contact
+- Address: Main road, Jounieh, Keserwan, Lebanon
+- Phone / WhatsApp: +961 X XXX XXX
+- Hours: Mon–Sat, 8:00–18:00
+
+## Key pages
+- [Services and prices](https://example.com/services): what we fix and starting prices
+- [Reviews](https://example.com/reviews): what customers say
+- [Contact and map](https://example.com/contact): how to reach us
+```
+
+- Every fact must be true and current : phone, hours, address, prices.
+- Use the words your customers use: "mechanic", "car repair", "garage", and your area's name.
+- Add anything Claude missed: "Add that we speak Arabic, French and English, and offer free pickup in Keserwan."
+
+4
+
+### Upload it to your website
+
+5 minutes
+
+Save the text as a file named exactly llms.txt, and put it in the main folder of your website so it opens at yourwebsite.com/llms.txt.
+
+| Your website is on | How to add it
+| Hostinger, cPanel or similar hosting | Open the File Manager , go to public_html, and upload llms.txt there.
+| WordPress | Upload it to the site's main folder with your host's File Manager, or use an llms.txt plugin from the WordPress plugin directory.
+| Shopify, Wix, Squarespace | These builders handle files differently. Ask Claude: "How do I publish an llms.txt at the root of my PLATFORM  site?"
+| A site Claude Code built | Tell Claude Code: "Add this llms.txt to the root of my site and deploy it."
+
+Then open yourwebsite.com/llms.txt in your browser. If you see your text, it's live.
+
+5
+
+### 5 more things AI looks at
+
+The part that makes the biggest difference
+
+When someone asks for "the best" in your area, AI assistants look at what the whole internet says about you, not just your site. Do these too:
+
+| Do this | Why it matters
+| Google Business Profile  | Complete it 100%: category, hours, photos, services, area. AI tools often use this data for local questions.
+| Real reviews  | Ask happy customers to leave Google reviews that mention what you did and where ("fixed my AC in Jounieh in one day").
+| Same details everywhere  | Your name, address and phone must be identical on your site, Google, Facebook, Instagram and directories.
+| A clear "about" page  | Who you are, where you work, what you do, how long you've done it, in plain sentences.
+| An FAQ page  | Answer the real questions customers ask. AI loves quoting clear answers.
+
+COPY THIS PROMPT Full AI check
+
+```
+Check how well AI assistants can understand and recommend my business
+NAME (YOURWEBSITE.COM, AREA). Look at my website, and tell me what's
+missing: llms.txt, about page, FAQ, structured data (schema), and
+whether my name, address and phone are consistent. Give me a
+prioritized to-do list and write anything I'm missing.
+```
+
+6
+
+### Test again every month
+
+3 minutes
+
+Ask the same question from Step 1 in ChatGPT, Claude and Gemini once a month and note the results. Changes take time, often weeks, because AI tools refresh what they know at different speeds. Update your llms.txt whenever your services, prices or hours change.
+
+## Fixes
+
+| Problem | What to do
+| yourwebsite.com/llms.txt shows "not found" | The file is in the wrong folder or has the wrong name. It must be exactly llms.txt, in the main folder (often public_html).
+| Claude can't read my website | Paste your homepage, services and contact page text into the chat instead.
+| The file has wrong facts | Fix them before uploading. Wrong info is worse than no info.
+| AI still doesn't mention me | Do the 5 steps in Step 5, especially Google Business Profile and real reviews, and give it a few weeks.
+| AI says wrong things about me | Fix the wrong info wherever it appears online, and make sure your site, Google profile and llms.txt all say the same thing.
+
+## Your checklist
+
+- I asked ChatGPT, Claude and Gemini who the best is in my area
+- Claude wrote my llms.txt from my website
+- I checked every fact in it
+- yourwebsite.com/llms.txt opens and shows my text
+- My Google Business Profile is complete
+- I asked happy customers for reviews
+- My name, address and phone match everywhere
+- I set a monthly reminder to test again
+
+## Mini glossary
+
+| LLM | Large language model: the AI behind ChatGPT, Claude and Gemini.
+| llms.txt | A text file on your website that explains your business to AI in a clean format.
+| Root of the website | The main folder, so the file opens at yourwebsite.com/llms.txt.
+| Markdown | Simple text formatting: # for titles, - for lists.
+| Google Business Profile | Your free business listing on Google Search and Maps.
+| Schema | Hidden labels on your pages that tell search engines and AI what things are.
+
+## Make sure AI knows your name.
+
+Test it today, write your llms.txt in 5 minutes, and stop losing customers you never knew about.
+
+More free guides every week:
+Instagram · @nour_abou_zour

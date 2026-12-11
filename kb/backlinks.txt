@@ -1,0 +1,295 @@
+@nour_abou_zour
+
+Comment word BACKLINKS
+
+# 50 free backlinks
+for Google and
+AI search
+
+The full list of 50 trusted sites where your business can get a free profile and a link back to you, so Google and AI tools like ChatGPT can find you and learn who you are. It also shows how to let your AI agent do most of the work.
+
+Level Complete beginner
+
+Time A 2-week plan
+
+Cost Free listings
+
+Every site here had a free listing option at the time of writing. Some also sell paid upgrades, which you don't need.
+
+## What this guide will help you do
+
+Google and AI search tools trust businesses that show up in many trusted places  online. Every review site, startup database or launch site that lists you with a link is another signal that you're real and worth recommending.
+
+This guide gives you 50 places  to get listed for free, grouped by type, so you can pick the ones that fit your business. Then it shows you how to prepare everything once and let your AI agent work through the list with you.
+
+### What's inside
+
+- What a backlink is (honestly)
+- Which sites fit your business
+- Step 1: Make your business profile kit
+- Step 2: Let your agent work the list
+- Step 3: Track everything
+- The 50 sites, by category
+- Your 2-week plan
+- How to check it's working
+- Rules, fixes, checklist, glossary
+
+## What a backlink is (honestly)
+
+A backlink  is simply a link from another website to yours. When a trusted site like Crunchbase or G2 links to you, it helps in three ways:
+
+### Discovery
+
+Google and AI tools find your site through the places that link to it.
+
+### Trust
+
+Being listed on known sites shows you're a real, active business.
+
+### Mentions
+
+AI answers often draw on review sites and directories, so being there gives you a chance to be named.
+
+Being honest about "nofollow"
+
+Many profile links are marked nofollow , which means they pass less direct ranking power. They still help people and search engines discover you, and they build mentions of your brand. Think of this list as building your presence , not as a magic ranking button. Nobody can promise you page one.
+
+## Which sites fit your business
+
+You don't need all 50. Only list where it makes sense, because a profile in the wrong category can look like spam. Start here:
+
+| If you are… | Focus on
+| A software or AI tool | Software reviews (1–10), startup databases (11–17), launch sites (18–27)
+| An agency or freelancer | Clutch, GoodFirms, LinkedIn, Behance or Dribbble, plus business directories
+| A local business | Google Business Profile, Bing Places, Apple Business Connect, Yelp, Foursquare, plus social profiles
+| A creator or coach | Profiles and content (38–50), plus Product Hunt if you launch a digital product
+
+1
+
+### Make your business profile kit
+
+About 20 minutes · do this once
+
+Every site asks for the same things: a name, a description, a logo, categories. Prepare them once and copy-paste everywhere. It's faster, and your information stays exactly the same  on every site, which search engines like.
+
+COPY THIS PROMPT Business profile kit
+
+```
+Create my business profile kit for directory and review-site listings.
+
+Business name: NAME
+Website: https://YOURSITE.com
+What we do: ONE OR TWO SENTENCES
+Who it's for: YOUR CUSTOMERS
+Location / contact: CITY, COUNTRY, EMAIL, PHONE IF PUBLIC
+Founder: YOUR NAME AND ROLE
+
+Write:
+1. A tagline (under 60 characters)
+2. A short description (under 160 characters)
+3. A medium description (about 50 words)
+4. A long description (about 150 words)
+5. 5 categories and 10 tags people would search for
+6. A founder bio (short and long)
+7. A launch post for Product Hunt-style sites
+Keep the business name, address and phone identical in every version.
+Save it all in profile-kit.md.
+```
+
+Also get these files ready
+
+- Your logo as a square PNG (at least 512×512) and a wide version
+- 3–5 screenshots or photos of your product, service or place
+- A professional photo of you, for founder profiles
+- A business email on your own domain, if you have one (it looks more trustworthy)
+
+2
+
+### Let your agent work the list
+
+The "get us on all 50" part
+
+An AI agent, like Claude Code  or Claude in Chrome , can do most of the boring work: open each site, find the sign-up page, and fill in the forms from your profile kit. But be realistic about what it can't do for you:
+
+### Your agent does
+
+Finds the right page, checks the site fits your business, fills in descriptions and categories, and keeps the tracking sheet up to date.
+
+### You do
+
+Create the accounts, choose passwords, verify your email or phone, solve the "I'm not a robot" checks, and accept each site's terms.
+
+COPY THIS PROMPT Work through the list
+
+```
+Help me get listed on the sites in this guide. Use profile-kit.md for every field.
+
+Work through the list ONE site at a time:
+1. Check the site fits my business. If it doesn't, skip it and say why.
+2. Open the free sign-up or "list your business" page.
+3. Fill in everything you can from my profile kit.
+4. STOP and tell me whenever I need to create an account, enter a password,
+verify an email or phone, solve a CAPTCHA, or accept terms. Wait for me.
+5. After it's submitted, add a row to tracking.csv: site, status,
+profile URL, link live?, date.
+Never pay for anything, and never choose a paid plan.
+
+Start with: G2 / Crunchbase / Google Business Profile
+```
+
+Quality over speed
+
+Don't mass-submit to everything in one day, and never create fake reviews or fake accounts. Follow each site's rules. A few honest, complete profiles beat fifty half-empty ones.
+
+3
+
+### Track everything
+
+2 minutes per site
+
+Keep a simple spreadsheet (Google Sheets is fine, or let your agent keep tracking.csv):
+
+| Site | Status | Profile URL | Link live? | Date
+| Crunchbase | Live | crunchbase.com/organization/… | Yes | Day 2
+| G2 | Waiting for review | … | Not yet | Day 3
+| Product Hunt | Scheduled | … | … | Day 9
+
+## The 50 sites
+
+Grouped by type. Each one had a free listing option at the time of writing. Sites change their rules, so check before you submit.
+
+### Software review sites
+
+| # | Site | What it's for, and who it suits
+| 1 | G2 (g2.com) | The biggest software review site. For software and SaaS.
+| 2 | Capterra (capterra.com) | Business software reviews and comparisons.
+| 3 | GetApp (getapp.com) | Software comparisons, from the same group as Capterra.
+| 4 | Software Advice (softwareadvice.com) | Software recommendations for business buyers.
+| 5 | TrustRadius (trustradius.com) | In-depth B2B software reviews.
+| 6 | SourceForge (sourceforge.net) | Software directory and reviews, including open source.
+| 7 | AlternativeTo (alternativeto.net) | "Alternatives to X" lists. Great when you compete with a known tool.
+| 8 | SaaSHub (saashub.com) | SaaS directory with alternatives and comparisons.
+| 9 | Slant (slant.co) | Community-ranked "best X for Y" lists.
+| 10 | StackShare (stackshare.io) | Developer tools and tech stacks. For dev tools.
+
+### Startup databases
+
+| # | Site | What it's for, and who it suits
+| 11 | Crunchbase (crunchbase.com) | The best-known company database. For any startup or company.
+| 12 | Wellfound (wellfound.com) | Startup profiles and hiring (formerly AngelList Talent).
+| 13 | F6S (f6s.com) | Startup community, programs and deals.
+| 14 | Dealroom (dealroom.co) | Startup and investor database. Claim or update your profile.
+| 15 | PitchBook (pitchbook.com) | Company data for investors. Claim your company profile.
+| 16 | Owler (owler.com) | Company profiles and competitor info.
+| 17 | Tracxn (tracxn.com) | Startup tracking platform. Claim your company profile.
+
+### Launch sites
+
+| # | Site | What it's for, and who it suits
+| 18 | Product Hunt (producthunt.com) | The biggest launch site for new products. Plan your launch day.
+| 19 | BetaList (betalist.com) | Early-stage startups looking for first users.
+| 20 | Hacker News (news.ycombinator.com) | "Show HN" posts for tech products. Be humble and useful.
+| 21 | Indie Hackers (indiehackers.com) | Founder community, with product pages and stories.
+| 22 | Uneed (uneed.best) | Daily launches of tools and products.
+| 23 | Peerlist Launchpad (peerlist.io) | Weekly product launches from makers.
+| 24 | DevHunt (devhunt.org) | Launch site for developer tools.
+| 25 | Fazier (fazier.com) | Launch platform for products and tools.
+| 26 | MicroLaunch (microlaunch.net) | Month-long launches for small products.
+| 27 | Launching Next (launchingnext.com) | Directory of new startups.
+
+### Business directories and maps
+
+| # | Site | What it's for, and who it suits
+| 28 | Google Business Profile (google.com/business) | Your business on Google Search and Maps. A must for local businesses.
+| 29 | Bing Places (bingplaces.com) | Your business on Bing and Microsoft Maps.
+| 30 | Apple Business Connect (businessconnect.apple.com) | Your business on Apple Maps and Siri.
+| 31 | Yelp (biz.yelp.com) | Local reviews. For restaurants, shops and services.
+| 32 | Trustpilot (business.trustpilot.com) | Customer reviews for any online business.
+| 33 | Foursquare (foursquare.com) | Places data used by many apps and maps.
+| 34 | Hotfrog (hotfrog.com) | General business directory.
+| 35 | Manta (manta.com) | Small business directory, US-focused.
+| 36 | Clutch (clutch.co) | Reviews and rankings for agencies and service firms.
+| 37 | GoodFirms (goodfirms.co) | Agency and software company directory.
+
+### Profiles and content
+
+| # | Site | What it's for, and who it suits
+| 38 | LinkedIn company page (linkedin.com) | Your official business page. Everyone should have one.
+| 39 | Facebook page (facebook.com) | Business page with your link, hours and reviews.
+| 40 | YouTube channel (youtube.com) | Link in your channel and in every video description.
+| 41 | X profile (x.com) | Business profile with your link in the bio.
+| 42 | Pinterest (business.pinterest.com) | Visual pins that link back to your pages.
+| 43 | Medium (medium.com) | Publish articles that link to your site.
+| 44 | Substack (substack.com) | Newsletter and blog with your links.
+| 45 | GitHub (github.com) | Profile and project pages. For developers and tools.
+| 46 | Behance (behance.net) | Portfolio for designers and creative agencies.
+| 47 | Dribbble (dribbble.com) | Portfolio for designers.
+| 48 | Quora (quora.com) | Profile, plus helpful answers in your topic.
+| 49 | About.me (about.me) | A simple personal page with your links.
+| 50 | Linktree (linktr.ee) | Link-in-bio page that points to your site.
+
+## Your 2-week plan
+
+| Days | What to do
+| Day 1 | Make your profile kit (Step 1). Pick the sites that fit your business and set up your tracking sheet.
+| Days 2–3 | The big ones first: Google Business Profile (if local), LinkedIn, Crunchbase, and your top review site.
+| Days 4–6 | Software review sites or agency directories, whichever fits. Several review listings take a few days to be approved.
+| Days 7–8 | Startup databases and claimed profiles (Dealroom, PitchBook, Owler, Tracxn).
+| Days 9–11 | Launch sites. Space them out, and prepare a short launch post and a few screenshots for each.
+| Days 12–13 | Profiles and content: fill in every bio with your link and the same description.
+| Day 14 | Check your tracking sheet: which links are live, which are still pending, and what needs a follow-up.
+
+## How to check it's working
+
+- Search your business name on Google.  Over the following weeks you should see more of your profiles (Crunchbase, LinkedIn, G2…) on the first page.
+- Ask AI about you.  Ask ChatGPT, Claude or Perplexity: "What is your business ?" and "What are good tools for what you do ?" Note down whether you're mentioned, and check again every few weeks.
+- Check your link is live.  Open each profile and click your link to make sure it works.
+- If you have a website,  Google Search Console (free) shows you sites that link to you, under Links.
+
+Be patient
+
+Search engines and AI tools update over weeks and months, not hours. Keep your profiles complete and up to date, and collect real reviews from happy customers. That's what builds trust over time.
+
+The rules
+
+- Only list where you belong.  A local bakery doesn't belong on G2.
+- Never fake reviews  or ask friends to pretend to be customers. Sites remove them and can ban you.
+- Keep your details identical everywhere:  the same name, address, phone and website.
+- Read each site's terms , and don't automate in ways a site doesn't allow.
+- You don't need paid upgrades.  Free profiles are enough to start.
+
+## Fixes
+
+| Problem | What to do
+| My listing is "pending review" | Normal for review sites and directories. It can take days or weeks. Note it in your sheet and check back.
+| The site wants payment | Look for a "free listing" or "claim your profile" option. If there isn't one, skip it. There are 49 others.
+| My agent got stuck on a sign-up | That's expected: accounts, verification and CAPTCHAs are your part. Do that step, then tell it to continue.
+| My link isn't clickable | Some sites only allow links on paid plans, or show the website as text. It still counts as a brand mention.
+| Different sites show different details | Update them all to match your profile kit exactly.
+| Profile already exists (made by someone else) | Use the site's "claim this company" option to take control of it.
+
+## Your checklist
+
+- I picked the sites that actually fit my business
+- My profile kit is ready (descriptions, categories, tags, bio, logo, screenshots)
+- I listed on the big ones first (Google, LinkedIn, Crunchbase, my main review site)
+- My agent filled the forms, and I did the accounts and verifications myself
+- My tracking sheet shows every site, its status and its profile link
+- My business details are identical everywhere
+- I'll check Google and ask AI tools about my business again in a few weeks
+
+## Mini glossary
+
+| Backlink | A link from another website to yours.
+| Nofollow | A link tag that tells Google not to pass full ranking credit. It's still useful for discovery.
+| Directory | A website that lists businesses by category or location.
+| Claim a profile | Take control of a company page that already exists about you.
+| NAP | Name, Address, Phone. Keep them identical on every site.
+| AI search | AI tools like ChatGPT, Perplexity and Google's AI answers that respond with a written answer.
+
+## Be everywhere your customers look.
+
+Fifty honest profiles, one consistent story, and patience. That's how Google and AI start to know your name.
+
+More free guides every week:
+Instagram · @nour_abou_zour

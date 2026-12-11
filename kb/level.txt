@@ -1,0 +1,308 @@
+@nour_abou_zour
+
+Comment word LEVEL
+
+# The 3 levels of AI
+and how to level up
+
+Level 1 is chatbots: you ask, it answers, you copy-paste. Level 2 is agents: the AI connects to Gmail, HubSpot and Slack and does the work itself. Level 3 is agent teams: a group of AI agents running a whole department, with a supervisor checking their work. This guide takes you from level 1 to level 3, step by step.
+
+Level Complete beginner
+
+Time 1 afternoon
+
+You need A Claude account
+
+Level 2 works in the normal Claude app. Level 3 uses Claude Code, in the Code tab of the Claude desktop app. No coding needed.
+
+## What this guide will help you do
+
+Find out which level you're on, then climb. You'll connect Claude to the tools you already use so it stops being a chat window and starts doing real work. Then you'll build your first AI team for one department (sales is the example), with one agent that qualifies leads, one that books calls, one that runs campaigns, and a supervisor above them that checks everything before it reaches you.
+
+### What's inside
+
+- The 3 levels, explained simply
+- Which level are you on? (quick test)
+- Level 1: get more out of chatbots
+- Level 2: connect Claude to your tools
+- Level 2: your first agent tasks
+- Level 3: plan your AI team
+- Level 3: build the team in Claude Code
+- Level 3: run it every day
+- Safety rules for agents
+- Fixes, checklist and glossary
+
+## The 3 levels, explained simply
+
+| Level | What it does | Who does the work
+| 1. Chatbots
+ChatGPT, Gemini, Claude | You ask, it answers. You copy the answer into Gmail, your CRM or Instagram yourself. | You.  The AI only thinks. You do every click.
+| 2. Agents  | Same brain, now with hands and legs. It connects to Gmail, HubSpot, Slack and more, reads your inbox, updates your CRM and drafts your posts. | The AI does the clicks.  You give the task and approve the result.
+| 3. Agent teams  | Several agents, each with one job, working together on a whole department. A supervisor agent checks their work. | The team runs the process.  You manage it like a boss: set goals, review, decide.
+
+## Which level are you on?
+
+Answer honestly. Count your "yes" answers.
+
+| Question | Yes / No
+| I copy answers from an AI chat into other apps every day. | ☐ / ☐
+| My AI can read my email or calendar without me pasting anything. | ☐ / ☐
+| My AI updates my CRM, spreadsheet or task list by itself. | ☐ / ☐
+| I have AI tasks that run on a schedule without me starting them. | ☐ / ☐
+| I have more than one AI agent, each with its own job. | ☐ / ☐
+
+Only the first one is yes?  You're on level 1. Start at Step 1. Yes to 2 or 3?  You're on level 2. Check Steps 3–5, then start Level 3 at Step 6. Yes to the last two?  You're on level 3. Use Steps 6–8 and the safety rules to make your team better.
+
+## Level 1: chatbots, done right
+
+1
+
+### Give the AI context, not just questions
+
+10 minutes · do this once
+
+Most people stay stuck on level 1 because the AI doesn't know anything about them. Fix that first. In Claude, create a Project  called My Business and paste this into its instructions:
+
+FILL THIS IN Business brief
+
+```
+MY BUSINESS: what you sell, to whom, and your price range
+MY CUSTOMERS: who they are, what they want, what stops them buying
+MY TOOLS: e.g. Gmail, HubSpot, Slack, Instagram, Google Sheets
+MY VOICE: e.g. friendly, direct, short sentences, no jargon
+MY GOAL THIS QUARTER: e.g. 30 new clients
+WHAT TAKES MOST OF MY TIME: e.g. replying to leads, follow-ups, posting
+```
+
+Every chat inside that project now starts with this knowledge. You'll reuse this brief for levels 2 and 3.
+
+2
+
+### Find your copy-paste jobs
+
+10 minutes
+
+These are the tasks to hand to agents in level 2. Ask:
+
+COPY THIS PROMPT Find what to automate
+
+```
+Based on my business brief, list the 10 tasks I most likely do every
+week by copying and pasting between AI and other apps. For each:
+how much time it probably takes, which tool it touches, and whether
+an AI agent could do it with my approval. Rank them by time saved.
+```
+
+Pick the top 3. Those are your first agent tasks.
+
+## Level 2: give your AI hands and legs
+
+3
+
+### Connect Claude to your tools
+
+10 minutes
+
+Connectors  let Claude read and work in your other apps, safely, with your permission.
+
+- Open Claude (web or desktop app) and go to Settings → Connectors .
+- Browse the list and connect the tools you use: for example Gmail  and Google Calendar , Slack , and your CRM such as HubSpot . If a tool isn't listed, search the connector directory for it.
+- Each one asks you to sign in and approve what Claude can access. Read it before you click Allow.
+- In a chat, open the tools menu in the message box to turn connectors on or off for that chat.
+
+Start with read-only jobs
+
+For your first week, ask Claude to read and summarize, and to draft but not send. Once you trust its work, let it do more.
+
+4
+
+### Your first agent tasks
+
+5 minutes each
+
+Same AI, no copy-paste. Try these inside your My Business project:
+
+COPY THIS PROMPT Inbox
+
+```
+Read my Gmail from the last 24 hours. Group the emails into: needs my
+reply today, can wait, and newsletters or spam. For each one that needs
+a reply, write a draft in my voice and save it in Gmail drafts. Don't send anything.
+```
+
+COPY THIS PROMPT CRM
+
+```
+Check HubSpot for leads that haven't been contacted in 7 days. List them
+with their last activity, and draft a short follow-up for each. Update the
+"next step" field for each lead after I approve the list.
+```
+
+COPY THIS PROMPT Team update
+
+```
+Summarize this week's new leads, booked calls and deals from HubSpot,
+and write a short team update. Show it to me first, then post it in
+the #sales channel on Slack once I say OK.
+```
+
+5
+
+### Make it run without you
+
+Optional · 10 minutes
+
+Level 2 becomes real when tasks happen on their own. In the Claude desktop app you can create scheduled tasks  that run a prompt every morning or every week. Ask Claude: "Turn my inbox prompt into a scheduled task that runs every weekday at 8am." Then you just check the results with your coffee.
+
+## Level 3: build your AI team
+
+One agent doing everything gets confused, like one employee doing sales, marketing and support at the same time. A team  splits the work: each agent has one job, its own instructions and only the tools it needs. A supervisor checks their work before anything reaches a customer or you.
+
+6
+
+### Plan your team on paper
+
+15 minutes · the step most people skip
+
+Pick one department  to start with. Here's the sales team from the reel:
+
+| Agent | Its one job | Tools it may use
+| 🎯 Lead qualifier | Reads new leads and scores each one: hot, warm or cold, and why. | CRM (read, add notes), forms
+| 📞 Call booker | Writes to hot leads and offers times for a sales call. | Gmail (drafts), Calendar
+| 📣 Campaign runner | Plans and drafts the campaign for warm leads: emails and posts. | Gmail (drafts), social drafts
+| 👑 Supervisor | Gives out the work, checks every result against your rules, and sends you one daily report. | Reads everything, sends nothing without you
+
+COPY THIS PROMPT Design my team
+
+```
+Using my business brief, design an AI agent team for my sales / marketing / support
+department. For each agent: its one job, what it reads, what it can
+change, what it must never do, and what "good work" looks like.
+Add a supervisor that checks their work and reports to me daily.
+Keep it to 3–4 agents.
+```
+
+7
+
+### Build the team in Claude Code
+
+30–60 minutes · Claude builds it
+
+Claude Code  lets you create subagents : helper agents, each with its own instructions and tools, that a main agent hands work to. Your main session becomes the supervisor.
+
+- Create a folder called Sales Team and put your business brief and your team plan inside it as text files.
+- In the Claude desktop app, open the Code  tab, start a Local  session and choose that folder.
+- Paste this prompt:
+
+COPY THIS PROMPT Build my agent team
+
+```
+I'm a beginner. Build my AI sales team from the team plan in this folder.
+
+1. Create one subagent for each role (lead qualifier, call booker,
+campaign runner), each with clear instructions, only the tools
+it needs, and the rules it must never break.
+2. You are the supervisor. Hand each job to the right subagent,
+check its work against my business brief, and fix or reject
+anything that doesn't meet the rules.
+3. Connect to my tools (Gmail, Calendar, HubSpot, Slack) and tell me
+step by step how to give access. Never ask me to paste
+passwords in this chat.
+4. Nothing goes to a customer without my approval: emails stay as
+drafts and bookings wait for my OK.
+5. Write a file called HOW-IT-WORKS.md that explains the team in
+simple words, and how to start, pause and change it.
+
+Explain each step in one sentence before you do it.
+```
+
+Where the agents live
+
+Claude Code saves each subagent as a small text file in a .claude/agents folder inside your project. Open one to read or change its instructions. It's plain English, not code.
+
+8
+
+### Run it every day
+
+10 minutes a day
+
+Each morning, open your Sales Team folder in Claude Code and say:
+
+COPY THIS PROMPT Daily run
+
+```
+Run today's sales cycle. Have the qualifier score new leads, the call
+booker draft replies to hot leads with 3 call times from my calendar,
+and the campaign runner prepare today's emails for warm leads.
+Check all of it, then give me one report: what's ready for my
+approval, what you rejected and why, and today's numbers.
+```
+
+Approve the drafts you like, and give feedback on the rest: "The call booker is too pushy. Make it friendlier and update its instructions." Every piece of feedback makes the team better. Once you trust it, ask Claude to make the daily run a scheduled task.
+
+### The same idea works for every department
+
+### Marketing
+
+Researcher, content writer, designer brief, post scheduler. The supervisor checks brand voice.
+
+### Customer support
+
+Inbox sorter, answer drafter, refund checker. The supervisor flags angry customers to you.
+
+### Recruiting
+
+CV screener, interview scheduler, follow-up writer. The supervisor checks fairness rules.
+
+### Finance admin
+
+Invoice reader, reminder drafter, monthly summary. The supervisor checks every number.
+
+Safety rules for agents
+
+- Approve before anything goes out.  Emails, posts, bookings and CRM changes that customers see should wait for your OK until you fully trust them.
+- Give each agent only the access it needs.  The campaign runner doesn't need your calendar.
+- Test on yourself first.  Send test emails to your own address before real customers.
+- Respect privacy and the law.  Only email people who agreed to hear from you, and follow your country's data and marketing rules.
+- Never paste passwords or API keys into a chat.  Use the connector sign-in screens.
+- Check the numbers.  AI can make mistakes. Your supervisor agent helps, but you're still the boss.
+
+## Fixes
+
+| Problem | What to do
+| I can't find a connector for my tool | Search the connector directory in Settings → Connectors. If it's not there, ask Claude Code to help you connect it another way, or export the data to a sheet.
+| The agent did something I didn't want | Undo it, then add a rule: "Never do X without asking me." Put rules in the agent's instructions, not only in the chat.
+| The emails don't sound like me | Give it 5 emails you wrote yourself and say: "Write exactly like these."
+| Agents step on each other's work | Make each job smaller and clearer, and let only the supervisor hand out work.
+| It's too much at once | Go back to one agent and one task. Add the next agent only when the first works well.
+| Scheduled tasks don't run | Your computer may be asleep or the app closed. Ask Claude how to keep it running at that time.
+
+## Your checklist
+
+- I know which level I'm on
+- I wrote my business brief in a Claude Project
+- I listed my top 3 copy-paste jobs
+- I connected Claude to my main tools
+- Claude drafted my emails and updated my CRM with my approval
+- I planned a 3–4 agent team for one department
+- Claude Code built the team with a supervisor
+- Nothing reaches a customer without my approval
+- I ran the team for a week and improved its instructions
+
+## Mini glossary
+
+| Chatbot | An AI you talk to. It answers, but it can't act in your other apps.
+| Agent | An AI that can use tools and take actions, like reading email or updating a CRM.
+| Agent team | Several agents, each with one job, working together under a supervisor.
+| Supervisor agent | The agent that hands out work and checks it before it reaches you.
+| Subagent | A helper agent in Claude Code with its own instructions and tools.
+| Connector | A secure link that lets Claude work inside another app, like Gmail or HubSpot.
+| CRM | Customer relationship management: where you track leads and customers, like HubSpot.
+| Lead qualification | Deciding how likely a lead is to buy, so you spend time on the best ones.
+
+## Stop copy-pasting. Start managing.
+
+Level 1 makes you faster. Level 2 does the work. Level 3 runs the department. Pick one task today and move up one level.
+
+More free guides every week:
+Instagram · @nour_abou_zour

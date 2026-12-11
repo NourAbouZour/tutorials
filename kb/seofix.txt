@@ -1,0 +1,225 @@
+@nour_abou_zour
+
+Comment word SEOFIX
+
+# Fix your SEO with
+one free Claude skill
+
+Scan every page of your website, get a score out of 100 for Google and for AI search, and let Claude turn both reports into one fix list it helps you apply. Step by step, for complete beginners.
+
+Level Complete beginner
+
+Setup time About 15 minutes
+
+Skill cost Free, open source
+
+You need Claude Code (included in Claude's paid plans) and a website you own. No SEO knowledge needed.
+
+## What this guide will help you do
+
+Your website might be losing visitors because of problems you can't see: slow pages, missing titles, confusing structure, or content Google doesn't trust. And now there's a second test: when people ask ChatGPT or Google's AI , does your site get mentioned at all?
+
+Claude SEO  is a free, open-source skill that checks all of this. It scans every page, gives you a score out of 100, tells you exactly what's holding you back, and helps you fix it.
+
+### What's inside
+
+- SEO vs GEO, explained simply
+- What you need
+- Install the Claude SEO skill
+- Run the SEO audit
+- Run the AI-search (GEO) check
+- Merge both into one fix list
+- Apply the fixes safely
+- Re-check every month
+- Fixes, checklist and glossary
+
+## SEO vs GEO, explained simply
+
+### SEO: for Google results
+
+Search Engine Optimisation. It helps your pages show up higher in Google's normal list of links.
+
+### GEO: for AI answers
+
+Generative Engine Optimisation. It helps AI tools like ChatGPT and Google's AI answers understand your site, trust it, and mention it.
+
+They overlap a lot. Clear, trustworthy, well-built pages win at both. The skill gives you a separate score for each, so you know where to focus.
+
+## What you need
+
+| You need | Details
+| Claude Code | The Code  tab in the Claude desktop app (claude.ai/download), included in Claude's paid plans.
+| Your website address | Any site: WordPress, Shopify, Wix, Webflow, or one you built yourself.
+| The Claude SEO skill | Free and open source, by AgriciDaniel: github.com/AgriciDaniel/claude-seo
+| Access to edit your site | To apply the fixes at the end. You can do the audit without it.
+
+1
+
+### Install the Claude SEO skill
+
+About 5 minutes
+
+- Open the Claude desktop app and click the Code  tab.
+- Start a new Local  session and pick a new folder called SEO Fix.
+- Paste this prompt and click Allow  when Claude asks for permission:
+
+COPY THIS PROMPT Install
+
+```
+Install the Claude SEO skill from https://github.com/AgriciDaniel/claude-seo
+
+Read the README first and follow its install instructions exactly. I'm a beginner on Windows / Mac, so explain each step in one simple sentence.
+When you're done, list the /seo commands I can use and what each one does.
+```
+
+Commands can change
+
+The skill is updated often, so command names may change between versions. If a command in this guide doesn't work, type /seo to see the current list, or ask Claude "Which command does the SEO audit now?"
+
+2
+
+### Run the SEO audit
+
+5–15 minutes, depending on your site's size
+
+Start a new chat so the skill loads, then type:
+
+TYPE THIS Full audit
+
+```
+/seo audit https://YOURWEBSITE.com
+```
+
+The skill sends several specialist "agents" to check your site at the same time. You'll get an SEO Health Score out of 100  and a report. Here's what the main areas mean:
+
+| Area | What it checks, in plain English
+| Technical | Can Google find and read every page? Broken links, a missing sitemap, pages blocked by mistake.
+| Content quality (E-E-A-T) | Does your content show experience and expertise, and can it be trusted? Thin or copied pages score low.
+| On-page | Page titles, meta descriptions and headings: the basics Google reads first.
+| Schema | Hidden labels that tell Google what things are: your business, products, reviews, FAQs.
+| Speed and mobile | How fast pages load, and how they work on a phone.
+
+3
+
+### Run the AI-search (GEO) check
+
+5 minutes
+
+TYPE THIS AI search check
+
+```
+/seo geo https://YOURWEBSITE.com
+```
+
+This gives you a score for how ready your site is for AI search . It checks things like:
+
+- Clear answers:  does each page answer real questions directly, in the first lines?
+- Structured data:  can AI easily understand who you are, what you sell and where you are?
+- llms.txt:  a simple file that tells AI tools what your site is about and which pages matter.
+- Trust signals:  author details, reviews, contact info, and mentions of you on other sites.
+
+4
+
+### Merge both into one fix list
+
+2 minutes · this is the magic step
+
+Two long reports are overwhelming. Ask Claude to combine them:
+
+COPY THIS PROMPT One fix list
+
+```
+Combine the SEO audit and the GEO report into ONE prioritised fix list.
+For each fix, show:
+- What's wrong (in simple words) and which page(s)
+- Why it matters for Google, for AI search, or both
+- How hard it is: quick (under 10 min) / medium / big
+- Expected impact: high / medium / low
+Sort by impact first, then by how quick it is. Put the quick, high-impact wins at the top.
+Save it as fix-list.md in this folder.
+```
+
+5
+
+### Apply the fixes safely
+
+Claude writes them, you check them
+
+Back up first, review always
+
+Before you change anything, make a backup  of your website (most hosts and website builders have a backup button). Review every change before it goes live. Never let any tool publish to your live site without you checking it first.
+
+If you built your site yourself (code in a folder)
+
+COPY THIS PROMPT Fix the code
+
+```
+My website's code is in this folder: FOLDER NAME
+Work through fix-list.md from the top. Make the changes in the code, one fix at a time. After each one, show me what you changed and wait for my OK before the next.
+Don't publish anything. I'll check the changes and upload them myself.
+```
+
+If you use WordPress, Shopify, Wix or Webflow
+Claude can't click inside your website builder for you, but it can prepare everything so you just copy and paste:
+
+COPY THIS PROMPT Copy-paste fixes
+
+```
+My site is built with WordPress / Shopify / Wix / Webflow.
+For each fix in fix-list.md, give me:
+1. Exactly where to click in my builder to find the setting
+2. The exact text or code to paste (new titles, descriptions, FAQ, schema, llms.txt)
+Start with the top 5 quick wins.
+```
+
+6
+
+### Re-check every month
+
+10 minutes a month
+
+- Run /seo audit and /seo geo again once a month.
+- Ask Claude: "Compare these scores with last month's and tell me what improved, what got worse, and what to fix next."
+- Keep each month's reports in the folder so you can see your progress over time.
+
+Be patient and realistic
+
+A higher score means your site is healthier. It doesn't guarantee a top spot on Google or a mention in ChatGPT. Google can take weeks to notice changes, and results depend on your competition too. Keep improving month after month.
+
+## Fixes
+
+| Problem | What to do
+| /seo isn't recognised | Start a new chat (or restart the app). If it's still missing, repeat Step 1.
+| The audit stops or times out | Big sites take a while. Ask it to audit your 20 most important pages first.
+| It can't open my site | Check the address works in your browser. Some hosts block automated visits. Try again later, or ask your host.
+| Too many fixes, I feel lost | Only do the top 5 quick wins this week. Then the next 5.
+| I don't understand a fix | Ask: "Explain fix number 3 like I'm a complete beginner, and show me an example."
+| My score didn't change | Make sure the fixes are actually live (open the page and check), then re-run the audit.
+
+## Your checklist
+
+- The Claude SEO skill is installed and /seo shows its commands
+- I ran the SEO audit and noted my score out of 100
+- I ran the GEO check and noted my AI-search score
+- Claude merged both into one prioritised fix-list.md
+- I backed up my website before changing anything
+- I applied the top 5 quick wins and checked them live
+- I set a monthly reminder to re-run and compare
+
+## Mini glossary
+
+| SEO | Search Engine Optimisation: helping your pages rank higher on Google.
+| GEO | Generative Engine Optimisation: helping AI tools understand and mention your site.
+| Meta tags | The page title and short description Google shows in its results.
+| Schema | Hidden labels in your page that tell search engines what things are.
+| E-E-A-T | Experience, Expertise, Authoritativeness, Trust: how Google judges content quality.
+| Crawl | When Google's robot visits and reads your pages.
+| Sitemap | A list of all your pages that helps Google find them.
+| llms.txt | A simple text file that tells AI tools what your site is about.
+
+## One skill. Two scores. One fix list.
+
+Most websites never get checked properly. Yours just did, and now you know exactly what to fix first.
+
+More free guides every week:
+Instagram · @nour_abou_zour

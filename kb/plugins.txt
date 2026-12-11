@@ -1,0 +1,284 @@
+@nour_abou_zour
+
+Comment word PLUGINS
+
+# 3 plugins that turn Claude Code
+into an SEO expert
+
+Stop paying for expensive SEO tools. Connect Claude Code to your Google Search Console, give it a free open-source alternative to Semrush, and add a skill that gets your site seen by ChatGPT, Claude and Google AI Overviews.
+
+Level Beginner
+
+Setup time About 1 hour
+
+Software Free, open source
+
+You need the Claude desktop app with the Code tab, a website, and access to its Google Search Console.
+
+## What this guide will help you do
+
+You'll install three free, open-source tools into Claude Code. Then you can ask Claude, in plain English, which keywords you're close to ranking for, what to fix to climb higher, what your competitors rank for, and how to make AI assistants recommend your site. Claude does the setup for you; you mostly sign in and click Allow.
+
+### What's inside
+
+- The 3 tools at a glance
+- Before you start
+- Plugin 1: Google Search Console MCP
+- Prompts for your Search Console data
+- Plugin 2: OpenSEO
+- Prompts for keywords, rankings and backlinks
+- Plugin 3: GEO Optimizer Skill
+- Prompts for AI search visibility
+- Your weekly SEO routine
+- Fixes, checklist and glossary
+
+## The 3 tools at a glance
+
+| Tool | What it gives Claude | Cost
+| GSC MCP  | Direct access to your Google Search Console: your real clicks, keywords, positions and indexing problems. | Free and open source.
+| OpenSEO  | An open-source alternative to Semrush: keyword research, rank tracking, backlinks and full site audits. | Free software. The SEO data comes from DataForSEO, which you pay for per use (or use OpenSEO's hosted plan).
+| GEO Optimizer Skill  | Audits and fixes your site so ChatGPT, Claude and Google AI Overviews can find, understand and cite it. | Free and open source.
+
+## Before you start
+
+- Claude desktop app with the Code tab  (Claude Code), from claude.ai/download. It comes with paid Claude plans.
+- Your website in Google Search Console.  If it isn't there yet, go to search.google.com/search-console, add your site and verify it. Claude can walk you through it.
+- A folder  called SEO on your computer. Open the Claude desktop app, click Code , start a Local  session and choose that folder. You'll do everything in this guide from there.
+
+Let Claude do the technical part
+
+Each tool has a GitHub page with its install steps. You don't need to understand them: give Claude the link and ask it to install it and explain each step. Never paste passwords or API keys into the chat. Claude will tell you which file or screen to put them in.
+
+## Plugin 1: Google Search Console MCP
+
+1
+
+### Install it
+
+20 minutes · the longest setup
+
+An MCP  is a connector that lets Claude use another tool. This one (mcp-gsc , by Amin Foroutan) gives Claude read access to your Search Console. Paste this into Claude Code:
+
+COPY THIS PROMPT Install GSC MCP
+
+```
+Install the Google Search Console MCP from
+https://github.com/AminForou/mcp-gsc for Claude Code on this computer.
+
+I'm a beginner. Read the README, then guide me step by step through:
+1. Installing what it needs (it uses "uv").
+2. Creating a Google Cloud project, turning on the Search Console API,
+and creating an OAuth client ID (Desktop app). Tell me exactly
+which buttons to click. I'll do the Google screens myself.
+3. Where to save the credentials file, and adding the MCP to Claude Code.
+4. Testing it by listing my Search Console properties.
+Keep it read-only.
+```
+
+The first time you use it, a browser window opens to sign in to Google. Use the account that has access to your Search Console, and click Allow.
+
+2
+
+### Ask about your real Google data
+
+Minutes
+
+COPY THIS PROMPT Almost on page 1
+
+```
+Using my Search Console data for YOURWEBSITE.COM from the last 90 days,
+find the keywords where I rank between position 8 and 20 with good
+impressions. These are the ones I'm close to winning. For each one,
+show the page that ranks, and tell me exactly what to fix on that
+page to move it up. Rank them by easiest win first.
+```
+
+COPY THIS PROMPT Low clicks, high views
+
+```
+Find pages with lots of impressions but a low click-through rate.
+For each, write a better title and meta description that would
+make people click.
+```
+
+COPY THIS PROMPT Health check
+
+```
+Check my site's indexing problems and sitemaps, and compare this
+month's clicks with last month. Explain any big drops in simple words.
+```
+
+## Plugin 2: OpenSEO
+
+3
+
+### Choose how to run it
+
+5 minutes
+
+OpenSEO  (by Every App) is an open-source alternative to Semrush and Ahrefs. The software is free. The SEO data (search volumes, rankings, backlinks) comes from a data provider called DataForSEO , which charges per use, usually much less than a monthly Semrush plan. You have two options:
+
+| Option | Good for
+| Hosted  at openseo.so | The easiest. You can try it for free, then there's a low monthly plan. Data use is included at a small markup. No technical setup.
+| Self-hosted  | The cheapest if you use it a lot. You run it in your own account and pay DataForSEO directly. Claude Code can set it up for you.
+
+Check current prices on openseo.so and dataforseo.com before you start.
+
+4
+
+### Connect it to Claude Code
+
+10–20 minutes
+
+COPY THIS PROMPT Install OpenSEO
+
+```
+I want to use OpenSEO (https://github.com/every-app/open-seo) with
+Claude Code. I chose the hosted / self-hosted option.
+
+Read the README and its MCP and skills docs, then guide me step by step:
+1. What account(s) I need to create, and what each one costs.
+2. Setting it up, and where I paste my DataForSEO key (in a settings
+file or their website, never in this chat).
+3. Connecting its MCP server and skills to Claude Code.
+4. A test: research 10 keywords for my site YOURWEBSITE.COM.
+```
+
+Set a spending limit
+
+In your DataForSEO account, add a small amount of credit first (for example $5–10) and watch how fast you use it. Every search Claude runs uses a little.
+
+5
+
+### Do your keyword research by chatting
+
+Minutes
+
+COPY THIS PROMPT Keyword research
+
+```
+Using OpenSEO, find 30 keywords for YOUR TOPIC in COUNTRY.
+Show volume, difficulty and intent. Group them into page ideas,
+and mark the easiest wins for my site.
+```
+
+COPY THIS PROMPT Competitors and backlinks
+
+```
+Compare my site with COMPETITOR.COM: which keywords they rank for that I
+don't, and which sites link to them but not to me. Give me the top 10
+of each, ranked by how easy they'd be for me.
+```
+
+COPY THIS PROMPT Site audit
+
+```
+Run a full site audit on YOURWEBSITE.COM. List the problems from most to
+least important, explain each in one sentence, and tell me how to fix it.
+```
+
+## Plugin 3: GEO Optimizer Skill
+
+GEO  means generative engine optimization: making your site easy for AI assistants to find, understand and recommend. When someone asks ChatGPT, Claude or Google's AI Overviews about your topic, you want your site in the answer instead of your competitors'.
+
+6
+
+### Install it
+
+5 minutes
+
+This is geo-optimizer-skill  by Auriti Labs. It installs as a Claude Code plugin. In Claude Code, type these two commands one at a time:
+
+TYPE IN CLAUDE CODE Install the plugin
+
+```
+/plugin marketplace add Auriti-Labs/geo-optimizer-skill
+/plugin install geo-optimizer@geoready
+```
+
+It needs uv  and Python 3.10 or newer . If you installed the GSC MCP in Step 1, you already have uv. If something's missing, just say: "Install whatever the GEO Optimizer plugin needs, and check it works."
+
+7
+
+### Audit and fix your site for AI search
+
+10 minutes
+
+COPY THIS PROMPT GEO audit
+
+```
+Run a GEO audit on YOURWEBSITE.COM. Give me the score out of 100, what's
+holding it back, and the fixes in order of impact. Explain each one simply.
+```
+
+It checks things like whether AI crawlers are allowed in your robots.txt, whether you have an llms.txt file, your structured data (schema) and meta tags, and how easy your content is to quote. Then:
+
+COPY THIS PROMPT Make the fixes
+
+```
+Prepare the fixes (robots.txt rules, llms.txt, schema and meta tags).
+Show me a preview first. After I approve, save the files and tell me
+exactly where to upload them on my website.
+```
+
+No tool can guarantee AI citations
+
+GEO Optimizer makes your site technically ready for AI search. It improves your chances, but the AI decides what to cite. Great, clear, useful content still matters most.
+
+8
+
+### Your weekly SEO routine
+
+15 minutes a week
+
+Once all three are installed, one prompt uses them together:
+
+COPY THIS PROMPT Every Monday
+
+```
+Weekly SEO check for YOURWEBSITE.COM:
+1. Search Console: what changed this week, wins and drops.
+2. My 5 easiest keyword wins right now, and what to fix on each page.
+3. OpenSEO: my tracked rankings, and one competitor gap to go after.
+4. GEO: anything that hurts my AI visibility.
+Finish with my top 3 tasks for this week.
+```
+
+## Fixes
+
+| Problem | What to do
+| "No properties found" in Search Console | You signed in with the wrong Google account. Ask Claude to re-authenticate and pick the account that owns the site.
+| "uv" or "uvx" not found | Ask Claude: "Install uv on this computer and add it to my PATH." Then restart the Claude app.
+| The MCP doesn't show up in Claude Code | Restart the Claude app, then ask Claude to list its connected MCP servers.
+| OpenSEO returns no data | Check your DataForSEO key and credit balance.
+| The /plugin command isn't recognized | Update the Claude desktop app to the latest version and try again.
+| I uploaded the GEO files but the score didn't change | Check they're live (open yoursite.com/llms.txt in a browser), then run the audit again.
+
+## Your checklist
+
+- My site is verified in Google Search Console
+- The GSC MCP is installed and lists my properties
+- I found keywords where I'm on positions 8–20
+- OpenSEO is connected and I set a DataForSEO spending limit
+- I did keyword research and a competitor check by chatting
+- The GEO Optimizer plugin is installed
+- I ran a GEO audit and uploaded the fixes
+- I saved my weekly SEO prompt
+
+## Mini glossary
+
+| Google Search Console | Google's free tool that shows how your site performs in Google Search.
+| MCP | Model Context Protocol: a standard way to connect Claude to other tools and data.
+| Plugin / skill | An add-on that gives Claude Code new abilities and instructions.
+| DataForSEO | A paid-per-use provider of SEO data that OpenSEO uses.
+| GEO | Generative engine optimization: getting your site cited by AI assistants.
+| llms.txt | A file that gives AI assistants a clear summary of your site.
+| Schema | Hidden labels on your pages that tell search engines what things are.
+| CTR | Click-through rate: how many people click your result after seeing it.
+
+## Your own SEO team, inside Claude Code.
+
+Real Google data, real keyword research, and a site AI assistants can recommend.
+
+More free guides every week:
+Instagram · @nour_abou_zour

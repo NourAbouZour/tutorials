@@ -1,0 +1,546 @@
+{
+ "apps": {
+  "headings": [
+   "What Claude apps are",
+   "A real app",
+   "Not just a widget",
+   "What you need",
+   "Build and install your first app",
+   "Build a teleprompter",
+   "Install it as an app",
+   "Give it the permissions it needs",
+   "Edit and update your app",
+   "10 apps you can build today",
+   "Stop building toys. Build tools."
+  ]
+ },
+ "backlinks": {
+  "headings": [
+   "What a backlink is (honestly)",
+   "Discovery",
+   "Trust",
+   "Mentions",
+   "Which sites fit your business",
+   "Make your business profile kit",
+   "Let your agent work the list",
+   "Your agent does",
+   "You do",
+   "Track everything",
+   "The 50 sites",
+   "Software review sites",
+   "Startup databases",
+   "Launch sites",
+   "Business directories and maps",
+   "Profiles and content",
+   "Your 2-week plan",
+   "How to check it's working",
+   "Be everywhere your customers look."
+  ]
+ },
+ "climb": {
+  "headings": [
+   "Why page 2 is the secret",
+   "What you need",
+   "Set up Google Search Console",
+   "Export your data",
+   "Set up your SEO folder",
+   "The CLIMB prompt",
+   "Review and publish",
+   "Make it a daily routine",
+   "Track your results",
+   "Small improvements, every day."
+  ]
+ },
+ "coach": {
+  "headings": [
+   "Two ways to build it",
+   "Path A: no code",
+   "Path B: build an app or bot",
+   "Write your goal sheet",
+   "Path A: your coach in Claude (no code)",
+   "Create your coach",
+   "Daily and weekly check-ins",
+   "Food plans that match your day",
+   "Put it in your calendar, and set reminders",
+   "Path B: build a coach app or bot",
+   "What you need",
+   "Build it with one prompt",
+   "Optional: connect your watch or health app",
+   "An example day",
+   "Your 7-day habit tracker",
+   "Not training for a race? Use it for any goal",
+   "Marathon or fitness",
+   "Weight goal",
+   "Exams",
+   "Business or content",
+   "Stop relying on willpower. Build a system."
+  ]
+ },
+ "cutaway": {
+  "headings": [
+   "How it works",
+   "Set it up",
+   "Install the skill",
+   "Pick a good picture",
+   "Build the 3D model",
+   "Check and approve the still",
+   "Film it, with sound",
+   "Ideas for your content",
+   "Product launch",
+   "Explainers",
+   "Viral reels",
+   "Brand mascot",
+   "One picture. One command. A film."
+  ]
+ },
+ "dreamina": {
+  "headings": [
+   "What you need",
+   "Part 1: make and test your ads",
+   "Create your Dreamina account",
+   "Install the Dreamina CLI and connect it to Claude",
+   "Get your folder ready",
+   "Prompt 1: make and test 10 ads",
+   "Read your results and pick the winners",
+   "Part 2: resize and translate the winners",
+   "Connect Claude to Chrome",
+   "Prompt 2: every platform, every country",
+   "Launch the winners with a small real test",
+   "Stop guessing which ad will work."
+  ]
+ },
+ "edit": {
+  "headings": [
+   "Your editing team",
+   "FFmpeg",
+   "Whisper",
+   "Hyperframes",
+   "yt-dlp",
+   "What you need",
+   "Install Claude Code and make your folders",
+   "Install the editing tools",
+   "Create your style sheet",
+   "Edit your first reel",
+   "Give feedback like a director",
+   "Export and post",
+   "Your 3-step routine from now on",
+   "You just hired an editor who never sleeps."
+  ]
+ },
+ "effects": {
+  "headings": [
+   "Before you start",
+   "The 10 effects at a glance",
+   "Effects 1–5",
+   "Liquid cursor reveal",
+   "3D page fly-through",
+   "Object click momentum",
+   "Particle disintegration",
+   "Genie scroll",
+   "Effects 6–10",
+   "3D product flip",
+   "Hyperspace tunnel",
+   "Clip-path reveal",
+   "Cylinder carousel",
+   "Agentic build",
+   "Where to see more live examples",
+   "Make them stop scrolling."
+  ]
+ },
+ "face-off": {
+  "headings": [
+   "How the debate works",
+   "What you need",
+   "Get an OpenAI API key",
+   "Install the skill",
+   "Connect your key safely",
+   "Run your first face-off",
+   "Ask, then call in ChatGPT",
+   "Read the result",
+   "When to use it (and when not to)",
+   "Facts and explanations",
+   "Code",
+   "Big decisions",
+   "Important writing",
+   "Keep costs under control",
+   "Two brains are better than one."
+  ]
+ },
+ "founder": {
+  "headings": [
+   "What is a Claude \"skill\"?",
+   "What's in Founder Skill",
+   "Board of directors",
+   "Marketing director",
+   "CFO",
+   "Consumer skill",
+   "What you need",
+   "Install the skill",
+   "Check it installed correctly",
+   "Put your business through the test",
+   "Describe your business",
+   "Hold a board of directors meeting",
+   "Meet your marketing director",
+   "Let the CFO check the money",
+   "The consumer test: 100 customers",
+   "Turn it all into a launch plan",
+   "More things to try",
+   "You just did what most founders skip."
+  ]
+ },
+ "google": {
+  "headings": [
+   "How Google search ads work",
+   "What you need",
+   "Option A: install the Google Ads skill",
+   "Option B: the free method, no skill needed",
+   "Google Ads Transparency Center",
+   "Google Keyword Planner",
+   "Do the research",
+   "Research your industry",
+   "Spy on competitor ads",
+   "Build your keyword list",
+   "Write and improve",
+   "Write your ads",
+   "Fix your landing page",
+   "Budget and a small starter plan",
+   "Connect your account safely",
+   "Your weekly 20-minute routine",
+   "Stop guessing. Start testing."
+  ]
+ },
+ "harvey": {
+  "headings": [
+   "How Harvey works",
+   "What you need",
+   "Install Harvey",
+   "Describe your offer and ideal client",
+   "Set up email sending safely",
+   "Run your first small campaign",
+   "Your dashboard",
+   "Replies and follow-ups",
+   "Fewer, better emails win."
+  ]
+ },
+ "jarvis": {
+  "headings": [
+   "What OpenJarvis is",
+   "Open source",
+   "Local first",
+   "What you need",
+   "Set it up",
+   "Let Claude Code set it up",
+   "Give Jarvis a voice with ElevenLabs",
+   "Connect your calendar, inbox and more",
+   "Use it every day",
+   "Your first morning briefing",
+   "Everyday commands",
+   "Make it yours",
+   "Good morning, sir."
+  ]
+ },
+ "level": {
+  "headings": [
+   "The 3 levels, explained simply",
+   "Which level are you on?",
+   "Level 1: chatbots, done right",
+   "Give the AI context, not just questions",
+   "Find your copy-paste jobs",
+   "Level 2: give your AI hands and legs",
+   "Connect Claude to your tools",
+   "Your first agent tasks",
+   "Make it run without you",
+   "Level 3: build your AI team",
+   "Plan your team on paper",
+   "Build the team in Claude Code",
+   "Run it every day",
+   "The same idea works for every department",
+   "Marketing",
+   "Customer support",
+   "Recruiting",
+   "Finance admin",
+   "Stop copy-pasting. Start managing."
+  ]
+ },
+ "llms": {
+  "headings": [
+   "What llms.txt is",
+   "Why it helps",
+   "Be realistic",
+   "Set it up",
+   "Test it now: does AI recommend you?",
+   "Let Claude write your llms.txt",
+   "Check it and fix it",
+   "Upload it to your website",
+   "5 more things AI looks at",
+   "Test again every month",
+   "Make sure AI knows your name."
+  ]
+ },
+ "motion-design": {
+  "headings": [
+   "The 3 repos at a glance",
+   "Before you start",
+   "Repo 1: Vox Explainer",
+   "Get your API key",
+   "Install the skill",
+   "Make your first explainer",
+   "Repo 2: Claude Drawing skill",
+   "Install it",
+   "Draw and animate",
+   "Repo 3: Bang Motion",
+   "Install it",
+   "Make your opener",
+   "Turn the results into MP4 videos",
+   "Which one to use when",
+   "Your own motion designer, for free."
+  ]
+ },
+ "motion": {
+  "headings": [
+   "What Claude Motion is (and isn't)",
+   "What it is",
+   "What it isn't",
+   "Who can use it",
+   "Make your first video",
+   "Open Motion",
+   "Drop in your file and say what you want",
+   "Watch the first version",
+   "Change one thing, keep everything else",
+   "Edit with plain English",
+   "Export as MP4",
+   "Finish it in CapCut or Runway (optional)",
+   "Share it",
+   "Ready-to-use prompts",
+   "Tips for great results",
+   "Your boring report is now a video."
+  ]
+ },
+ "plugins": {
+  "headings": [
+   "The 3 tools at a glance",
+   "Before you start",
+   "Plugin 1: Google Search Console MCP",
+   "Install it",
+   "Ask about your real Google data",
+   "Plugin 2: OpenSEO",
+   "Choose how to run it",
+   "Connect it to Claude Code",
+   "Do your keyword research by chatting",
+   "Plugin 3: GEO Optimizer Skill",
+   "Install it",
+   "Audit and fix your site for AI search",
+   "Your weekly SEO routine",
+   "Your own SEO team, inside Claude Code."
+  ]
+ },
+ "rank": {
+  "headings": [
+   "Keyword difficulty vs personal keyword difficulty",
+   "Keyword Difficulty (KD%)",
+   "Personal Keyword Difficulty (PKD%)",
+   "Part 1: find your keywords",
+   "Set up Semrush",
+   "Run your search in the Keyword Magic Tool",
+   "Read the results",
+   "Filter for your easy wins",
+   "Part 2: turn keywords into traffic",
+   "Plan your pages with Claude",
+   "Write a page that ranks",
+   "Track your results",
+   "Stop fighting for keywords you can't win."
+  ]
+ },
+ "repo": {
+  "headings": [
+   "Why your plan runs out so fast",
+   "What Graphify does",
+   "Without Graphify",
+   "With Graphify",
+   "Set it up",
+   "Install Graphify",
+   "Build your first graph",
+   "Connect it to Claude Code",
+   "Use it every day",
+   "Ask the graph questions",
+   "Keep the graph up to date",
+   "More ways to save tokens",
+   "Same plan, way more work done."
+  ]
+ },
+ "script": {
+  "headings": [
+   "The curiosity gap, explained",
+   "The science",
+   "The algorithm",
+   "Install the Story Loop skill",
+   "Save the skill",
+   "The 3-step method",
+   "Step 1: give Claude the skill and your draft",
+   "Step 2: close a question, open a new one",
+   "Step 3: test the opening",
+   "Let a plugin post and measure your tests",
+   "Connect a posting plugin to Claude",
+   "Post the 3 versions as trial reels",
+   "Read the results and pick the winner",
+   "Never let the question close too early."
+  ]
+ },
+ "search": {
+  "headings": [
+   "How AI decides who to mention",
+   "Reviews",
+   "Clear service pages",
+   "Answers to real questions",
+   "Consistent details everywhere",
+   "What you need",
+   "Install the skill from my reel",
+   "The 12-check AI visibility audit",
+   "Read your score",
+   "Fix what's missing",
+   "Get more real reviews",
+   "One page per service",
+   "Answer your clients' questions",
+   "Polish your Google Business Profile",
+   "Re-test every month",
+   "Want to go further?",
+   "Be the answer, not the one they scroll past."
+  ]
+ },
+ "secret": {
+  "headings": [
+   "What this playbook will help you do",
+   "How the AI editor works",
+   "FFmpeg: the scissors",
+   "Whisper: the ears",
+   "yt-dlp: the downloader",
+   "Hyperframes: the designer",
+   "What you need",
+   "Install Claude Code and build your folders",
+   "Install the four editing tools",
+   "Teach it your style",
+   "Style sheet template",
+   "Edit your first reel",
+   "Give feedback like a director",
+   "Revision prompts cheat sheet",
+   "Filming checklist",
+   "Export settings for Instagram",
+   "Your routine for every next reel",
+   "Now you have an editor who never sleeps."
+  ]
+ },
+ "seo": {
+  "headings": [
+   "The idea in plain English",
+   "Find your 20 questions",
+   "Pick one to start, then add more",
+   "Write about 2027 now",
+   "Publish research on Zenodo",
+   "Short LinkedIn articles",
+   "20 Gamma slide decks",
+   "Helpful Reddit answers",
+   "Your 14-day plan",
+   "Track your results",
+   "You don't need a website to be found."
+  ]
+ },
+ "seofix": {
+  "headings": [
+   "SEO vs GEO, explained simply",
+   "SEO: for Google results",
+   "GEO: for AI answers",
+   "What you need",
+   "Install the Claude SEO skill",
+   "Run the SEO audit",
+   "Run the AI-search (GEO) check",
+   "Merge both into one fix list",
+   "Apply the fixes safely",
+   "Re-check every month",
+   "One skill. Two scores. One fix list."
+  ]
+ },
+ "sites": {
+  "headings": [
+   "Why AI websites all look the same",
+   "What's inside the skill",
+   "Set it up",
+   "Install it",
+   "Get your content ready",
+   "Build your site",
+   "The look-and-fix step",
+   "Put it online",
+   "Ideas to try",
+   "Fashion lookbook",
+   "Bookshop in 3D",
+   "Software landing page",
+   "Make my site better",
+   "Start from a design people already love."
+  ]
+ },
+ "skill": {
+  "headings": [
+   "What Agent Reach is",
+   "YouTube",
+   "X (Twitter)",
+   "Reddit",
+   "LinkedIn and Instagram",
+   "What you need",
+   "Open Claude Code",
+   "Install Agent Reach",
+   "Check what's working",
+   "Logging in to LinkedIn and Instagram",
+   "10 things to ask Claude",
+   "Claude can finally see the internet."
+  ]
+ },
+ "store": {
+  "headings": [
+   "How the workflow works",
+   "What you need",
+   "Part 1: learn from your ads",
+   "Switch Claude to Fable 5.2",
+   "Connect your Meta ads",
+   "Find what's making you profit",
+   "Part 2: build the store",
+   "Build your store from one photo",
+   "Make a version for each audience",
+   "Bundles, upsells and product images",
+   "Reviews, orders, integrations and launch",
+   "Keep it growing",
+   "Every ad gets the store it deserves."
+  ]
+ },
+ "websites": {
+  "headings": [
+   "The five at a glance",
+   "Before you start: two ways to build with Claude",
+   "Way A: a normal Claude chat",
+   "Way B: Claude Code",
+   "The one trick that makes it work",
+   "Anime.js",
+   "Motion",
+   "Kokonut UI",
+   "Bklit UI",
+   "Manus",
+   "Put it all together: one project",
+   "Good-taste rules for animation",
+   "Plain websites are optional now."
+  ]
+ },
+ "wifi": {
+  "headings": [
+   "What you need",
+   "Part 1: make your Wi-Fi faster",
+   "Test your speed now",
+   "Ask Claude to find what's slowing you down",
+   "Log in to your router",
+   "Say yes to the fixes",
+   "Test again and compare",
+   "Part 2: the privacy trick",
+   "Find every device on your Wi-Fi",
+   "Keep yours, block the rest",
+   "Lock your Wi-Fi down",
+   "Faster Wi-Fi in 10 minutes."
+  ]
+ }
+}

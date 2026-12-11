@@ -114,7 +114,9 @@ function startSite(data) {
     download: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>',
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 8.5v7l6-3.5z"/></svg>',
     link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>',
-    cal: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>'
+    cal: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+    book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>',
+    copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5.5A2.5 2.5 0 0 1 7.5 3H15"/></svg>'
   };
 
   /* ---------- Search, filter, sort ---------- */
@@ -151,7 +153,7 @@ function startSite(data) {
     var isNew = g.when && daysAgo(g.when) < 7;
 
     var pdfBtn = g.pdf
-      ? '<a class="btn btn-primary" href="pdfs/' + encodeURI(g.pdf) + '" download target="_blank" rel="noopener">' +
+      ? '<a class="btn btn-primary" href="pdfs/' + encodeURI(g.pdf) + '" download target="_blank" rel="noopener" data-download="' + escapeHtml(g.word) + '">' +
           icons.download + "Download PDF</a>"
       : '<span class="btn btn-missing">PDF coming soon</span>';
 
@@ -165,6 +167,21 @@ function startSite(data) {
           '<time datetime="' + escapeHtml(g.date) + '">' + fmt.format(g.when) + "</time>" +
           "<span>·</span><span>" + relative(g.when) + "</span></div>"
       : "";
+
+    // Extra tools (read in the page, copy the prompts) and reactions. extras.js brings them to life.
+    var w = escapeHtml(g.word);
+    var tools = g.pdf
+      ? '<div class="tools">' +
+          '<button class="tool" type="button" data-act="read" data-word="' + w + '">' + icons.book + "Read it here</button>" +
+          '<button class="tool" type="button" data-act="prompts" data-word="' + w + '">' + icons.copy + "Copy the prompts</button>" +
+        "</div>"
+      : "";
+    var social =
+      '<div class="social" data-word="' + w + '">' +
+        '<button class="react" type="button" data-kind="fire" aria-pressed="false" aria-label="This guide is fire"><span aria-hidden="true">🔥</span><span class="n"></span></button>' +
+        '<button class="react" type="button" data-kind="like" aria-pressed="false" aria-label="This guide helped me"><span aria-hidden="true">👍</span><span class="n"></span></button>' +
+        '<span class="dl" hidden></span>' +
+      "</div>";
 
     return (
       '<article class="card' + (isMatch ? " is-match" : "") + '" id="' + escapeHtml(normalize(g.word)) + '">' +
@@ -181,6 +198,7 @@ function startSite(data) {
         '<p dir="auto">' + highlight(g.description, q) + "</p>" +
         meta +
         '<div class="actions' + (videoBtn ? "" : " single") + '">' + pdfBtn + videoBtn + "</div>" +
+        tools + social +
         (handle
           ? '<a class="follow-cta" href="' + escapeHtml(ig) + '" target="_blank" rel="noopener">' +
               "Found this useful? <strong>Follow " + escapeHtml(handle) + "</strong> for a new free guide every week" +
@@ -210,6 +228,7 @@ function startSite(data) {
       (q || state.range !== "all" ? " found" : "");
 
     list.innerHTML = results.map(function (g) { return cardHtml(g, q, exact); }).join("");
+    document.dispatchEvent(new CustomEvent("guides:render"));
   }
 
   function syncUrl() {
@@ -264,29 +283,47 @@ function startSite(data) {
   list.addEventListener("click", function (e) {
     var btn = e.target.closest(".share");
     if (!btn) return;
-    var url = linkFor(btn.getAttribute("data-word"));
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(url).then(
-        function () { showToast("Link copied"); },
-        function () { fallbackCopy(url); }
-      );
-    } else {
-      fallbackCopy(url);
-    }
+    copyText(linkFor(btn.getAttribute("data-word")), "Link copied");
   });
 
-  function fallbackCopy(text) {
+  function copyText(text, done) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(
+        function () { showToast(done); },
+        function () { fallbackCopy(text, done); }
+      );
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, done) {
     var ta = document.createElement("textarea");
     ta.value = text;
     ta.setAttribute("readonly", "");
     ta.style.position = "fixed";
     ta.style.opacity = "0";
-    document.body.appendChild(ta);
+    (document.querySelector("dialog[open]") || document.body).appendChild(ta); // inside an open dialog, or it can't be selected
     ta.select();
-    try { document.execCommand("copy"); showToast("Link copied"); }
-    catch (e) { window.prompt("Copy this link:", text); }
+    try { document.execCommand("copy"); showToast(done); }
+    catch (e) { window.prompt("Copy this:", text); }
     ta.remove();
   }
+
+  /* Shared with extras.js and chat.js */
+  window.NourSite = {
+    guides: guides,
+    handle: handle,
+    instagram: ig,
+    escapeHtml: escapeHtml,
+    showToast: showToast,
+    copyText: copyText,
+    findGuide: function (word) {
+      var n = normalize(word);
+      return guides.filter(function (g) { return normalize(g.word) === n; })[0] || null;
+    }
+  };
+  document.dispatchEvent(new CustomEvent("guides:ready"));
 
   document.addEventListener("keydown", function (e) {
     if (e.key === "/" && document.activeElement !== input) {

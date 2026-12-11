@@ -1,0 +1,222 @@
+@nour_abou_zour
+
+Comment word SCRIPT
+
+# Why they swipe
+after 2 seconds
+
+People don't swipe because your video is boring. They swipe the moment there's nothing left they're waiting to find out. This guide gives you the Story Loop skill for Claude, the 3-step method to rewrite any script, and the testing step almost everyone skips.
+
+Level Complete beginner
+
+Setup time 15 min
+
+Includes Skill + guide + plugin
+
+You need Claude (any plan for Steps 1–2; the Claude desktop app's Code tab for the skill and the posting plugin).
+
+## What this guide will help you do
+
+You'll understand the curiosity gap , install the Story Loop  skill in Claude (the full skill is inside this guide, ready to copy), rewrite your script so every sentence closes one question while opening the next, then test 3 different openings as Instagram trial reels and keep the one the numbers pick.
+
+### What's inside
+
+- The curiosity gap, explained
+- Install the Story Loop skill
+- Step 1: give Claude the skill and your draft
+- Step 2: close a question, open a new one
+- Step 3: test the opening (the step everyone skips)
+- Post your tests as trial reels with a plugin
+- Read the results and pick the winner
+- Fixes, checklist and glossary
+
+## The curiosity gap, explained
+
+A curiosity gap  is the space between what someone knows and what they want to know. While that gap is open, they keep watching. The moment it closes with nothing new opened, they swipe.
+
+### The science
+
+Researchers at Caltech  scanned people's brains while they read trivia questions (Kang and colleagues, 2009). The more curious people were about an answer, the more active the brain areas linked to reward  became, and they remembered the answers better.
+
+### The algorithm
+
+Instagram has said that watch time  is one of the most important signals for Reels. If people watch to the end, your reel gets shown to more people.
+
+So a great script isn't a list of facts. It's a loop : every line answers the last question and plants a new one, until the very end.
+
+## Install the Story Loop skill
+
+1
+
+### Save the skill
+
+5 minutes
+
+A skill  is a set of instructions Claude follows for one kind of job. Here's the full Story Loop skill. Use it either way:
+
+- In Claude Code:  say "Create a skill called story-loop with this content" and paste the text below. Claude saves it as ~/.claude/skills/story-loop/SKILL.md, and you can call it any time with /story-loop.
+- In the Claude app (no code):  create a Project called Reel Scripts and paste the text below into its instructions.
+
+COPY THIS SKILL story-loop / SKILL.md
+
+```
+---
+name: story-loop
+description: Rewrite short-form video scripts (Reels, TikTok,
+Shorts) so every sentence closes a curiosity gap while opening
+a new one. Use when the user shares a reel script or draft.
+---
+
+# Story Loop
+
+Goal: viewers always have one open question until the last line.
+
+1. Read the draft. Find the ONE payoff the viewer gets at the end.
+2. Mark every sentence:
+OPEN  = creates a question the viewer wants answered
+CLOSE = answers a question
+DEAD  = closes a question and opens nothing new
+3. Rewrite every DEAD sentence so it closes the old question AND
+opens a new one (a "but", a surprise, a number, a "here's the
+part nobody does", a promise of what comes next).
+4. Never answer the main question before the last 15% of the video.
+5. Line 1 must open a gap in under 2 seconds (under 12 words).
+6. Keep the creator's voice, language and facts. Never invent facts.
+7. Output: the new script, then a table: sentence | open question
+it closes | new question it opens.
+8. Then write 3 different opening lines (hook A, B, C) using
+different angles: a surprising fact, a mistake, a question.
+```
+
+## The 3-step method
+
+2
+
+### Step 1: give Claude the skill and your draft
+
+1 minute
+
+COPY THIS PROMPT Run the Story Loop
+
+```
+Use the story-loop skill on this reel script.
+Length: about 40 seconds. Language: e.g. Lebanese Arabic, written in Arabizi.
+Audience: who watches you. The ending CTA: "Comment WORD and I'll send you…"
+
+PASTE YOUR DRAFT HERE
+```
+
+3
+
+### Step 2: close a question, open a new one
+
+5 minutes
+
+Claude finds every sentence that answers a question without opening a new one, and rewrites it. Here's the difference:
+
+| Dead sentence (closes, opens nothing) | Loop sentence (closes and opens)
+| "This tool saves you time." | "This tool saves you 3 hours a week, but only if you do the third step."
+| "Then you upload the file." | "Then you upload the file, and this is where most people break everything."
+| "It's free." | "It's free, and that's actually the problem."
+
+Read the new script out loud. If any line makes you think "OK, got it" with nothing to wait for, ask Claude to fix that line again.
+
+4
+
+### Step 3: test the opening
+
+The step everyone skips
+
+The first sentence decides whether anyone sees the rest. Claude wrote 3 openings. You don't have to guess which is best: film one version with each opening  (the rest of the video stays the same), and let real viewers decide.
+
+Instagram's trial reels  let you do this safely: a trial reel is shown to people who don't follow you first, not to your followers, so you can test versions without spamming your audience.
+
+## Let a plugin post and measure your tests
+
+5
+
+### Connect a posting plugin to Claude
+
+15 minutes
+
+A social media scheduler connected to Claude Code can post each version as a trial reel and read back the results. I use Postiz , an open-source social media scheduler that works with Claude Code and has its own guide on running Instagram trial reels with Claude Code at postiz.com.
+
+COPY THIS PROMPT Connect Postiz
+
+```
+Help me connect Postiz (postiz.com) to Claude Code so you can post
+to my Instagram and read post stats. Use Postiz's official docs.
+Tell me which plan I need, and where to put my API key (never in
+this chat). I'll connect my Instagram account myself.
+```
+
+Instagram account type
+
+Posting tools need an Instagram Professional  account (Creator or Business). Switch it in Instagram's settings if you haven't.
+
+6
+
+### Post the 3 versions as trial reels
+
+5 minutes
+
+COPY THIS PROMPT Run the test
+
+```
+Here are 3 versions of my reel (A, B, C), same video, different
+openings: FILE NAMES.
+Post each one as an Instagram trial reel, a few hours apart, with
+the same caption. Wait 48 hours, then compare views, average
+watch time, shares and saves, and tell me which opening won and why.
+```
+
+If your tool can't post trial reels or read the stats, post them yourself in the Instagram app (switch on Trial  when sharing), then paste each reel's numbers from Insights  into Claude.
+
+7
+
+### Read the results and pick the winner
+
+5 minutes
+
+| Number | What it tells you
+| Views | How many people saw it. Compare only versions posted in the same way.
+| Watch time | How long people stayed. This is what the Story Loop improves.
+| Shares | People sent it to someone: one of the strongest signals for reach.
+| Saves | People want to come back to it: great for guides and tips.
+
+Share the winner with your followers. Then tell Claude what won: "Opening B won. Remember this pattern for my next scripts."
+
+## Fixes
+
+| Problem | What to do
+| Claude changed my voice | Give it 2–3 scripts you wrote yourself and say: "Keep my exact style and dialect."
+| The script feels like clickbait | Every open question must get a real answer. Ask: "Make sure every promise in the script is paid off."
+| /story-loop isn't found | Check the file is at ~/.claude/skills/story-loop/SKILL.md, then start a new Claude Code session.
+| I don't see the Trial option | Trial reels need a Professional account. Update the Instagram app.
+| All 3 versions got the same results | The openings were too similar. Test very different angles: a fact, a mistake, a question.
+
+## Your checklist
+
+- I understand the curiosity gap
+- I saved the Story Loop skill (or Project instructions)
+- Claude rewrote my script with no dead sentences
+- I have 3 different openings
+- I filmed one version per opening
+- I posted them as trial reels
+- I compared watch time, shares and saves, and shared the winner
+
+## Mini glossary
+
+| Curiosity gap | The space between what viewers know and what they want to know.
+| Open loop | A question you plant that the viewer waits to see answered.
+| Hook | The first line, which decides whether people keep watching.
+| Skill | A set of instructions Claude follows for one kind of job.
+| Trial reel | An Instagram reel shown first to non-followers, to test it.
+| Watch time | How long people watch your reel. A key ranking signal.
+
+## Never let the question close too early.
+
+Loop every line, test every opening, and let the numbers choose. Save this guide for your next script.
+
+More free guides every week:
+Instagram · @nour_abou_zour
