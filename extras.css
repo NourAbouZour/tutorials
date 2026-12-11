@@ -235,6 +235,16 @@ mark.fill { background: #fff1b8; color: #5b4300; border-radius: 4px; padding: 0 
 .ai-msg li { margin: 0 0 4px; }
 .ai-msg code { padding: 1px 5px; border-radius: 5px; background: #eef0f7; font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .ai-msg a { color: var(--ink-accent); font-weight: 500; }
+.ai-code { position: relative; margin: 0 0 8px; border: 1px solid var(--border); border-radius: 10px; background: #f6f7fb; }
+.ai-code pre {
+  margin: 0; padding: 10px 12px 34px; white-space: pre-wrap; overflow-wrap: anywhere;
+  font: 500 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #23263a;
+}
+.ai-copy {
+  position: absolute; right: 6px; bottom: 6px; min-height: 28px; padding: 4px 10px; border-radius: 8px;
+  border: 1px solid var(--border-strong); background: #fff; color: var(--ink-accent);
+  font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+}
 .ai-msg.me { align-self: flex-end; background: #4b35d6; color: #fff; border-bottom-right-radius: 6px; }
 .ai-msg.bot { align-self: flex-start; background: #fff; border: 1px solid var(--border); border-bottom-left-radius: 6px; }
 .ai-typing { display: inline-flex; gap: 5px; padding: 14px 16px; }

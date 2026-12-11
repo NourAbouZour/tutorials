@@ -34,8 +34,15 @@
   function render(text) {
     var html = "";
     var listTag = null;
+    var code = null; // lines of a ``` block being collected
     function closeList() { if (listTag) { html += "</" + listTag + ">"; listTag = null; } }
     String(text).split(/\n/).forEach(function (line) {
+      if (/^\s*```/.test(line)) {
+        if (code === null) { closeList(); code = []; }
+        else { html += '<div class="ai-code"><pre>' + esc(code.join("\n")) + '</pre><button type="button" class="ai-copy">Copy</button></div>'; code = null; }
+        return;
+      }
+      if (code !== null) { code.push(line); return; }
       var bullet = /^\s*[-•]\s+(.*)$/.exec(line);
       var number = /^\s*\d+[.)]\s+(.*)$/.exec(line);
       if (bullet || number) {
@@ -48,6 +55,7 @@
       }
     });
     closeList();
+    if (code !== null) html += '<div class="ai-code"><pre>' + esc(code.join("\n")) + "</pre></div>";
     return html;
   }
 
@@ -187,6 +195,15 @@
   log.addEventListener("click", function (e) {
     var starter = e.target.closest(".ai-starter");
     if (starter) { ask(starter.textContent); return; }
+
+    var copy = e.target.closest(".ai-copy");
+    if (copy) {
+      var text = copy.parentNode.querySelector("pre").textContent;
+      if (window.NourSite) window.NourSite.copyText(text, "Copied");
+      copy.textContent = "Copied";
+      setTimeout(function () { copy.textContent = "Copy"; }, 1600);
+      return;
+    }
 
     // A link to a guide on this site: show it in the page instead of reloading.
     var own = e.target.closest("a[data-own]");
