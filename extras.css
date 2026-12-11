@@ -149,7 +149,9 @@ mark.fill { background: #fff1b8; color: #5b4300; border-radius: 4px; padding: 0 
   display: grid; place-items: center; padding: 4px;
   scroll-snap-align: center; scroll-snap-stop: always;
 }
-.page canvas { display: block; border-radius: 6px; background: #fff; box-shadow: 0 4px 18px rgba(20, 22, 40, .14); }
+.page canvas, .page img { display: block; border-radius: 6px; background: #fff; box-shadow: 0 4px 18px rgba(20, 22, 40, .14); }
+.page img { max-width: 100%; }
+.page { min-height: 0; overflow: hidden; }
 .page-wait { color: var(--faint); font-size: 13px; }
 .pg-btn {
   display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px;

@@ -128,8 +128,30 @@
     }));
   }
 
+  /* Page images made when the guide is built (pages/<name>/1.webp ...). They show at once.
+     If a guide has none, the reader falls back to opening the PDF itself with pdf.js. */
+  var pageIndex = null;
+  function loadPageIndex() {
+    return pageIndex || (pageIndex = fetch("pages/index.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function () { pageIndex = null; return {}; }));
+  }
+
+  function pageImage(slug, info, n) {
+    return "pages/" + encodeURIComponent(slug) + "/" + n + ".webp?v=" + info.v;
+  }
+
+  /* Start fetching page 1 as soon as a finger or the mouse reaches "Read it here". */
+  function warmReader(g) {
+    loadPageIndex().then(function (index) {
+      var info = index[slugOf(g)];
+      if (info) new Image().src = pageImage(slugOf(g), info, 1);
+    });
+  }
+
   function openReader(g) {
     var url = "pdfs/" + encodeURI(g.pdf);
+    var slug = slugOf(g);
     var closed = false;
     var task = null;
 
@@ -149,84 +171,123 @@
     var pages = sheet.querySelector("#pages");
     var counter = sheet.querySelector("#pg-count");
 
-    loadPdfJs().then(function (pdfjs) {
-      if (closed) return;
-      task = pdfjs.getDocument(url);
-      return task.promise.then(function (pdf) {
-        if (closed) return;
-        var total = pdf.numPages;
-        var current = 1;
-        var rendered = {};
-        pages.innerHTML = "";
+    /* Lays out one slot per page and fills each as it comes near. fill(slot, n) puts page n in its slot. */
+    function pager(total, fill) {
+      var current = 1;
+      var filled = {};
+      var slots = [];
+      pages.innerHTML = "";
+      for (var n = 1; n <= total; n++) {
+        var slot = document.createElement("div");
+        slot.className = "page";
+        slot.setAttribute("data-n", n);
+        slot.innerHTML = '<span class="page-wait">Page ' + n + "</span>";
+        pages.appendChild(slot);
+        slots.push(slot);
+      }
 
-        var slots = [];
-        for (var n = 1; n <= total; n++) {
-          var slot = document.createElement("div");
-          slot.className = "page";
-          slot.setAttribute("data-n", n);
-          slot.innerHTML = '<span class="page-wait">Page ' + n + "</span>";
-          pages.appendChild(slot);
-          slots.push(slot);
-        }
+      function need(n) {
+        if (n < 1 || n > total || filled[n] || closed) return;
+        filled[n] = true;
+        fill(slots[n - 1], n, function failed() { filled[n] = false; });
+      }
 
-        function draw(n) {
-          if (n < 1 || n > total || rendered[n] || closed) return;
-          rendered[n] = true;
-          pdf.getPage(n).then(function (page) {
-            if (closed) return;
-            var slot = slots[n - 1];
-            var base = page.getViewport({ scale: 1 });
-            var fit = Math.min((slot.clientWidth - 8) / base.width, (slot.clientHeight - 8) / base.height);
-            var ratio = Math.min(window.devicePixelRatio || 1, 2);
-            var viewport = page.getViewport({ scale: Math.max(fit, 0.2) * ratio });
-            var canvas = document.createElement("canvas");
-            canvas.width = Math.floor(viewport.width);
-            canvas.height = Math.floor(viewport.height);
-            canvas.style.width = Math.floor(viewport.width / ratio) + "px";
-            canvas.style.height = Math.floor(viewport.height / ratio) + "px";
-            canvas.setAttribute("role", "img");
-            canvas.setAttribute("aria-label", "Page " + n + " of " + total);
-            return page.render({ canvasContext: canvas.getContext("2d"), viewport: viewport }).promise.then(function () {
-              if (closed) return;
-              slot.innerHTML = "";
-              slot.appendChild(canvas);
-            });
-          }).catch(function () { rendered[n] = false; });
-        }
+      function show(n) {
+        current = Math.max(1, Math.min(total, n));
+        counter.textContent = current + " / " + total;
+        sheet.querySelector("#pg-prev").disabled = current === 1;
+        sheet.querySelector("#pg-next").disabled = current === total;
+        need(current); need(current + 1); need(current - 1);
+      }
 
-        function show(n) {
-          current = Math.max(1, Math.min(total, n));
-          counter.textContent = current + " / " + total;
-          sheet.querySelector("#pg-prev").disabled = current === 1;
-          sheet.querySelector("#pg-next").disabled = current === total;
-          draw(current); draw(current + 1); draw(current - 1);
-        }
+      function go(n) {
+        n = Math.max(1, Math.min(total, n));
+        pages.scrollTo({ left: slots[n - 1].offsetLeft, behavior: "smooth" });
+      }
 
-        function go(n) {
-          n = Math.max(1, Math.min(total, n));
-          pages.scrollTo({ left: slots[n - 1].offsetLeft, behavior: "smooth" });
-        }
+      var watcher = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) show(+en.target.getAttribute("data-n"));
+        });
+      }, { root: pages, threshold: 0.6 });
+      slots.forEach(function (s) { watcher.observe(s); });
 
-        var watcher = new IntersectionObserver(function (entries) {
-          entries.forEach(function (en) {
-            if (en.isIntersecting) show(+en.target.getAttribute("data-n"));
-          });
-        }, { root: pages, threshold: 0.6 });
-        slots.forEach(function (s) { watcher.observe(s); });
+      sheet.querySelector("#pg-prev").onclick = function () { go(current - 1); };
+      sheet.querySelector("#pg-next").onclick = function () { go(current + 1); };
+      pages.onkeydown = function (e) {
+        if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); go(current - 1); }
+      };
+      show(1);
+      pages.focus({ preventScroll: true });
+    }
 
-        sheet.querySelector("#pg-prev").onclick = function () { go(current - 1); };
-        sheet.querySelector("#pg-next").onclick = function () { go(current + 1); };
-        pages.onkeydown = function (e) {
-          if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
-          if (e.key === "ArrowLeft") { e.preventDefault(); go(current - 1); }
-        };
-        show(1);
-        pages.focus({ preventScroll: true });
-      });
-    }).catch(function () {
+    function failedToOpen() {
       if (closed) return;
       pages.innerHTML = '<p class="sheet-note">Couldn\'t open the guide here. <a href="' + url + '" target="_blank" rel="noopener">Open the PDF</a> instead.</p>';
       sheetFoot.hidden = true;
+    }
+
+    function openWithPdfJs() {
+      loadPdfJs().then(function (pdfjs) {
+        if (closed) return;
+        task = pdfjs.getDocument(url);
+        return task.promise.then(function (pdf) {
+          if (closed) return;
+          pager(pdf.numPages, function (slot, n, failed) {
+            pdf.getPage(n).then(function (page) {
+              if (closed) return;
+              var base = page.getViewport({ scale: 1 });
+              var fit = Math.min((slot.clientWidth - 8) / base.width, (slot.clientHeight - 8) / base.height);
+              var ratio = Math.min(window.devicePixelRatio || 1, 2);
+              var viewport = page.getViewport({ scale: Math.max(fit, 0.2) * ratio });
+              var canvas = document.createElement("canvas");
+              canvas.width = Math.floor(viewport.width);
+              canvas.height = Math.floor(viewport.height);
+              canvas.style.width = Math.floor(viewport.width / ratio) + "px";
+              canvas.style.height = Math.floor(viewport.height / ratio) + "px";
+              canvas.setAttribute("role", "img");
+              canvas.setAttribute("aria-label", "Page " + n + " of " + pdf.numPages);
+              return page.render({ canvasContext: canvas.getContext("2d"), viewport: viewport }).promise.then(function () {
+                if (closed) return;
+                slot.innerHTML = "";
+                slot.appendChild(canvas);
+              });
+            }).catch(failed);
+          });
+        });
+      }).catch(failedToOpen);
+    }
+
+    loadPageIndex().then(function (index) {
+      if (closed) return;
+      var info = index[slug];
+      if (!info || !info.n) { openWithPdfJs(); return; }
+      // Size each page to fit its slot, whatever the screen shape.
+      function fit(img) {
+        var slot = img.parentNode || pages;
+        var w = Math.min(slot.clientWidth - 8, (slot.clientHeight - 8) * info.w / info.h);
+        img.style.width = Math.max(120, Math.floor(w)) + "px";
+        img.style.height = "auto";
+      }
+      function fitAll() { pages.querySelectorAll("img").forEach(fit); }
+      window.addEventListener("resize", fitAll);
+      var closeReader = onSheetClose;
+      onSheetClose = function () { window.removeEventListener("resize", fitAll); closeReader(); };
+
+      pager(info.n, function (slot, n, failed) {
+        var img = new Image();
+        img.alt = "Page " + n + " of " + info.n;
+        img.decoding = "async";
+        img.onload = function () {
+          if (closed) return;
+          slot.innerHTML = "";
+          slot.appendChild(img);
+          fit(img);
+        };
+        img.onerror = failed;
+        img.src = pageImage(slug, info, n);
+      });
     });
   }
 
@@ -423,9 +484,17 @@
     if (dl) countDownload(dl.getAttribute("data-download"));
   }
 
+  function warm(e) {
+    var tool = e.target.closest && e.target.closest('.tool[data-act="read"]');
+    var g = tool && site.findGuide(tool.getAttribute("data-word"));
+    if (g) warmReader(g);
+  }
+
   function start() {
     site = window.NourSite;
     list.addEventListener("click", clicks);
+    list.addEventListener("pointerover", warm);
+    list.addEventListener("touchstart", warm, { passive: true });
     sheet.addEventListener("click", function (e) {
       var dl = e.target.closest("[data-download]");
       if (dl) countDownload(dl.getAttribute("data-download"));
