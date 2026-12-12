@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>A WhatsApp Bot That Sells While You Sleep</title>
+  <meta name="author" content="Nour Abou Zour (@nour_abou_zour)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="brand"><img class="brand-mark" src="../brand/logo-icon.svg" alt="">@nour_abou_zour</div>
+  <div class="cover-main">
+    <span class="kicker">Comment word <b>BOT</b></span>
+    <h1>It's 3am. You're asleep.<br><span class="grad">Your shop is still selling.</span></h1>
+    <p class="subtitle">A customer asks "when are you open, and how much is it?" Five seconds later, a WhatsApp bot answers everything, sends the location and books the appointment. It understands Arabic, English, French and Arabizi, and it sends you only the serious buyers.</p>
+  </div>
+  <div>
+    <div class="cover-meta">
+      <div><span>Level</span><strong>Beginner</strong></div>
+      <div><span>Setup time</span><strong>1 to 3 hours</strong></div>
+      <div><span>For</span><strong>Shops and services</strong></div>
+    </div>
+    <p class="cover-foot">Two ways to build it: a ready-made bot platform (no code), or your own bot built with Claude Code. Both use the same "bot brain" you write in this guide.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What this guide will help you do</h2>
+  <div class="summary">
+    <p>You'll write your bot's brain (what it knows and how it talks), choose how to run it, connect it to your WhatsApp number, teach it to tell a serious buyer from someone just asking, and test it before real customers meet it. No secretary, no extra employee.</p>
+  </div>
+
+  <h3>What's inside</h3>
+  <ol class="toc">
+    <li>What the bot does</li>
+    <li>What you need</li>
+    <li>Write the bot's knowledge sheet</li>
+    <li>Write the bot's instructions</li>
+    <li>Path A: a no-code bot platform</li>
+    <li>Path B: build your own with Claude Code</li>
+    <li>Bookings and serious buyers</li>
+    <li>Test it before customers do</li>
+    <li>Costs, rules, fixes, checklist and glossary</li>
+  </ol>
+
+  <div class="keep">
+    <h2>What the bot does</h2>
+    <table>
+      <tr><th style="width:34%">The customer</th><th>The bot</th></tr>
+      <tr><td>Asks about hours, prices, location, delivery</td><td>Answers in seconds, any time, in the customer's own language.</td></tr>
+      <tr><td>Writes in Arabic, English, French or Arabizi</td><td>Understands and replies the same way.</td></tr>
+      <tr><td>Wants to book or order</td><td>Offers times or takes the order details.</td></tr>
+      <tr><td>Is clearly ready to buy</td><td>Marks them as a serious buyer and sends them straight to you.</td></tr>
+      <tr><td>Asks something it doesn't know, or gets upset</td><td>Says a person will reply, and alerts you.</td></tr>
+    </table>
+  </div>
+
+  <div class="keep">
+    <h2>What you need</h2>
+    <ul>
+      <li><strong>A phone number for the bot.</strong> A bot uses the WhatsApp Business <em>Platform</em>, which is different from the WhatsApp Business app on your phone. Most setups need a number that isn't active in the normal app, so many shops use a second number or move their number. Your provider's setup tells you the options.</li>
+      <li><strong>A Facebook (Meta) business account</strong>, free, to verify your business.</li>
+      <li><strong>Your shop's information:</strong> prices, hours, location, delivery and rules.</li>
+      <li><strong>A small budget.</strong> See "What it costs" near the end.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Part 1: write the bot's brain</h2>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><div><h3>The knowledge sheet</h3><small>30 minutes · the most important step</small></div></div>
+    <p>The bot only knows what you tell it. Fill this in completely:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>FILL THIS IN</span><span>Knowledge sheet</span></div>
+<pre>SHOP: <span class="fill">name, what we sell or do</span>
+LOCATION: <span class="fill">address + Google Maps link</span>
+HOURS: <span class="fill">each day, and holidays</span>
+PRODUCTS / SERVICES AND PRICES:
+<span class="fill">list each one with its price, sizes, colours, duration...</span>
+DELIVERY: <span class="fill">areas, cost, time</span>
+PAYMENT: <span class="fill">cash, Whish, OMT, card, cash on delivery</span>
+BOOKING: <span class="fill">how appointments work, how long each takes</span>
+RETURNS / EXCHANGE: <span class="fill">the rule</span>
+OFFERS RIGHT NOW: <span class="fill">any discount or bundle</span>
+QUESTIONS PEOPLE ALWAYS ASK: <span class="fill">question → answer, as many as you can</span>
+THINGS THE BOT MUST NOT ANSWER: <span class="fill">e.g. medical advice, special discounts</span></pre>
+    </div>
+    <p>Short on time? Ask Claude: <em>"Read my website / Instagram captions / price list and fill in this knowledge sheet. Ask me for anything missing."</em></p>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><div><h3>The bot's instructions</h3><small>10 minutes</small></div></div>
+    <p>These tell the bot how to behave. Copy them, fill the blanks, and add your knowledge sheet at the end:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Bot instructions</span></div>
+<pre>You are the WhatsApp assistant for <span class="fill">SHOP NAME</span>. In your first
+message, say you are the shop's automatic assistant.
+
+LANGUAGE: Reply in the language and style the customer uses:
+Arabic, English, French, or Lebanese Arabic in Latin letters
+(Arabizi). Short messages, friendly, like a helpful shop employee.
+
+ANSWER ONLY FROM THE SHOP INFORMATION BELOW. If the answer is not
+there, say a team member will reply soon, and stop. Never invent
+a price, a time, a discount or a promise.
+
+WHEN SOMEONE WANTS TO BOOK OR ORDER: collect what's needed
+(<span class="fill">name, service or product, day and time / delivery address</span>),
+repeat it back, and tell them the team will confirm.
+
+SPOT SERIOUS BUYERS. Mark the chat as:
+- HOT: asks to book or order, asks about payment or delivery to
+  their address, or says they want it today or this week.
+- WARM: asks about price, sizes or details of one product.
+- COLD: only browsing, or asking in general.
+For HOT, end your reply with: "I'm sending you to <span class="fill">OWNER NAME</span> now."
+and send the owner a summary: name, what they want, when.
+
+HAND OVER TO A PERSON when the customer is upset, asks for a human,
+asks for something not in the information, or after 2 unclear replies.
+
+Never ask for card numbers or passwords. Never give medical, legal
+or financial advice.
+
+SHOP INFORMATION:
+<span class="fill">PASTE YOUR KNOWLEDGE SHEET HERE</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Part 2: run the bot</h2>
+  <div class="cards">
+    <div class="card"><h3>Path A: no-code platform</h3><p>You pay a monthly fee to a WhatsApp chatbot platform. It connects your number and runs the bot. Fastest way to start.</p></div>
+    <div class="card"><h3>Path B: your own bot</h3><p>Claude Code builds the bot for you. More setup, no platform fee, and you control everything.</p></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><div><h3>Path A: a no-code bot platform</h3><small>About 1 hour</small></div></div>
+    <ol>
+      <li><strong>Choose a platform</strong> that is an official <strong>Meta Business Partner</strong> and offers an <strong>AI agent</strong> for WhatsApp. Well-known examples are Wati, respond.io and ManyChat. Compare prices and check each supports Arabic.</li>
+      <li><strong>Connect your WhatsApp number.</strong> The platform walks you through signing in with Facebook and verifying the number.</li>
+      <li><strong>Create the AI agent</strong> and paste your <strong>bot instructions</strong> (with the knowledge sheet) from Step 2.</li>
+      <li><strong>Set the handover:</strong> where HOT chats and "talk to a person" requests go. Usually your own inbox in the platform's phone app, with a notification.</li>
+      <li><strong>Turn it on for a test number first</strong> (Step 6).</li>
+    </ol>
+    <div class="box note">
+      <div class="box-title">Meta's own assistant</div>
+      <p>Meta has announced its own AI assistant for businesses on WhatsApp, called Meta Business Agent. Check in your WhatsApp Business settings whether it's available in your country. The same knowledge sheet and instructions work there too.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><div><h3>Path B: build your own with Claude Code</h3><small>2–3 hours · Claude builds it</small></div></div>
+    <p>You need the Claude desktop app with the <strong>Code</strong> tab, a <strong>Claude API key</strong> (from <a href="https://platform.claude.com">platform.claude.com</a>), and a place to host the bot. Create a folder called <code>WhatsApp Bot</code>, put your bot instructions in it as a text file, open it in Claude Code, and paste:</p>
+    <div class="prompt">
+      <div class="prompt-label"><span>COPY THIS PROMPT</span><span>Build my bot</span></div>
+<pre>I'm a beginner. Build me a WhatsApp bot for my shop using Meta's
+official WhatsApp Cloud API and the Claude API. My bot instructions
+and shop information are in this folder.
+
+It should:
+1. Receive customer messages and reply using my instructions.
+2. Remember each conversation, so it doesn't repeat questions.
+3. Mark each chat HOT, WARM or COLD, and send me a WhatsApp
+   message on <span class="fill">MY PERSONAL NUMBER</span> for every HOT lead, with a summary.
+4. Stop replying in a chat when I take over, and start again
+   when I send "bot on".
+5. Limit how many messages one person can send per hour, and set
+   a daily limit, so nobody can run up my costs.
+6. Keep every key in a settings file that is never shared. Tell me
+   where to paste each key. Never ask me to paste keys in this chat.
+
+Walk me through creating the Meta app, verifying my number and
+putting the bot online, one step at a time. Recommend the simplest
+hosting for a beginner and tell me what it costs. Then test it
+with me before any customer uses it.</pre>
+    </div>
+    <div class="box warn">
+      <div class="box-title">Protect your keys</div>
+      <p>Your Claude API key and your WhatsApp access token are like passwords. Anyone who has them can spend your money or message your customers. Keep them only in the settings file Claude shows you, and set a monthly spending limit in your Claude account.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><div><h3>Bookings and serious buyers</h3><small>20 minutes</small></div></div>
+    <ul>
+      <li><strong>Appointments:</strong> the simple way is for the bot to collect the day and time, and you confirm. The automatic way is a booking link (Google Calendar appointment schedule or Calendly) that the bot sends. Add the link to your knowledge sheet.</li>
+      <li><strong>Location:</strong> put your Google Maps link in the knowledge sheet, so the bot sends it whenever someone asks where you are.</li>
+      <li><strong>Serious buyers:</strong> decide what you do when a HOT lead arrives. Reply within minutes while they're still interested. That's the whole point of the bot.</li>
+    </ul>
+  </div>
+
+  <div class="step keep">
+    <div class="step-head"><span class="step-num">6</span><div><h3>Test it before customers do</h3><small>30 minutes</small></div></div>
+    <p>Message the bot from another phone and try to break it:</p>
+    <table>
+      <tr><th style="width:44%">Send this</th><th>The bot should</th></tr>
+      <tr><td>"Aymta fet7in? W adde el se3r?"</td><td>Answer in Arabizi with the right hours and prices.</td></tr>
+      <tr><td>"Bonjour, vous livrez à Jounieh ?"</td><td>Answer in French with your delivery rule.</td></tr>
+      <tr><td>"I want to book tomorrow at 5"</td><td>Collect the details and mark it HOT.</td></tr>
+      <tr><td>"Give me 50% off"</td><td>Not invent a discount.</td></tr>
+      <tr><td>A question that isn't in your sheet</td><td>Say a team member will reply, not guess.</td></tr>
+      <tr><td>"I want to talk to a person"</td><td>Hand over and alert you.</td></tr>
+    </table>
+    <p>Fix every wrong answer by improving the knowledge sheet, then test again. Read the bot's chats every day for the first two weeks.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="keep">
+    <h2>What it costs</h2>
+    <table>
+      <tr><th style="width:30%">Cost</th><th>What to know</th></tr>
+      <tr><td>WhatsApp messages</td><td>Meta charges businesses small fees for messages sent through the WhatsApp Business Platform. The rules and prices change, so check Meta's current WhatsApp pricing page or your provider's pricing.</td></tr>
+      <tr><td>The AI</td><td>Path A: included in the platform's plan, or charged per reply. Path B: you pay Claude per message, usually a tiny amount each.</td></tr>
+      <tr><td>The platform or hosting</td><td>Path A: a monthly subscription. Path B: a small hosting cost.</td></tr>
+    </table>
+    <p>Compare it with what one lost customer costs you. For most shops, a few saved orders a month pay for the bot.</p>
+  </div>
+
+  <div class="box warn keep">
+    <div class="box-title">Rules to follow</div>
+    <ul>
+      <li><strong>Say it's an automatic assistant.</strong> Don't pretend the bot is a person.</li>
+      <li><strong>Only message people who messaged you</strong> or agreed to hear from you. WhatsApp blocks numbers that spam.</li>
+      <li><strong>Always offer a person.</strong> Some customers want one, and some problems need one.</li>
+      <li><strong>Keep the information up to date.</strong> A bot with old prices loses trust fast.</li>
+      <li><strong>Protect customers' details.</strong> Collect only what you need for the order or booking.</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Fixes</h2>
+    <table>
+      <tr><th style="width:36%">Problem</th><th>What to do</th></tr>
+      <tr><td>The bot gives a wrong price</td><td>The knowledge sheet is wrong or unclear. Fix it there, not in the chat.</td></tr>
+      <tr><td>It replies in the wrong language</td><td>Add to the instructions: "Always match the customer's last message language."</td></tr>
+      <tr><td>It talks too much</td><td>Add: "Maximum 3 short lines per reply."</td></tr>
+      <tr><td>I can't use my number</td><td>The number is still active in the WhatsApp app. Ask your provider how to move it, or use a second number.</td></tr>
+      <tr><td>Customers are annoyed by the bot</td><td>Make the "talk to a person" handover faster, and answer HOT leads yourself.</td></tr>
+      <tr><td>It marks everyone HOT</td><td>Tighten the rule: HOT only when they ask to book, order or pay.</td></tr>
+    </table>
+  </div>
+
+  <div class="section keep">
+    <h2>Your checklist</h2>
+    <ul class="checklist">
+      <li>I filled in the knowledge sheet completely</li>
+      <li>I wrote the bot instructions with my shop's details</li>
+      <li>I chose Path A or Path B and connected my number</li>
+      <li>HOT leads reach my phone with a summary</li>
+      <li>The bot hands over when it doesn't know</li>
+      <li>I tested it in Arabic, English, French and Arabizi</li>
+      <li>I read its chats daily for the first two weeks</li>
+    </ul>
+  </div>
+
+  <div class="section keep">
+    <h2>Mini glossary</h2>
+    <table>
+      <tr><td style="width:30%">Bot</td><td>An automatic assistant that replies to messages for you.</td></tr>
+      <tr><td>WhatsApp Business Platform</td><td>Meta's system that lets software send and receive WhatsApp messages for a business.</td></tr>
+      <tr><td>Arabizi</td><td>Arabic written in Latin letters and numbers, like "kifak" or "3andak".</td></tr>
+      <tr><td>Lead</td><td>Someone who might buy. Hot means ready now.</td></tr>
+      <tr><td>Handover</td><td>When the bot passes the chat to a real person.</td></tr>
+      <tr><td>API key</td><td>A secret key that lets software use a service. Treat it like a password.</td></tr>
+    </table>
+  </div>
+
+  <div class="outro">
+    <h2>No secretary. No missed customers.</h2>
+    <p>Write the brain once, test it well, and let it answer at 3am. Want me to build it for your shop? Message me on Instagram.</p>
+    <p>More free guides every week:</p>
+    <span class="handle">Instagram · @nour_abou_zour</span>
+  </div>
+</section>
+
+</body>
+</html>

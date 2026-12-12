@@ -1,0 +1,207 @@
+@nour_abou_zour
+
+Comment word SHOP
+
+# 3 mistakes costing
+your shop money
+
+If your shop still has no website, you're handing your customers to the shop next door. This guide fixes the three most expensive mistakes shop owners make, and shows you how to open your online shop in minutes with Shopleb, with no programmer.
+
+Level Complete beginner
+
+Time About 30 min
+
+Start Free
+
+Shopleb is the store builder I made for shop owners: shopleb.com. You need a phone or computer, your logo, and photos of your products.
+
+## What this guide will help you do
+
+You'll see the three mistakes and what each one costs, open your own online shop on Shopleb in about five minutes, add your products with good photos and descriptions, and put the link everywhere your customers already are. After that, nobody has to wait for you to answer "how much?"
+
+### What's inside
+
+- The 3 mistakes
+- What you need
+- Open your shop on Shopleb
+- Add products that sell
+- Get paid and deliver
+- Put your link everywhere
+- Fix the other two mistakes
+- Which plan to choose
+- Fixes, checklist and glossary
+
+## The 3 mistakes
+
+| Mistake | What happens | The fix
+| 1. Answering DMs by hand  | A customer asks, you reply two hours later, and they've bought somewhere else. | Instant replies and a bot (Step 6).
+| 2. No website  | Every customer has to ask "how much?", "what sizes?", "do you deliver?" and gets bored waiting. | An online shop with prices, sizes and delivery (Steps 1–5).
+| 3. "AI is only for big companies"  | You do everything by hand while others let AI do it. | Today a corner shop in Achrafieh can do what a big brand does (Step 7).
+
+## What you need
+
+- Your shop's name  and your logo  (a photo of your sign works to start).
+- One product to begin:  a photo, the price and one sentence. You add the rest later.
+- How you get paid:  Shopleb stores take Whish  or cash on delivery .
+- An email address  to create your account.
+
+## Open your shop on Shopleb
+
+Shopleb  is a simple store builder made for shopkeepers. You add your products, pick your look, and you're selling. Every store runs on the same carefully built design, which you make yours with your logo, colour and fonts.
+
+1
+
+### Create your account
+
+1 minute
+
+- Go to shopleb.com and tap Start your store free . No card needed.
+- On the Open your shop  page, enter Your name , Email  and a Password .
+- Tap Create account .
+
+2
+
+### Follow the 4 setup steps
+
+About 5 minutes
+
+| Step | What you do
+| Name your store  | Type your shop's name. You get an address like shopleb.com/s/yourshop, checked live so you know it's free.
+| Make it yours  | Add your logo, pick your brand colour, and choose one of five font pairings. The preview updates as you click.
+| Add a product  | One photo, a price and a sentence. That's enough to open.
+| Open for business  | Your store is live. Share the link, take orders, get paid.
+
+Pick a short, clear address
+
+Use your shop's name the way people say it, with no numbers or symbols. You'll put this link in your Instagram bio and say it out loud to customers.
+
+3
+
+### Add products that sell
+
+20 minutes
+
+In your dashboard, open Products  and add the rest. For each one:
+
+- Photos:  by a window, plain background, 2–4 angles. You can drag photos to reorder them.
+- Variants:  add sizes and colours as variants, each with its own stock and price.
+- Description:  let Claude write it from your notes:
+
+COPY THIS PROMPT Product descriptions
+
+```
+Write a product title and a short description for my online shop.
+Product: WHAT IT IS. Details: material, sizes, colours, what's included.
+Who buys it: YOUR CUSTOMERS. Price: PRICE.
+Title under 8 words. Description: 2 sentences about why they'll
+love it, then 4 bullet points with the facts. Write it in
+English / Arabic, simple words, only true claims.
+```
+
+Want better product photos or an ad without a studio? See my E3LEN  guide.
+
+4
+
+### Get paid and deliver
+
+5 minutes
+
+- Payment:  customers pay you by Whish  or cash on delivery . The money goes straight to you. Shopleb never holds it.
+- Orders:  orders, customers and messages arrive in one inbox in your dashboard. The home screen shows today's sales and what to fulfil next.
+- Delivery:  write your delivery areas, cost and time clearly in your store, so nobody has to ask.
+
+Place one test order yourself from your phone, so you see exactly what your customer sees.
+
+5
+
+### Put your link everywhere
+
+10 minutes
+
+- Instagram bio  and TikTok bio .
+- WhatsApp Business:  in your profile, your greeting message and your quick replies.
+- Google Business Profile  as your website.
+- A QR code  on your counter, your bags and your shop window.
+
+COPY THIS PROMPT Tell your customers
+
+```
+Write an Instagram post and a WhatsApp broadcast message announcing
+that my shop NAME now has an online store at shopleb.com/s/yourshop.
+Say they can see all prices and sizes and order any time.
+Short, friendly, in Lebanese Arabic / English.
+```
+
+## Fix the other two mistakes
+
+6
+
+### Stop answering every DM by hand
+
+20 minutes
+
+Now that you have a store link, most answers become one tap:
+
+COPY THIS PROMPT Instant replies
+
+```
+Write WhatsApp Business quick replies for my shop, each ending with
+my store link shopleb.com/s/yourshop: price questions, sizes and
+colours, delivery, opening hours and location, and "how do I order?".
+Also write a greeting message and an away message.
+Short and friendly, in Lebanese Arabic / English.
+```
+
+Save them in WhatsApp Business under Business tools . Want replies in 5 seconds, even at 3am? My BOT  guide sets up a WhatsApp bot.
+
+7
+
+### Use AI like the big brands do
+
+1 hour a day
+
+A big brand has a team for replies, content, ads and analysis. You have AI. My SHOPAI  guide gives you a one-hour-a-day plan: faster replies in week 1, more sales per customer in week 2, getting found in week 3, and a bot in week 4.
+
+## Which plan to choose
+
+| Plan | Price | What you get
+| Stall  | $0 a month | Full storefront and checkout, up to 5 products, your shopleb.com/s/yourshop address, and orders, customers and messages.
+| Shopfront  | $12 a month, billed yearly | Everything in Stall, plus unlimited products, your own domain, discount codes, sales, email marketing and abandoned cart, upsell and cross-sell.
+| Arcade  | $24 a month, billed yearly | Everything in Shopfront, plus multiple storefronts, staff accounts, analytics with AI sales advice, AI product descriptions and SEO, and wholesale pricing.
+
+Start on Stall  for free. Move up when you have more than 5 products or want your own domain. There are no per-sale fees. Prices can change, so check shopleb.com/pricing.
+
+## Fixes
+
+| Problem | What to do
+| The address I want is taken | Add your area or what you sell: yourshop-jounieh, yourshop-shoes.
+| My photos look dark | Retake them by a window in daylight, with a plain background.
+| I have more than 5 products | Start with your 5 best sellers on the free plan, or upgrade to Shopfront.
+| Nobody visits my store | The link has to be where your customers are: bio, WhatsApp replies, Google, and a QR code in the shop.
+| I need help | Use the Contact page on shopleb.com. A real person replies.
+
+## Your checklist
+
+- I created my Shopleb account
+- My store has my name, logo and colour
+- My best products are added with photos, prices and variants
+- Delivery and payment are clearly written
+- I placed a test order from my phone
+- My link is in my Instagram bio, WhatsApp and Google profile
+- My quick replies send the store link
+
+## Mini glossary
+
+| Online store | A website where customers see your products and prices, and order by themselves.
+| Storefront | The part of your store that customers see.
+| Dashboard | Your private page for managing products, orders and customers.
+| Variant | A version of a product, like a size or a colour.
+| Cash on delivery | The customer pays when the order arrives.
+| Custom domain | Your own address, like yourshop.com.
+
+## Put up your shop.
+
+Five minutes on shopleb.com, and your customers never have to ask "how much?" again.
+
+More free guides every week:
+Instagram · @nour_abou_zour

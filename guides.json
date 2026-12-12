@@ -9,6 +9,42 @@
   },
   "guides": [
     {
+      "active": false,
+      "word": "SHOPAI",
+      "title": "One hour a day: the AI plan for your shop",
+      "description": "Two shops on the same street, one uses AI. A 4-week, one-hour-a-day plan for any local shop: reply faster on WhatsApp, sell more to each customer, get found online, then let a bot run it. Ready prompts included.",
+      "pdf": "shopai.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "BOT",
+      "title": "A WhatsApp bot that sells while you sleep",
+      "description": "Set up a WhatsApp bot that answers in seconds in Arabic, English, French and Arabizi, books appointments, and sends you only the serious buyers. Includes the bot's knowledge sheet, its full instructions, and two ways to build it.",
+      "pdf": "bot.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "E3LEN",
+      "title": "Make a product ad with no camera crew",
+      "description": "No camera, no studio, no model. Take one phone photo of your product, describe the scene you want, and let AI turn it into a video ad. The 3 steps, the prompt formulas and scene ideas for every kind of shop.",
+      "pdf": "e3len.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
+      "active": false,
+      "word": "SHOP",
+      "title": "3 mistakes costing your shop money, and a website in minutes",
+      "description": "Answering DMs by hand, having no website, and thinking AI is only for big companies. Fix all three, and open your online shop in about five minutes with Shopleb, with no programmer.",
+      "pdf": "shop.pdf",
+      "video": "",
+      "date": ""
+    },
+    {
       "active": true,
       "word": "LLMS",
       "title": "Is ChatGPT sending your customers to your competitor?",

@@ -1,0 +1,265 @@
+@nour_abou_zour
+
+Comment word BOT
+
+# It's 3am. You're asleep.
+Your shop is still selling.
+
+A customer asks "when are you open, and how much is it?" Five seconds later, a WhatsApp bot answers everything, sends the location and books the appointment. It understands Arabic, English, French and Arabizi, and it sends you only the serious buyers.
+
+Level Beginner
+
+Setup time 1 to 3 hours
+
+For Shops and services
+
+Two ways to build it: a ready-made bot platform (no code), or your own bot built with Claude Code. Both use the same "bot brain" you write in this guide.
+
+## What this guide will help you do
+
+You'll write your bot's brain (what it knows and how it talks), choose how to run it, connect it to your WhatsApp number, teach it to tell a serious buyer from someone just asking, and test it before real customers meet it. No secretary, no extra employee.
+
+### What's inside
+
+- What the bot does
+- What you need
+- Write the bot's knowledge sheet
+- Write the bot's instructions
+- Path A: a no-code bot platform
+- Path B: build your own with Claude Code
+- Bookings and serious buyers
+- Test it before customers do
+- Costs, rules, fixes, checklist and glossary
+
+## What the bot does
+
+| The customer | The bot
+| Asks about hours, prices, location, delivery | Answers in seconds, any time, in the customer's own language.
+| Writes in Arabic, English, French or Arabizi | Understands and replies the same way.
+| Wants to book or order | Offers times or takes the order details.
+| Is clearly ready to buy | Marks them as a serious buyer and sends them straight to you.
+| Asks something it doesn't know, or gets upset | Says a person will reply, and alerts you.
+
+## What you need
+
+- A phone number for the bot.  A bot uses the WhatsApp Business Platform, which is different from the WhatsApp Business app on your phone. Most setups need a number that isn't active in the normal app, so many shops use a second number or move their number. Your provider's setup tells you the options.
+- A Facebook (Meta) business account , free, to verify your business.
+- Your shop's information:  prices, hours, location, delivery and rules.
+- A small budget.  See "What it costs" near the end.
+
+## Part 1: write the bot's brain
+
+1
+
+### The knowledge sheet
+
+30 minutes · the most important step
+
+The bot only knows what you tell it. Fill this in completely:
+
+FILL THIS IN Knowledge sheet
+
+```
+SHOP: name, what we sell or do
+LOCATION: address + Google Maps link
+HOURS: each day, and holidays
+PRODUCTS / SERVICES AND PRICES:
+list each one with its price, sizes, colours, duration...
+DELIVERY: areas, cost, time
+PAYMENT: cash, Whish, OMT, card, cash on delivery
+BOOKING: how appointments work, how long each takes
+RETURNS / EXCHANGE: the rule
+OFFERS RIGHT NOW: any discount or bundle
+QUESTIONS PEOPLE ALWAYS ASK: question → answer, as many as you can
+THINGS THE BOT MUST NOT ANSWER: e.g. medical advice, special discounts
+```
+
+Short on time? Ask Claude: "Read my website / Instagram captions / price list and fill in this knowledge sheet. Ask me for anything missing."
+
+2
+
+### The bot's instructions
+
+10 minutes
+
+These tell the bot how to behave. Copy them, fill the blanks, and add your knowledge sheet at the end:
+
+COPY THIS PROMPT Bot instructions
+
+```
+You are the WhatsApp assistant for SHOP NAME. In your first
+message, say you are the shop's automatic assistant.
+
+LANGUAGE: Reply in the language and style the customer uses:
+Arabic, English, French, or Lebanese Arabic in Latin letters
+(Arabizi). Short messages, friendly, like a helpful shop employee.
+
+ANSWER ONLY FROM THE SHOP INFORMATION BELOW. If the answer is not
+there, say a team member will reply soon, and stop. Never invent
+a price, a time, a discount or a promise.
+
+WHEN SOMEONE WANTS TO BOOK OR ORDER: collect what's needed
+(name, service or product, day and time / delivery address),
+repeat it back, and tell them the team will confirm.
+
+SPOT SERIOUS BUYERS. Mark the chat as:
+- HOT: asks to book or order, asks about payment or delivery to
+their address, or says they want it today or this week.
+- WARM: asks about price, sizes or details of one product.
+- COLD: only browsing, or asking in general.
+For HOT, end your reply with: "I'm sending you to OWNER NAME now."
+and send the owner a summary: name, what they want, when.
+
+HAND OVER TO A PERSON when the customer is upset, asks for a human,
+asks for something not in the information, or after 2 unclear replies.
+
+Never ask for card numbers or passwords. Never give medical, legal
+or financial advice.
+
+SHOP INFORMATION:
+PASTE YOUR KNOWLEDGE SHEET HERE
+```
+
+## Part 2: run the bot
+
+### Path A: no-code platform
+
+You pay a monthly fee to a WhatsApp chatbot platform. It connects your number and runs the bot. Fastest way to start.
+
+### Path B: your own bot
+
+Claude Code builds the bot for you. More setup, no platform fee, and you control everything.
+
+3
+
+### Path A: a no-code bot platform
+
+About 1 hour
+
+- Choose a platform  that is an official Meta Business Partner  and offers an AI agent  for WhatsApp. Well-known examples are Wati, respond.io and ManyChat. Compare prices and check each supports Arabic.
+- Connect your WhatsApp number.  The platform walks you through signing in with Facebook and verifying the number.
+- Create the AI agent  and paste your bot instructions  (with the knowledge sheet) from Step 2.
+- Set the handover:  where HOT chats and "talk to a person" requests go. Usually your own inbox in the platform's phone app, with a notification.
+- Turn it on for a test number first  (Step 6).
+
+Meta's own assistant
+
+Meta has announced its own AI assistant for businesses on WhatsApp, called Meta Business Agent. Check in your WhatsApp Business settings whether it's available in your country. The same knowledge sheet and instructions work there too.
+
+4
+
+### Path B: build your own with Claude Code
+
+2–3 hours · Claude builds it
+
+You need the Claude desktop app with the Code  tab, a Claude API key  (from platform.claude.com), and a place to host the bot. Create a folder called WhatsApp Bot, put your bot instructions in it as a text file, open it in Claude Code, and paste:
+
+COPY THIS PROMPT Build my bot
+
+```
+I'm a beginner. Build me a WhatsApp bot for my shop using Meta's
+official WhatsApp Cloud API and the Claude API. My bot instructions
+and shop information are in this folder.
+
+It should:
+1. Receive customer messages and reply using my instructions.
+2. Remember each conversation, so it doesn't repeat questions.
+3. Mark each chat HOT, WARM or COLD, and send me a WhatsApp
+message on MY PERSONAL NUMBER for every HOT lead, with a summary.
+4. Stop replying in a chat when I take over, and start again
+when I send "bot on".
+5. Limit how many messages one person can send per hour, and set
+a daily limit, so nobody can run up my costs.
+6. Keep every key in a settings file that is never shared. Tell me
+where to paste each key. Never ask me to paste keys in this chat.
+
+Walk me through creating the Meta app, verifying my number and
+putting the bot online, one step at a time. Recommend the simplest
+hosting for a beginner and tell me what it costs. Then test it
+with me before any customer uses it.
+```
+
+Protect your keys
+
+Your Claude API key and your WhatsApp access token are like passwords. Anyone who has them can spend your money or message your customers. Keep them only in the settings file Claude shows you, and set a monthly spending limit in your Claude account.
+
+5
+
+### Bookings and serious buyers
+
+20 minutes
+
+- Appointments:  the simple way is for the bot to collect the day and time, and you confirm. The automatic way is a booking link (Google Calendar appointment schedule or Calendly) that the bot sends. Add the link to your knowledge sheet.
+- Location:  put your Google Maps link in the knowledge sheet, so the bot sends it whenever someone asks where you are.
+- Serious buyers:  decide what you do when a HOT lead arrives. Reply within minutes while they're still interested. That's the whole point of the bot.
+
+6
+
+### Test it before customers do
+
+30 minutes
+
+Message the bot from another phone and try to break it:
+
+| Send this | The bot should
+| "Aymta fet7in? W adde el se3r?" | Answer in Arabizi with the right hours and prices.
+| "Bonjour, vous livrez à Jounieh ?" | Answer in French with your delivery rule.
+| "I want to book tomorrow at 5" | Collect the details and mark it HOT.
+| "Give me 50% off" | Not invent a discount.
+| A question that isn't in your sheet | Say a team member will reply, not guess.
+| "I want to talk to a person" | Hand over and alert you.
+
+Fix every wrong answer by improving the knowledge sheet, then test again. Read the bot's chats every day for the first two weeks.
+
+## What it costs
+
+| Cost | What to know
+| WhatsApp messages | Meta charges businesses small fees for messages sent through the WhatsApp Business Platform. The rules and prices change, so check Meta's current WhatsApp pricing page or your provider's pricing.
+| The AI | Path A: included in the platform's plan, or charged per reply. Path B: you pay Claude per message, usually a tiny amount each.
+| The platform or hosting | Path A: a monthly subscription. Path B: a small hosting cost.
+
+Compare it with what one lost customer costs you. For most shops, a few saved orders a month pay for the bot.
+
+Rules to follow
+
+- Say it's an automatic assistant.  Don't pretend the bot is a person.
+- Only message people who messaged you  or agreed to hear from you. WhatsApp blocks numbers that spam.
+- Always offer a person.  Some customers want one, and some problems need one.
+- Keep the information up to date.  A bot with old prices loses trust fast.
+- Protect customers' details.  Collect only what you need for the order or booking.
+
+## Fixes
+
+| Problem | What to do
+| The bot gives a wrong price | The knowledge sheet is wrong or unclear. Fix it there, not in the chat.
+| It replies in the wrong language | Add to the instructions: "Always match the customer's last message language."
+| It talks too much | Add: "Maximum 3 short lines per reply."
+| I can't use my number | The number is still active in the WhatsApp app. Ask your provider how to move it, or use a second number.
+| Customers are annoyed by the bot | Make the "talk to a person" handover faster, and answer HOT leads yourself.
+| It marks everyone HOT | Tighten the rule: HOT only when they ask to book, order or pay.
+
+## Your checklist
+
+- I filled in the knowledge sheet completely
+- I wrote the bot instructions with my shop's details
+- I chose Path A or Path B and connected my number
+- HOT leads reach my phone with a summary
+- The bot hands over when it doesn't know
+- I tested it in Arabic, English, French and Arabizi
+- I read its chats daily for the first two weeks
+
+## Mini glossary
+
+| Bot | An automatic assistant that replies to messages for you.
+| WhatsApp Business Platform | Meta's system that lets software send and receive WhatsApp messages for a business.
+| Arabizi | Arabic written in Latin letters and numbers, like "kifak" or "3andak".
+| Lead | Someone who might buy. Hot means ready now.
+| Handover | When the bot passes the chat to a real person.
+| API key | A secret key that lets software use a service. Treat it like a password.
+
+## No secretary. No missed customers.
+
+Write the brain once, test it well, and let it answer at 3am. Want me to build it for your shop? Message me on Instagram.
+
+More free guides every week:
+Instagram · @nour_abou_zour

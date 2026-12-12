@@ -1,0 +1,265 @@
+@nour_abou_zour
+
+Comment word SHOPAI
+
+# Two shops. Same street.
+One uses AI.
+
+Two shops, same street. One said "AI isn't for us." The other said "let me try one hour a day." Six months later, one is still answering WhatsApp by hand, and the other has a bot replying 24/7. This is the one-hour-a-day plan the second shop followed.
+
+Level Complete beginner
+
+Time 1 hour a day
+
+For Any local shop
+
+You need a phone, a free Claude account, and WhatsApp Business. No coding. Works for clothes, food, beauty, phones, gifts, services and more.
+
+## What this guide will help you do
+
+You don't need to become a tech person. You need one hour a day, used on the right things. This guide gives you a 4-week plan: teach AI about your shop, stop losing customers to slow replies, sell more to each customer, and get found online. Each week has ready prompts you can copy.
+
+### What's inside
+
+- Where shops lose money without noticing
+- Set up your AI helper (day 1)
+- Week 1: reply faster
+- Week 2: sell more to each customer
+- Week 3: get found and look professional
+- Week 4: let it run without you
+- Months 2 to 6
+- Rules, fixes, checklist and glossary
+
+## Where shops lose money without noticing
+
+| What happens | What it costs you
+| A customer messages at 10pm. You reply the next morning. | They already bought from the shop next door that answered.
+| Every customer asks "how much?", "what sizes?", "do you deliver?" | Hours of your day typing the same answers.
+| A customer buys one thing and leaves. | The second item they would have bought if someone had offered it.
+| Someone searches for your kind of shop in your area. | They find the shops that show up online, not you.
+
+AI fixes these four, one at a time. That's the whole plan.
+
+## Day 1: set up your AI helper
+
+1
+
+### Create your shop's brain
+
+20 minutes · do this once
+
+AI is only useful when it knows your shop. Open claude.ai (free), create a Project  called My Shop, and paste this into its instructions after filling it in:
+
+FILL THIS IN Shop brief
+
+```
+MY SHOP: name, what I sell, where (area, street)
+OPENING HOURS: days and times
+PRICES: my main products and prices, or price ranges
+DELIVERY: areas, cost, how long it takes
+PAYMENT: cash, Whish, OMT, card, cash on delivery
+RETURNS / EXCHANGE: my rule
+MY CUSTOMERS: who they are, what they usually ask
+HOW I TALK: e.g. friendly, Lebanese Arabic and English mixed, short messages
+MY BEST SELLERS: top 5 products
+WHAT I WANT: e.g. more orders, fewer repeated questions, a second branch
+```
+
+Every chat inside this project now knows your shop. You'll use it every day in this plan.
+
+2
+
+### Switch to WhatsApp Business
+
+10 minutes
+
+If you still use normal WhatsApp for the shop, install the free WhatsApp Business  app and move your number to it. Then fill in your business profile : address, hours, a short description and your catalog of products with prices.
+
+## Week 1: reply faster
+
+The shop that answers first usually gets the sale. This week costs nothing.
+
+3
+
+### Write your instant replies
+
+1 hour
+
+COPY THIS PROMPT Quick replies
+
+```
+Using my shop brief, write WhatsApp messages in my voice:
+1. A greeting message for new customers (2 lines).
+2. An away message for when I'm closed, saying when I'll reply.
+3. Quick replies for my 10 most common questions (price, sizes,
+delivery, location, opening hours, payment, exchange...).
+Keep each one short, friendly, and in Lebanese Arabic / English / both.
+```
+
+In WhatsApp Business, open Business tools  and paste them into Greeting message , Away message  and Quick replies . Now you answer a common question with two taps.
+
+4
+
+### Let AI draft the hard replies
+
+10 minutes a day
+
+For a tricky message (a complaint, a bargain hunter, a big order), paste it into your My Shop project:
+
+COPY THIS PROMPT Reply for me
+
+```
+A customer sent this: "PASTE THE MESSAGE"
+Write a short reply in my voice that answers them, stays polite,
+and moves them one step closer to buying.
+```
+
+## Week 2: sell more to each customer
+
+5
+
+### Build your upsell list
+
+1 hour
+
+Upselling  means offering something that goes well with what the customer is already buying. It's how the second shop earned more from the same number of customers.
+
+COPY THIS PROMPT Upsell plan
+
+```
+Here are my products and prices: PASTE OR ATTACH YOUR LIST
+1. For each best seller, suggest 1–2 products that go with it.
+2. Create 3 bundles with a small discount that still keeps my
+profit. My profit margin is about X%.
+3. Write one natural sentence for each, to send right after a
+customer orders ("Most people take this with it...").
+```
+
+Save the sentences as quick replies, and send one after every order.
+
+6
+
+### Bring old customers back
+
+1 hour
+
+COPY THIS PROMPT Win-back messages
+
+```
+Write 3 short WhatsApp messages to customers who bought from me
+before: one for a new arrival, one for a weekend offer, and one
+"we miss you" message. Friendly, not pushy, with a clear way to
+order. Add a line so they can ask me to stop sending offers.
+```
+
+Send them with a WhatsApp broadcast list , only to customers who agreed to hear from you.
+
+## Week 3: get found and look professional
+
+7
+
+### Show up when people search
+
+2 hours this week
+
+- Google Business Profile  (free): add your shop at business.google.com so you appear on Google Maps. Ask Claude: "Write my Google Business description and 10 services, using my shop brief."
+- A website:  so nobody has to ask "how much?" and "do you deliver?". My SHOP  guide shows how to make one in minutes.
+- AI search:  my LLMS  guide helps ChatGPT recommend your shop.
+
+8
+
+### A month of posts in one hour
+
+1 hour
+
+COPY THIS PROMPT Content plan
+
+```
+Plan 12 Instagram posts and stories for my shop for the next 4 weeks:
+product highlights, behind the scenes, customer questions, and
+2 offers. For each: the idea, what to film or photograph with my
+phone, and the caption in my voice with a call to order on WhatsApp.
+```
+
+Want an ad without a camera crew? See my E3LEN  guide.
+
+## Week 4: let it run without you
+
+9
+
+### Put a bot on your WhatsApp
+
+This week
+
+You've written your answers, your prices and your upsell lines. Now a bot can use them to reply 24/7, in Arabic, English, French and Arabizi, and send you only the serious buyers. My BOT  guide shows how to set it up, step by step.
+
+10
+
+### Your new one-hour routine
+
+Every day
+
+| Time | What you do
+| 10 minutes | Check what the bot handled, and reply to the serious buyers it sent you.
+| 20 minutes | Post today's content from your plan.
+| 15 minutes | Send upsell and follow-up messages for yesterday's orders.
+| 15 minutes | Ask Claude one question about your shop: "What should I improve this week?"
+
+### Months 2 to 6
+
+### Month 2
+
+Track your numbers in a simple sheet: messages, orders, average order. Ask Claude what they mean.
+
+### Month 3
+
+Run your first small ad with your best product, sending people to your website or WhatsApp.
+
+### Months 4–5
+
+Add what sells, drop what doesn't. Collect reviews from happy customers.
+
+### Month 6
+
+Your shop now answers, sells and markets while you sleep. That's when a second branch becomes possible.
+
+Keep it honest
+
+- Check what AI writes  before you send it. Prices and delivery times must be true.
+- Only message customers who agreed  to get offers, and let them say stop.
+- Don't promise what AI promised.  This plan helps you answer faster and sell smarter. Results depend on your products, prices and service.
+- Keep customer details private.  Don't paste phone numbers or addresses into AI tools unless you need to.
+
+## Fixes
+
+| Problem | What to do
+| The replies don't sound like me | Paste 5 messages you really sent and say: "Write exactly like this."
+| I don't have one hour | Start with Week 1 only. Quick replies alone save you that hour.
+| Customers don't answer my offers | Send fewer, better ones: new arrivals and real discounts, at most once a week.
+| I'm not good with technology | If you can use WhatsApp, you can do this. Ask Claude to explain any step "like I'm new to this".
+
+## Your checklist
+
+- I created the My Shop project with my shop brief
+- I use WhatsApp Business with a full profile and catalog
+- My greeting, away message and quick replies are set
+- I send an upsell line after every order
+- My shop is on Google Maps
+- I have a website and a month of posts planned
+- A bot answers my WhatsApp when I can't
+
+## Mini glossary
+
+| AI | Software that can read, write and answer like a person, such as Claude or ChatGPT.
+| Bot | An automatic assistant that replies to your customers for you.
+| Upselling | Offering something extra that fits what the customer is already buying.
+| Quick reply | A saved WhatsApp Business message you can send with two taps.
+| Broadcast list | One WhatsApp message sent privately to many customers at once.
+| Google Business Profile | Your free listing on Google Search and Maps.
+
+## Same work. One difference: AI.
+
+Start with one hour today. In six months, be the shop that opened a second branch.
+
+More free guides every week:
+Instagram · @nour_abou_zour

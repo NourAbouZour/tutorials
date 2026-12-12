@@ -37,6 +37,24 @@
    "Be everywhere your customers look."
   ]
  },
+ "bot": {
+  "headings": [
+   "What the bot does",
+   "What you need",
+   "Part 1: write the bot's brain",
+   "The knowledge sheet",
+   "The bot's instructions",
+   "Part 2: run the bot",
+   "Path A: no-code platform",
+   "Path B: your own bot",
+   "Path A: a no-code bot platform",
+   "Path B: build your own with Claude Code",
+   "Bookings and serious buyers",
+   "Test it before customers do",
+   "What it costs",
+   "No secretary. No missed customers."
+  ]
+ },
  "climb": {
   "headings": [
    "Why page 2 is the secret",
@@ -107,6 +125,19 @@
    "Prompt 2: every platform, every country",
    "Launch the winners with a small real test",
    "Stop guessing which ad will work."
+  ]
+ },
+ "e3len": {
+  "headings": [
+   "The 3 steps",
+   "What you need",
+   "Make the ad",
+   "Photograph the product",
+   "Describe the scene",
+   "Make the video",
+   "Finish it as an ad",
+   "Scene ideas for different shops",
+   "No more excuses."
   ]
  },
  "edit": {
@@ -457,6 +488,49 @@
    "Apply the fixes safely",
    "Re-check every month",
    "One skill. Two scores. One fix list."
+  ]
+ },
+ "shop": {
+  "headings": [
+   "The 3 mistakes",
+   "What you need",
+   "Open your shop on Shopleb",
+   "Create your account",
+   "Follow the 4 setup steps",
+   "Add products that sell",
+   "Get paid and deliver",
+   "Put your link everywhere",
+   "Fix the other two mistakes",
+   "Stop answering every DM by hand",
+   "Use AI like the big brands do",
+   "Which plan to choose",
+   "Put up your shop."
+  ]
+ },
+ "shopai": {
+  "headings": [
+   "Where shops lose money without noticing",
+   "Day 1: set up your AI helper",
+   "Create your shop's brain",
+   "Switch to WhatsApp Business",
+   "Week 1: reply faster",
+   "Write your instant replies",
+   "Let AI draft the hard replies",
+   "Week 2: sell more to each customer",
+   "Build your upsell list",
+   "Bring old customers back",
+   "Week 3: get found and look professional",
+   "Show up when people search",
+   "A month of posts in one hour",
+   "Week 4: let it run without you",
+   "Put a bot on your WhatsApp",
+   "Your new one-hour routine",
+   "Months 2 to 6",
+   "Month 2",
+   "Month 3",
+   "Months 4–5",
+   "Month 6",
+   "Same work. One difference: AI."
   ]
  },
  "sites": {

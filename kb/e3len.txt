@@ -1,0 +1,182 @@
+@nour_abou_zour
+
+Comment word E3LEN
+
+# No camera. No studio.
+No model. A real ad.
+
+Most shops think an ad means a thousand dollars and three days of filming. This one cost less than a shawarma sandwich. Take one photo of your product with your phone, describe the scene you want, and AI makes the video.
+
+Level Complete beginner
+
+Time About 30 min
+
+You need A phone
+
+This guide uses Dreamina (by CapCut) as the main tool because it makes both the picture and the video. The same 3 steps work in other AI video tools.
+
+## What this guide will help you do
+
+You'll take a product photo that AI can work with, place your product in a scene you describe (a clean kitchen, soft light, someone using it), turn that picture into a short video, and finish it as an ad ready for Instagram and WhatsApp. No excuses left.
+
+### What's inside
+
+- The 3 steps
+- What you need
+- Step 1: photograph the product
+- Step 2: describe the scene
+- Step 3: make the video
+- Finish it as an ad
+- Scene ideas for different shops
+- Rules, fixes, checklist and glossary
+
+## The 3 steps
+
+| # | Step | What happens
+| 1 | Photograph the product | One clear photo with your phone. Nothing fancy.
+| 2 | Describe the scene | Give AI the photo and write what you want: "a clean kitchen, beautiful light, a woman cooking". AI builds the picture around your real product.
+| 3 | Make the video | AI turns that picture into a few seconds of video with movement.
+
+## What you need
+
+- Your phone  and your product.
+- An AI image and video tool.  This guide uses Dreamina  at dreamina.capcut.com. It gives free credits to start, and paid plans are cheap. Other tools that turn a picture into video work the same way, for example Kling, Runway and Google's Veo.
+- CapCut  (free) to add text, music and your logo.
+
+Prices and free credits change often. Check the tool's pricing page before you pay.
+
+## Make the ad
+
+1
+
+### Photograph the product
+
+5 minutes
+
+A normal phone photo is enough, but these details make the AI result much better:
+
+- Light:  next to a window, in daylight. No flash.
+- Background:  plain. A white wall, a table, a sheet of paper.
+- The whole product  in the frame, with the label facing the camera and in focus.
+- Clean the lens  and the product first.
+- Take 3–4 photos from slightly different angles and pick the sharpest.
+
+2
+
+### Describe the scene
+
+10 minutes
+
+- Open Dreamina and choose image generation .
+- Upload your product photo as the reference image .
+- Write what you want, using this formula:
+
+FILL THIS IN Scene formula
+
+```
+Keep the product exactly as in the photo: same shape, colours
+and label. Place it WHERE: e.g. on a marble counter in a clean modern kitchen.
+WHO: e.g. a woman in her 30s cooking in the background, slightly out of focus.
+LIGHT: e.g. soft morning sunlight from a window.
+MOOD: e.g. warm, fresh, homely.
+Realistic photo, vertical 9:16, the product sharp in the foreground.
+```
+
+Example from the reel: "a clean kitchen, beautiful light, a woman working." Make 3–4 versions and pick the best. Check the product closely: the label must be readable and the shape must match the real one.
+
+Not sure what to write?
+
+Ask Claude: "I sell PRODUCT  to CUSTOMERS . Write 5 ad scene descriptions for an AI image tool, each with a place, a person, the light and the mood."
+
+3
+
+### Make the video
+
+10 minutes
+
+- In Dreamina, choose video generation  and select image to video .
+- Upload the scene picture you just made as the first frame .
+- Describe only the movement :
+
+FILL THIS IN Movement formula
+
+```
+The camera slowly moves closer to the product / slides to the right.
+The woman in the background keeps cooking and smiles.
+Steam rises gently from the pan. The product stays still and sharp.
+Smooth, natural movement. 5 seconds.
+```
+
+Keep it simple: one camera move and one or two small actions. Short clips of 5–8 seconds look most real. Make 2–3 clips with different scenes, so your ad has more than one shot.
+
+4
+
+### Finish it as an ad
+
+10 minutes
+
+- Open CapCut , start a 9:16 project, and add your clips.
+- Add a hook  in big text in the first 2 seconds: the problem you solve or your best offer.
+- Add your price or offer , and a call to action : "Order on WhatsApp" with your number.
+- Add music  from CapCut's library, and your logo  at the end.
+- Export, then post it as a Reel and send it to your WhatsApp broadcast list.
+
+COPY THIS PROMPT Ad text and caption
+
+```
+Write the text for a 15-second Instagram ad for PRODUCT, price PRICE,
+for WHO BUYS IT. Give me: a hook of maximum 6 words, 2 short
+benefit lines, a call to action to order on WhatsApp, and a caption
+in Lebanese Arabic / English with 5 hashtags.
+```
+
+## Scene ideas for different shops
+
+| You sell | Scene to describe
+| Kitchen products | A clean bright kitchen, someone cooking, steam, morning light.
+| Skincare and beauty | A marble bathroom shelf, water drops, soft light, a hand reaching for it.
+| Clothes and shoes | A model walking in a sunny Beirut street, or the item on a styled chair.
+| Food and sweets | A wooden table, a family gathering blurred behind, warm evening light.
+| Phones and accessories | A modern desk, a laptop, neon reflections, a hand picking it up.
+| Gifts and flowers | A doorstep, someone opening a box and smiling, golden-hour light.
+
+Keep the ad honest
+
+- The product must look like the real one.  Same size, colour and label. If AI changed it, make it again.
+- Don't show results the product can't give , and don't invent reviews, awards or "before and after".
+- Don't use a real person's face  or a famous person without permission. AI-made people are fine.
+- Label it when asked.  Instagram and TikTok ask you to mark realistic AI-made content. Turn that label on when you post.
+
+## Fixes
+
+| Problem | What to do
+| The product changed shape or the label is wrong | Use a sharper photo, and start the prompt with "Keep the product exactly as in the photo."
+| The person looks strange | Put the person in the background, out of focus, or show only hands.
+| The video movement is weird | Ask for less: one slow camera move and one small action.
+| It looks fake | Add "realistic photo, natural light, shot on a phone" and avoid perfect, glossy scenes.
+| I ran out of credits | Free credits refresh. Plan your scenes first with Claude so you waste fewer tries.
+
+## Your checklist
+
+- I took a clear product photo by a window
+- I made a scene picture where the product looks real
+- I turned it into 2–3 short video clips
+- I added a hook, the price and "Order on WhatsApp"
+- The ad shows only what my product really is
+- I posted it and sent it to my customers
+
+## Mini glossary
+
+| Reference image | The photo you give AI so it keeps your real product.
+| Image to video | An AI feature that turns one picture into a short moving clip.
+| Prompt | The text you write to tell AI what you want.
+| 9:16 | The tall video shape used by Reels, Stories and TikTok.
+| Hook | The first words or image that make people stop scrolling.
+| Call to action | What you ask people to do next, like "Order on WhatsApp".
+
+## No more excuses.
+
+One phone photo, one sentence about the scene, and your shop has an ad today.
+
+More free guides every week:
+Instagram · @nour_abou_zour
