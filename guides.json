@@ -18,13 +18,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "BOT",
       "title": "A WhatsApp bot that sells while you sleep",
       "description": "Set up a WhatsApp bot that answers in seconds in Arabic, English, French and Arabizi, books appointments, and sends you only the serious buyers. Includes the bot's knowledge sheet, its full instructions, and two ways to build it.",
       "pdf": "bot.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/Dg2XHK1TZi3/",
+      "date": "2026-12-16"
     },
     {
       "active": true,
