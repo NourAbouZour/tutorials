@@ -72,13 +72,13 @@
       "date": "2026-12-07"
     },
     {
-      "active": false,
+      "active": true,
       "word": "EFFECTS",
       "title": "10 website effects nobody is using yet",
       "description": "Liquid cursor reveal, 3D fly-through, particle disintegration, genie scroll, hyperspace tunnel and more: what each effect does and the exact prompt to make Claude build it on your site.",
       "pdf": "effects.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/Dg7hS8uTdOc/",
+      "date": "2026-12-15"
     },
     {
       "active": true,
