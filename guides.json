@@ -27,13 +27,13 @@
       "date": ""
     },
     {
-      "active": false,
+      "active": true,
       "word": "E3LEN",
       "title": "Make a product ad with no camera crew",
       "description": "No camera, no studio, no model. Take one phone photo of your product, describe the scene you want, and let AI turn it into a video ad. The 3 steps, the prompt formulas and scene ideas for every kind of shop.",
       "pdf": "e3len.pdf",
-      "video": "",
-      "date": ""
+      "video": "https://www.instagram.com/reel/Dg2XJhfTatc/",
+      "date": "2026-12-12"
     },
     {
       "active": true,
